@@ -1,140 +1,183 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Work, Power & Energy | Vertical Circular Motion</title>
-    <link rel="stylesheet" href="./assets/css/style.css">
-    <script src="./assets/js/math.js"></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vertical Circular Motion | Work, Power & Energy</title>
+<link rel="stylesheet" href="./assets/css/style.css">
+<script src="./assets/js/math.js"></script>
 </head>
-
 <body>
-    <div class="container">
-        <nav class="top-nav">
-            <a href="./index.html" class="back-btn">
-                <span>&larr;</span> Back to Work, Power &amp; Energy
-            </a>
-        </nav>
+<div class="container">
+<nav class="top-nav">
+<a href="./index.html" class="back-btn">
+<span>&larr;</span> Back to Work, Power &amp; Energy
+</a>
+</nav>
+<h1>Vertical Circular Motion</h1>
+<p class="subtitle">
+Circular motion in a vertical plane analysed through energy conservation.
+</p>
+<section>
+<h2>Concept</h2>
+<p>
+In circular motion, the normal force (or tension) is not only a function of the angular position \(\theta\), but also of the instantaneous speed \(v\).
+</p>
+<p>
+This is unlike a fixed inclined plane, where the normal force depends only on the inclination angle and not on speed.
+</p>
+<p>
+Hence, in vertical circular motion, the normal force is a function of two variables: \(N = f(\theta, v)\).
+</p>
+<p>
+Thus, to find \(N\) at any position, we first need the speed \(v\) at that position. Solving for speed directly using Newton's second law would require tracking tangential acceleration at every point and integrating along the curved path.
+</p>
+<p>
+To avoid this integration, we use <strong>Mechanical Energy Conservation</strong>, which gives the speed \(v\) at any height directly from the initial state.
+</p>
+<p>
+Once \(v\) is known, Newton's second law in the radial direction immediately gives the tension or normal force at that point, completing the analysis.
+</p>
+</section>
+<section>
+<h2>Setup</h2>
+<p>
+Different physical setups follow the same mathematical framework, so we start with the most fundamental case.
+</p>
+<p>
+Consider a particle of mass \(m\) tied to a light inextensible string of length \(R\) and whirled in a vertical circle.
+</p>
+<p>
+Our first goal is to determine the minimum speed that must be given to the particle at the bottom-most point so that it crosses the top without the string going slack, thereby completing the entire circle.
+</p>
+<p>
+On this circular trajectory, there are three critical positions that govern the nature of the motion:
+</p>
+<ul class="model-box">
+<li><strong>The bottom-most point (\(\theta = 0^\circ\)):</strong> At this position, gravity \(mg\) exerts zero torque about the pivot, and both the speed and string tension reach their maximum values.</li>
+<li><strong>The horizontal positions (\(\theta = 90^\circ\), at height \(R\) above the bottom):</strong> The lower half below this level (\(0^\circ \le \theta \le 90^\circ\)) is the oscillation region—if the particle comes to rest within this region, it simply oscillates back and forth like a pendulum without the string ever going slack.</li>
+<li><strong>The top-most point (\(\theta = 180^\circ\), at height \(R\) above the pivot):</strong> The highest point of the trajectory, where tension is minimum and the string is most likely to go slack.</li>
+</ul>
+<p>
+To analyze all three positions quantitatively, let \(\theta\) be the angular position measured upward from the lowest vertical position, with launch speed \(v_0\) at the bottom. The height gained is \(h = R(1 - \cos\theta)\), so mechanical energy conservation gives:
+</p>
+\[
+\frac{1}{2}mv^2 = \frac{1}{2}mv_0^2 - mgR(1 - \cos\theta) \implies \frac{mv^2}{R} = \frac{mv_0^2}{R} - 2mg(1 - \cos\theta)
+\]
+<p>
+At this same angle \(\theta\), the radial equation of motion toward the centre is:
+</p>
+\[
+T - mg\cos\theta = \frac{mv^2}{R}
+\]
+<p>
+(This single equation holds across the entire circle—for \(\theta \gt 90^\circ\), \(\cos\theta\) is negative, automatically accounting for gravity pointing radially inward in the upper half.) Substituting \(\frac{mv^2}{R}\) yields tension as an explicit function of position:
+</p>
+\[
+T(\theta) = \frac{mv_0^2}{R} - 2mg + 3mg\cos\theta
+\]
+<div class="insightbox">
+Evaluating \(T(\theta)\) at the bottom (\(\theta = 0^\circ\)) and the top (\(\theta = 180^\circ\)):<br>
+\(T_{\text{bottom}} = \frac{mv_0^2}{R} + mg\) &nbsp;and&nbsp; \(T_{\text{top}} = \frac{mv_0^2}{R} - 5mg\).<br>
+Subtracting the two gives a classic invariant for any complete vertical loop:<br>
+\[
+T_{\text{bottom}} - T_{\text{top}} = 6mg
+\]
+</div>
+</section>
+<section>
+<h2>Object on a String (Complete Loop)</h2>
+<p>
+Consider a particle of mass \(m\) tied to a light inextensible string of length \(R\) and whirled in a vertical circle. The critical point is the top of the loop, where the string is most likely to go slack.
+</p>
+<h3>Condition at the Top</h3>
+<p>
+At the top, both the tension \(T\) and gravity \(mg\) act downward (toward the centre), providing the centripetal force:
+</p>
+\[
+T + mg = \frac{mv_{\text{top}}^2}{R}
+\]
+<p>
+For the string to remain taut, \(T \geq 0\). The minimum speed at the top corresponds to the limiting case \(T = 0\):
+</p>
+\[
+mg = \frac{mv_{\min, \text{top}}^2}{R} \implies v_{\min, \text{top}} = \sqrt{gR}
+\]
+<div class="insightbox">
+\(v_{\min, \text{top}} = \sqrt{gR}\) is the threshold speed at the top required to keep the string taut.<br>
+Below this speed, the string goes slack before reaching the top and the particle leaves the circular path (entering projectile motion).
+</div>
+<h3>Minimum Speed at the Bottom</h3>
+<p>
+Using mechanical energy conservation between the bottom and the top (height gain \(= 2R\)):
+</p>
+\[
+\frac{1}{2}mv_{\text{bottom}}^2 = \frac{1}{2}mv_{\text{top}}^2 + mg(2R)
+\]
+<p>
+Substituting \(v_{\min, \text{top}} = \sqrt{gR}\):
+</p>
+\[
+\frac{1}{2}mv_{\min, \text{bottom}}^2 = \frac{1}{2}m(gR) + 2mgR = \frac{5mgR}{2}
+\]
+\[
+v_{\min, \text{bottom}} = \sqrt{5gR}
+\]
+</section>
+<section>
+<h2>Object on a Track (Inner Surface of a Loop)</h2>
+<p>
+For a small block sliding smoothly on the inner surface of a vertical circular track (like a loop-the-loop), the normal force \(N\) replaces tension. At the top, \(N\) acts downward toward the centre:
+</p>
+\[
+N + mg = \frac{mv_{\text{top}}^2}{R}
+\]
+<p>
+The contact condition \(N \geq 0\) gives the exact same thresholds:
+</p>
+\[
+v_{\min, \text{top}} = \sqrt{gR} \qquad v_{\min, \text{bottom}} = \sqrt{5gR}
+\]
+<p>
+The governing equations are identical; only the physical agent providing the inward radial force (string tension vs. track normal reaction) differs.
+</p>
+</section>
+<section>
+<h2>Object on the Outer Surface (Particle on Top of a Sphere)</h2>
+<p>
+A particle placed on top of a smooth fixed sphere of radius \(R\) and given a slight nudge slides down the outer surface. At angle \(\theta\) measured from the top vertical, the normal force \(N\) acts radially outward (away from the centre) and gravity acts downward. The radial equation is:
+</p>
+\[
+mg\cos\theta - N = \frac{mv^2}{R}
+\]
+<p>
+Applying mechanical energy conservation from the top (initial speed \(\approx 0\)) to angle \(\theta\) (vertical drop \(\Delta h = R - R\cos\theta\)):
+</p>
+\[
+\frac{1}{2}mv^2 = mgR(1 - \cos\theta) \implies v^2 = 2gR(1 - \cos\theta)
+\]
+<p>
+Substituting \(v^2\) into the radial equation:
+</p>
+\[
+N = mg\cos\theta - 2mg(1 - \cos\theta) = mg(3\cos\theta - 2)
+\]
+<p>
+The particle loses contact with the sphere when \(N = 0\):
+</p>
+\[
+3\cos\theta = 2 \implies \cos\theta = \frac{2}{3} \implies \theta \approx 48.2^\circ
+\]
+<div class="insightbox">
+A particle sliding from rest at the top always leaves a smooth sphere at \(\cos\theta = \frac{2}{3}\), independent of the radius \(R\) or the mass \(m\).<br>
+The vertical height above the centre at the point of separation is \(h = R\cos\theta = \frac{2R}{3}\).
+</div>
+</section>
 
-        <h1>Vertical Circular Motion</h1>
-        <p class="subtitle">
-            Circular motion in a vertical plane where gravity and the normal (or tension) force together provide
-            centripetal acceleration — analysed elegantly through energy conservation.
-        </p>
-
-        <section>
-            <h2>Why Energy is the Right Tool</h2>
-            <p>
-                In vertical circular motion, both the speed of the object and the direction of the centripetal force
-                change continuously. Solving Newton's second law at every point would require knowing the speed at that
-                point — which itself requires integration. Energy conservation provides the speed at any height
-                directly, making it the natural starting point.
-            </p>
-            <p>
-                Newton's second law in the radial direction then gives the tension or normal force at that point,
-                completing the analysis.
-            </p>
-        </section>
-
-        <section>
-            <h2>Object on a String (Complete Loop)</h2>
-            <p>
-                Consider a ball of mass \(m\) tied to a string of length \(R\) and whirled in a vertical circle. The
-                critical point is the top of the loop, where the string is most likely to go slack.
-            </p>
-            <h3>Condition at the Top</h3>
-            <p>
-                At the top, both the tension \(T\) and gravity act downward (toward the centre), providing centripetal
-                force:
-            </p>
-            \[T + mg = \frac{mv_{\text{top}}^2}{R}\]
-            <p>
-                For the string to remain taut, \(T \geq 0\). The minimum speed at the top corresponds to \(T = 0\):
-            </p>
-            \[mg = \frac{mv_{\min, \text{top}}^2}{R} \implies v_{\min, \text{top}} = \sqrt{gR}\]
-            <div class="insightbox">
-                \(v_{\min, \text{top}} = \sqrt{gR}\) is the threshold speed at the top for maintaining a taut string.
-                Below this, the string goes slack before reaching the top and the ball leaves circular motion.
-            </div>
-            <h3>Minimum Speed at the Bottom</h3>
-            <p>
-                Using energy conservation from bottom to top (height gain \(= 2R\)):
-            </p>
-            \[\frac{1}{2}mv_{\text{bottom}}^2 = \frac{1}{2}mv_{\text{top}}^2 + mg(2R)\]
-            <p>
-                Substituting \(v_{\text{top}} = \sqrt{gR}\):
-            </p>
-            \[\frac{1}{2}mv_{\text{bottom}}^2 = \frac{1}{2}m(gR) + 2mgR = \frac{5mgR}{2}\]
-            \[v_{\min, \text{bottom}} = \sqrt{5gR}\]
-        </section>
-
-        <section>
-            <h2>Object on a Track (Inner Surface of a Loop)</h2>
-            <p>
-                For a ball rolling on the inner surface of a circular loop (like a loop-the-loop track), the normal
-                force \(N\) replaces tension. At the top, \(N\) acts downward:
-            </p>
-            \[N + mg = \frac{mv_{\text{top}}^2}{R}\]
-            <p>
-                The condition \(N \geq 0\) gives the same threshold:
-            </p>
-            \[v_{\min, \text{top}} = \sqrt{gR} \qquad v_{\min, \text{bottom}} = \sqrt{5gR}\]
-            <p>
-                The physics is identical; only the origin of the centripetal force (string tension vs. normal force)
-                differs.
-            </p>
-        </section>
-
-        <section>
-            <h2>Object on the Outer Surface (Ball on Top of a Sphere)</h2>
-            <p>
-                A ball placed on top of a smooth sphere of radius \(R\) and given a slight nudge slides off. At angle
-                \(\theta\) from the top, the normal force acts outward (away from centre) and gravity acts downward. The
-                radial equation is:
-            </p>
-            \[mg\cos\theta - N = \frac{mv^2}{R}\]
-            <p>
-                Energy conservation from top (speed \(\approx 0\)) to angle \(\theta\) (height drop \(= R -
-                R\cos\theta\)):
-            </p>
-            \[\frac{1}{2}mv^2 = mgR(1 - \cos\theta)\]
-            <p>
-                Substituting \(v^2 = 2gR(1-\cos\theta)\):
-            </p>
-            \[N = mg\cos\theta - \frac{2mg(1-\cos\theta)}{1} = mg(3\cos\theta - 2)\]
-            <p>
-                The ball leaves the sphere when \(N = 0\):
-            </p>
-            \[3\cos\theta = 2 \implies \cos\theta = \frac{2}{3} \implies \theta \approx 48.2°\]
-            <div class="insightbox">
-                The ball always leaves the sphere at \(\cos\theta = 2/3\), independent of the radius or the mass. The
-                height at which it leaves is \(h = R\cos\theta = \frac{2R}{3}\) from the centre.
-            </div>
-        </section>
-
-        <section>
-            <h2>Tension and Normal Force as a Function of Position</h2>
-            <p>
-                For the string-in-a-loop problem, using energy conservation from the bottom (speed \(v_0\)) to angle
-                \(\theta\) measured from the bottom (height \(= R - R\cos\theta = R(1-\cos\theta)\)):
-            </p>
-            \[\frac{1}{2}mv^2 = \frac{1}{2}mv_0^2 - mgR(1-\cos\theta)\]
-            <p>
-                At angle \(\theta\) from the bottom, the radial Newton equation gives:
-            </p>
-            \[T - mg\cos\alpha = \frac{mv^2}{R}\]
-            <p>
-                where \(\alpha\) is the angle from the vertical. Substituting the expression for \(v^2\) yields tension
-                as a function of position, allowing analysis of the most and least stressed points of the string.
-            </p>
-        </section>
-
-        <footer>
-            <hr>
-            <p>By Hitendra K K</p>
-        </footer>
-    </div>
+<footer>
+<hr>
+<p>By Hitendra K K</p>
+</footer>
+</div>
 </body>
-
 </html>

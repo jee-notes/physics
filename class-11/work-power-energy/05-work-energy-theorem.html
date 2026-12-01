@@ -16,12 +16,45 @@
 </nav>
 <h1>Work–Energy Theorem</h1>
 <p class="subtitle">
-Newton's second law recast in scalar form: net work equals the change in kinetic energy.
+Newton's second law in scalar form: net work equals the change in kinetic energy.
 </p>
+<section>
+<h2>Concept</h2>
+<p>
+The Work–Energy Theorem is a composite statement, in the sense that it describes the combined effect of multiple related causes acting together.
+</p>
+<div class="insightbox">
+In physics, there are many such composite statements, and they are often used to determine the value of one unknown component.<br>
+\(\vec{F}_{\text{net}} = m\vec{a}\) is used to determine the value of the normal force when acceleration is known to be zero in equilibrium.<br>
+Archimedes' buoyancy law describes the combined effect of fluid pressure forces acting on different surfaces.<br>
+Gauss's law of electrostatics describes the combined electric flux passing through a closed surface.
+</div>
+<p>
+At its core, the Work–Energy Theorem is an accounting framework that relates work to energy.
+</p>
+<p>
+We often define energy as the capacity to do work—and that idea comes directly from the Work–Energy Theorem.
+</p>
+<p>
+Energy behaves like a reservoir or a bank account, while work represents a transaction made on it.
+</p>
+<p>
+Imagine you and your friend hang out and eat something, and your friend reaches into his pocket and pulls out a ₹100 note to pay the bill. You do not know how much money was in your friend's pocket initially, but you know his balance has changed by \(-100\).
+</p>
+<p>
+Next, you return ₹10 that you had previously borrowed from him, and he puts it into his pocket.
+</p>
+<p>
+You still do not know the total amount of money inside his pocket, yet you know with certainty that the net change in his balance is \(-90\).
+</p>
+<p>
+The money inside the pocket is analogous to <strong>energy</strong>, and the transactions are analogous to <strong>work done</strong>.
+</p>
+</section>
 <section>
 <h2>Statement</h2>
 <p>
-The <strong>Work–Energy Theorem</strong> states that the net work done on a body by all the forces acting on it is equal to the change in its kinetic energy:
+The <strong>Work–Energy Theorem</strong> states that the net work done on a particle by all the forces acting on it is equal to the change in its kinetic energy:
 </p>
 \[
 W_{\text{net}} = \Delta K = K_f - K_i = \frac{1}{2}mv_f^2 - \frac{1}{2}mv_i^2
@@ -30,142 +63,78 @@ W_{\text{net}} = \Delta K = K_f - K_i = \frac{1}{2}mv_f^2 - \frac{1}{2}mv_i^2
 Here, \(W_{\text{net}}\) represents the total work done by every force acting on the body, including conservative forces, non-conservative forces, normal reaction, tension, applied forces, and any other external or internal forces.
 </p>
 <p>
-The Work–Energy Theorem is not an independent law of mechanics. It is obtained directly from Newton's Second Law and is therefore called a <strong>theorem</strong>. It expresses the same physical principle as Newton's Second Law, but in the language of energy rather than force and acceleration.
+The Work–Energy Theorem is not an independent law of mechanics; it is derived directly from Newton's Second Law and is therefore called a <strong>theorem</strong>.
+</p>
+<p>
+It expresses the same physical principle as Newton's Second Law, translated into the language of energy rather than force and acceleration.
 </p>
 <div class="insightbox">
-The theorem involves <strong>net work</strong>—the work done by every force acting on the body.<br>
-If all the forces are correctly included, the relation is exact and remains valid for constant or variable forces and for any path of motion.<br>
-Since the Work–Energy Theorem is derived from Newton's Laws of Motion, it is valid only in <strong>inertial frames of reference</strong>, where Newton's laws themselves are applicable.
+The theorem involves <strong>net work</strong>—the algebraic sum of the work done by every force acting on the body.<br>
+Every force acting on the body must be properly accounted for.<br>
+Since the Work–Energy Theorem is derived from Newton's Laws of Motion, it is valid only in <strong>inertial frames of reference</strong>, where Newton's laws themselves apply.
 </div>
 </section>
 <section>
 <h2>Proof of the Work–Energy Theorem</h2>
 <p>
-For simplicity, we consider one-dimensional motion along the \(x\)-axis. Newton's Second Law is then
+In standard textbooks like NCERT and H.C. Verma, the derivation is often split into one-dimensional components, which can obscure the core vector idea. Here, we derive it directly in three-dimensional space.
+</p>
+<p>
+The direct three-dimensional derivation reveals the mathematical mechanism that converts a vector equation of motion into a scalar energy equation, without resolving the motion into separate coordinate axes.
+</p>
+<p>
+We begin with Newton's Second Law for a particle of constant mass \(m\):
 </p>
 \[
-F_{x,\text{net}} = m a_x
+\vec{F}_{\text{net}} = m\vec{a}
 \]
 <p>
-From kinematics, the acceleration along the \(x\)-axis can be written as
+Taking the dot product of both sides with the instantaneous velocity vector \(\vec{v}\):
 </p>
 \[
-a_x = v_x \frac{d v_x}{d x}
+\vec{F}_{\text{net}} \cdot \vec{v} = m \vec{a} \cdot \vec{v}
 \]
 <p>
-Substituting this into Newton's Second Law,
+Using the definitions of instantaneous velocity and acceleration along the path (\(d\vec{s} = d\vec{r}\)):
 </p>
 \[
-F_{x,\text{net}} = m v_x \frac{d v_x}{d x}
+\vec{v} = \frac{d\vec{s}}{dt} \qquad \text{and} \qquad \vec{a} = \frac{d\vec{v}}{dt}
 \]
 <p>
-Multiplying both sides by the infinitesimal displacement \(dx\),
+we obtain:
 </p>
 \[
-F_{x,\text{net}}\,dx = m v_x\,d v_x
+\vec{F}_{\text{net}} \cdot d\vec{s} = m \vec{v} \cdot d\vec{v}
 \]
 <p>
-Since \(F_{x,\text{net}}\,dx\) is the infinitesimal work done by the net force along the \(x\)-axis,
+Integrating along the path \(C\) from the initial velocity \(\vec{v}_i\) to the final velocity \(\vec{v}_f\), and using:
 </p>
 \[
-d W_x = F_{x,\text{net}}\,dx
+\int_{\vec{v}_i}^{\vec{v}_f} \vec{v} \cdot d\vec{v} = \frac{1}{2}(v_f^2 - v_i^2)
 \]
 <p>
-Integrating between the initial and final states,
+we directly obtain the Work–Energy Theorem:
 </p>
 \[
-\int_{x_i}^{x_f} F_{x,\text{net}}\,dx = \int_{v_{x,i}}^{v_{x,f}} m v_x \, d v_x
+W_{\text{net}} = \int_C \vec{F}_{\text{net}} \cdot d\vec{s} = \frac{1}{2}mv_f^2 - \frac{1}{2}mv_i^2 = \Delta K
 \]
-<p>
-This gives
-</p>
-\[
-W_x = \frac12 m\left(v_{x,f}^2-v_{x,i}^2\right)
-\]
-<p>
-Applying the same procedure along the \(y\)- and \(z\)-axes gives
-</p>
-\[
-W_y = \frac12 m\left(v_{y,f}^2-v_{y,i}^2\right)
-\]
-\[
-W_z = \frac12 m\left(v_{z,f}^2-v_{z,i}^2\right)
-\]
-<p>
-Adding the three equations,
-</p>
-\[
-W_x + W_y + W_z = \frac12 m \left[(v_{x,f}^2+v_{y,f}^2+v_{z,f}^2) - (v_{x,i}^2+v_{y,i}^2+v_{z,i}^2)\right]
-\]
-<p>
-Using
-</p>
-\[
-v^2 = v_x^2 + v_y^2 + v_z^2
-\]
-<p>
-we obtain
-</p>
-\[
-W_{\text{net}} = \frac12 mv_f^2-\frac12 mv_i^2 = \Delta K
-\]
-<p>
-This is the <strong>Work–Energy Theorem</strong>.
-</p>
-<h3>Direct Three-Dimensional Derivation</h3>
-<p>
-The one-dimensional derivation is sufficient for understanding the Work–Energy Theorem. However, the direct three-dimensional derivation reveals the mathematical idea that allows a vector equation of motion to be converted into a scalar energy equation, without resolving the motion into separate coordinate axes.
-</p>
-<p>
-We begin with Newton's Second Law:
-</p>
-\[
-\vec{F} = m\vec{a}
-\]
-<p>
-Taking the dot product of both sides with the velocity vector \(\vec v\),
-</p>
-\[
-\vec{F} \cdot \vec{v} = m \vec{a} \cdot \vec{v}
-\]
-<p>
-Using:
-</p>
-\[
-\vec{v} = \frac{d\vec{r}}{dt} \qquad \text{and} \qquad \vec{a} = \frac{d\vec{v}}{dt}
-\]
-<p>
-we get:
-</p>
-\[
-\vec{F} \cdot d\vec{r} = m \vec{v} \cdot d\vec{v}
-\]
-<p>
-Using:
-</p>
-\[
-\int_{\vec{v}_i}^{\vec{v}_f} \vec{v} \cdot d\vec{v} = \frac12 (v_f^2 - v_i^2)
-\]
-<p>
-we directly obtain the Work–Energy Theorem.
-</p>
 <div class="insightbox">
 The key idea behind the direct three-dimensional derivation is that the <strong>dot product converts a vector equation into a scalar equation.</strong><br>
 The quantity
 \[
-\vec v\cdot d\vec v
+\vec{v}\cdot d\vec{v}
 \]
-is not merely a dot product. It is the differential of the scalar
+is not merely a dot product—it is the differential of the scalar
 \[
-v^2=\vec v\cdot\vec v
+v^2 = \vec{v}\cdot\vec{v}
 \]
 Using the product rule,
 \[
-d(v^2) = d(\vec v\cdot\vec v) = \vec v\cdot d\vec v + d\vec v\cdot\vec v = 2\,\vec v\cdot d\vec v
+d(v^2) = d(\vec{v}\cdot\vec{v}) = \vec{v}\cdot d\vec{v} + d\vec{v}\cdot\vec{v} = 2\,\vec{v}\cdot d\vec{v}
 \]
 Thus,
 \[
-\vec v\cdot d\vec v = \frac12\,d(v^2)
+\vec{v}\cdot d\vec{v} = \frac{1}{2}\,d(v^2)
 \]
 which allows the Work–Energy Theorem to be derived directly in three dimensions without resolving the motion into separate coordinate axes.
 </div>
@@ -173,34 +142,34 @@ which allows the Work–Energy Theorem to be derived directly in three dimension
 Be careful when interpreting graphs involving products such as \(av\).<br>
 In one-dimensional motion,
 \[
-av=a_xv_x
+av = a_x v_x
 \]
-However, if the question simply refers to the acceleration and velocity of a particle without restricting the motion to one dimension, then
+However, if a question refers to the acceleration and velocity of a particle without restricting the motion to one dimension, then
 \[
 av
 \]
-may represent
+may represent the dot product
 \[
-\vec a\cdot\vec v
+\vec{a}\cdot\vec{v}
 \]
 since
 \[
-\frac{dK}{dt}=m\vec a\cdot\vec v
+\frac{dK}{dt} = m\vec{a}\cdot\vec{v}
 \]
 Always read the wording of the question carefully before interpreting the graph.<br>
-This is because, Graphs of vectors against time labelled like \(x\)–\(t\), \(y\)–\(t\), \(v\)–\(t\), \(a\)–\(t\), etc. always represent <strong>individual scalar components</strong>.<br>
-If a graph is simply labelled \(v\)–\(t\), it is usually understood to represent the one-dimensional velocity (a signed scalar) unless the question explicitly states that \(v\) denotes the magnitude of velocity.<br>
-But multiplication could be dot product and so it becomes scalar.
+Graphs of vectors against time—labelled \(x\text{–}t\), \(y\text{–}t\), \(v\text{–}t\), \(a\text{–}t\), etc.—always represent <strong>individual scalar components</strong>.<br>
+If a graph is simply labelled \(v\text{–}t\), it is generally understood to represent one-dimensional velocity (a signed scalar), unless the question explicitly states that \(v\) denotes speed (the magnitude of velocity).<br>
+When two vectors are multiplied via a dot product, the result is a true scalar, even in 2D or 3D motion.
 </div>
 </section>
 <section>
 <h2>Key Points of Application</h2>
 <ul class="model-box">
-<li><strong>All forces contribute:</strong> The theorem involves the <strong>net work</strong> done by every force acting on the body, including gravity, friction, normal reaction, tension, applied forces, and so on. Forces that perform zero work may simply be omitted from the calculation.</li>
+<li><strong>All forces contribute:</strong> The theorem involves the <strong>net work</strong> done by every force acting on the body, including gravity, friction, normal reaction, tension, applied forces, and so on. Forces that perform zero work may simply be omitted from the sum.</li>
 <li><strong>Applicable to any force:</strong> The theorem is valid for both constant and variable forces, since it is derived directly from Newton's Second Law.</li>
-<li><strong>Relates only the initial and final states:</strong> The theorem compares the kinetic energy at two instants. It does not require knowledge of the body's acceleration or velocity at every intermediate instant.</li>
+<li><strong>Relates only the initial and final states:</strong> The theorem compares kinetic energy at two instants. It does not require knowledge of the body's acceleration or velocity at every intermediate instant.</li>
 <li><strong>Scalar formulation:</strong> Work and kinetic energy are scalar quantities. Consequently, the theorem avoids vector resolution and is often mathematically simpler than applying Newton's Second Law directly.</li>
-<li><strong>Path information is contained in the work:</strong> The theorem itself does not assume that the path is irrelevant. If the work done by the forces depends on the path (for example, due to friction), that dependence is automatically reflected in the value of \(W_{\text{net}}\).</li>
+<li><strong>Path information is contained in the work:</strong> The theorem itself does not assume that the path is irrelevant. If the work done by any force depends on the path (for example, kinetic friction), that dependence is automatically reflected in the value of \(W_{\text{net}}\).</li>
 </ul>
 <div class="insightbox">
 The Work–Energy Theorem is Newton's Second Law expressed in an accumulated (integrated) form.<br>
@@ -211,60 +180,60 @@ The Work–Energy Theorem describes the same motion by comparing only the initia
 <section>
 <h2>When to Use It</h2>
 <p>
-The work–energy theorem is the preferred approach when:
+The Work–Energy Theorem is the preferred approach when:
 </p>
 <ul>
-<li>You need to find the speed at a certain position, given the forces acting.</li>
-<li>Forces are variable (e.g., spring force, gravity on a curved path).</li>
-<li>The path is complex, but only the endpoints matter.</li>
-<li>You want to find the work done by one particular force, knowing the others.</li>
+<li>You need to find the speed at a certain position, given the forces acting on the body.</li>
+<li>Forces are variable (e.g., spring force, or gravity along a curved track).</li>
+<li>The path is curved or complex, so acceleration is non-uniform, yet work can still be computed cleanly.</li>
+<li>You want to find the work done by one particular force when the work done by all other forces and the change in kinetic energy are known.</li>
 </ul>
 <p>
-It is not directly useful when you need the time of motion or the force at a specific instant — for those, Newton's second law in its original form is required.
+It is not directly useful when you need the elapsed time of motion or the instantaneous force at a specific moment—for those, Newton's Second Law in its differential form is required.
 </p>
 </section>
 <section>
 <h2>Extension: Including Non-Conservative Work</h2>
 <p>
-The Work–Energy Theorem can be separated into the contributions of conservative and non-conservative forces:
+The net work in the Work–Energy Theorem can be separated into the contributions of conservative and non-conservative forces:
 </p>
 \[
 W_{\text{conservative}} + W_{\text{non-conservative}} = \Delta K
 \]
 <p>
-Since the work done by conservative forces is related to potential energy by
+Since the work done by conservative forces is related to potential energy by:
 </p>
 \[
 W_{\text{conservative}} = -\Delta U
 \]
 <p>
-we obtain
+we obtain:
 </p>
 \[
 W_{\text{non-conservative}} = \Delta K + \Delta U = \Delta E_{\text{mech}}
 \]
 <p>
-This is the generalized form of the principle of mechanical energy conservation. It states that the work done by non-conservative forces is equal to the change in the total mechanical energy of the system.
+This is the generalized work–energy relation for mechanical energy. It states that the work done by all non-conservative forces equals the change in the total mechanical energy of the system.
 </p>
 <p>
-An important consequence follows immediately. If the net work done by all non-conservative forces is zero,
+An important consequence follows immediately: if the net work done by all non-conservative forces is zero,
 </p>
 \[
-W_{\text{non-conservative}}=0
+W_{\text{non-conservative}} = 0
 \]
 <p>
 then
 </p>
 \[
-\Delta E_{\text{mech}}=0
+\Delta E_{\text{mech}} = 0
 \]
 <p>
 which means that the total mechanical energy of the system remains constant. This is precisely the condition under which the <strong>Principle of Mechanical Energy Conservation (MEC)</strong> can be applied.
 </p>
 <div class="insightbox">
-Do not confuse <strong>zero non-conservative work</strong> with <strong>absence of non-conservative forces</strong>.<br>
-Mechanical energy is conserved when the <em>net work</em> done by non-conservative forces is zero, not necessarily when such forces are absent.<br>
-For example, normal reaction and tension are non-conservative forces, yet they often perform zero work.<br>
+Do not confuse <strong>zero non-conservative work</strong> with the <strong>absence of non-conservative forces</strong>.<br>
+Mechanical energy is conserved whenever the <em>net work</em> done by non-conservative forces is zero, not merely when such forces are absent.<br>
+For example, normal reaction and tension are non-conservative forces, yet they frequently perform zero work.<br>
 In such cases, these forces do not change the mechanical energy of the system, and the Principle of Mechanical Energy Conservation remains applicable.
 </div>
 </section>

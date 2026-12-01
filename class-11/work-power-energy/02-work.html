@@ -24,6 +24,9 @@ The bridge between force and energy — how force produces change in the state o
 Work is a physical quantity defined to mathematically relate force to energy.
 </p>
 <p>
+It is, more or less, one of the most important physical quantities in all of physics, as it allows us to relate different forms of energy.
+</p>
+<p>
 Previously, we defined momentum and impulse to relate force to changes in motion over time. In a similar framework, we define work to relate force to energy across displacement.
 </p>
 <p>
@@ -33,7 +36,7 @@ Later, when we study collisions, we will see how momentum and energy conservatio
 In everyday language, "work" refers to any physical or mental effort—such as studying for an exam, holding a heavy bag, or going to an office.
 </p>
 <p>
-However, physics requires precise definitions for physical quantities such as work, pressure, stress, strain, wave, and energy.
+However, physics requires precise definitions for physical quantities such as work, pressure, stress, strain, wave, heat, energy, etc.
 </p>
 <div class="insightbox">
 Science and common sense are not always the same.<br>
@@ -45,66 +48,99 @@ Similarly, the scientific meaning of "work" is far more specific than its everyd
 <section>
 <h2>Work</h2>
 <p>
-Work is said to be done by a force acting on an object (a particle body).
+The reason work is important is that it is attributed to the force acting on an object (a particle or body).
 </p>
 <p>
-For example, when gravity acts on an object, we refer to the work done by the gravitational force on the object — or equivalently, the work done by Earth on the object, since Earth exerts that force.
+For example, when gravity acts on an object, we say that "work is done by the gravitational force on the object" — or equivalently, the work done by Earth on the object, since Earth exerts that force.
+</p>
+<div class="insightbox">
+Using this definition, we can relate different types of work and energy.<br>
+For example, we study that there are four fundamental forces alongside practical classifications — such as contact forces, field forces, dissipative forces, electromagnetic forces, and so on.<br>
+Since work is defined as being done by a specific force, we correspondingly classify different types of work.<br>
+Corresponding to these classifications of work, we define different forms of energy.
+</div>
+<h3>Definition</h3>
+<p>
+The complete definition of work can be dense to take in all at once, so we start with the simplest case.
 </p>
 <p>
-If a force \(\vec{F}\) acts on an object and the object undergoes an infinitesimal displacement \(d\vec{r}\), then the infinitesimal work done by that force is:
+If a constant force \(\vec{F}\) acts on a particle and that body undergoes a displacement \(\vec{s}\) from \(A\) to \(B\) along a path (curve) \(C\), then the work done by that force on the particle is:
 </p>
 \[
-\delta W = \vec{F}\cdot d\vec{r}
+W = \vec{F}\cdot \vec{s}
+\]
+<p>
+Here, the constant force \(\vec{F}\) acts on the body throughout the displacement.
+</p>
+<p>
+Note that in general we define work along a specified path — and so, just knowing the net displacement is not enough.
+</p>
+<p>
+This distinction becomes essential when we determine the work done by a variable force.
+</p>
+<p>
+For a variable force \(\vec{F}(\vec{r})\), we divide the path \(C\) from \(A\) to \(B\) into successive infinitesimal directed displacements \(d\vec{s}\). The infinitesimal work done by the force over each segment is:
+</p>
+\[
+\delta W = \vec{F}(\vec{r})\cdot d\vec{s}
 \]
 <p>
 Work is a scalar quantity.
 </p>
 <p>
-The infinitesimal work (\(\delta W\)) can be positive, negative or zero depending on the angle between the force (\(\vec{F}\)) and the infinitesimal displacement (\(d\vec{r}\)).
+The infinitesimal work (\(\delta W\)) can be positive, negative, or zero depending on the angle between the force (\(\vec{F}\)) and the infinitesimal displacement (\(d\vec{s} = d\vec{r}\)).
 </p>
+<div class="insightbox">
+We write infinitesimal work (\(\delta W\)) as:
+\[
+\delta W = \vec{F}(\vec{r})\cdot d\vec{s} \quad \text{and not} \quad \delta W = \vec{F}(\vec{r})\cdot d\vec{r}
+\]
+This highlights that work is a path-based quantity rather than a position-based one.<br>
+Even if the origin of the coordinate system is shifted and the position coordinates \(\vec{r}\) change, the path (or the trajectory) remains exactly same as a physical entity and its own geometric segments \(d\vec{s}\) .
+</div>
 <p>
-The direction of infinitesimal displacement is determined by the direction of the instantaneous velocity at that position, since:
+The direction of the infinitesimal displacement is determined by the direction of the instantaneous velocity at that position, since:
 </p>
 \[
-d\vec{r}=\vec{v}\,dt
+d\vec{s} = d\vec{r} = \vec{v}\,dt
 \]
 <p>
-The total work done by the force as the object moves from position \(\vec{r}_1\) to position \(\vec{r}_2\), along a specified path \(C\), is obtained by accumulating these infinitesimal contributions:
+The total work done by the force as the object moves from position \(A(\vec{r}_i)\) to position \(B(\vec{r}_f)\) along a specified path \(C\) is obtained by accumulating these infinitesimal contributions:
 </p>
 <div class="math-block">
 \[
-W_C = \int_C \vec{F}\cdot d\vec{r}
+W_{A \to B,C} = \int_C \vec{F}(\vec{r})\cdot d\vec{s}
 \]
 </div>
 <p>
-Notice that we specify the path \(C\), and not merely the initial and final positions. This is because, unlike displacement, work done by a general force can depend on the path followed.
+We specify the path \(C\), and not merely the initial and final positions. This is because, unlike displacement, work done by a general force can depend on the path followed.
 </p>
 <p>
 For displacement between two positions in space, the path taken does not matter:
 </p>
 \[
-\Delta\vec{r} = \int_C d\vec{r} = \vec{r}_2-\vec{r}_1
+\Delta\vec{r} = \int_C d\vec{r} = \vec{r}_f - \vec{r}_i
 \]
 <p>
-This result is the same for every possible path connecting \(\vec{r}_1\) and \(\vec{r}_2\).
+This result is the same for every possible path connecting \(\vec{r}_i\) and \(\vec{r}_f\).
 </p>
 <p>
-But this need not be true for work. Consider two different paths \(C_1\) and \(C_2\), both starting at \(\vec{r}_1\) and ending at \(\vec{r}_2\).
+However, this need not be true for work. Consider two different paths \(C_1\) and \(C_2\), both starting at \(\vec{r}_i\) and ending at \(\vec{r}_f\).
 </p>
 <p>
 Let \(W_{C_1}\) be the work done by the force along path \(C_1\), and \(W_{C_2}\) be the work done by the same force along path \(C_2\):
 </p>
 \[
-W_{C_1} = \int_{C_1}\vec{F}\cdot d\vec{r} \qquad W_{C_2} = \int_{C_2}\vec{F}\cdot d\vec{r}
+W_{C_1} = \int_{C_1}\vec{F}\cdot d\vec{s} \qquad W_{C_2} = \int_{C_2}\vec{F}\cdot d\vec{s}
 \]
 <p>
 In general, it is possible that:
 </p>
 \[
-W_{C_1}\neq W_{C_2}
+W_{C_1} \neq W_{C_2}
 \]
 <p>
-Consider the work done by kinetic friction in two cases. In the first case, an object moves directly from A to B along a straight path. In the second case, it moves from A to C and then returns from C to B, following a longer path.
+Consider the work done by kinetic friction in two cases. In the first case, an object moves directly from \(A\) to \(B\) along a straight path. In the second case, it moves from \(A\) to \(C\) and then returns from \(C\) to \(B\), following a longer path.
 </p>
 <p>
 Assuming constant kinetic friction, the work done by friction is negative in both cases because friction opposes the direction of motion. However, the longer path involves greater frictional work in magnitude. Thus, the work done in the two cases is different, even though the initial and final positions are identical.
@@ -119,12 +155,12 @@ Neither displacement nor work is a quantity that an object possesses at a single
 \Delta\vec{r} = \int_C d\vec{r} \qquad W_C = \int_C \delta W
 \]
 <p>
-An accumulated quantity may be either path-independent or path-dependent. This distinction determines whether its accumulated value can be represented by a change in a state function.
+An accumulated quantity may be either path-independent or path-dependent. This distinction determines whether its accumulated value can be represented as a change in a state function:
 </p>
 <ul class="model-box">
 <li><strong>Position (\(\vec{r}\))</strong> is a state variable. Its change is determined by the accumulated infinitesimal displacements:
 \[
-\Delta\vec{r} = \int_C d\vec{r}=\vec{r}_2-\vec{r}_1
+\Delta\vec{r} = \int_C d\vec{r} = \vec{r}_f - \vec{r}_i
 \]
 The result depends only on the initial and final positions, irrespective of the path followed.
 </li>
@@ -135,7 +171,7 @@ The result depends only on the initial and final positions, irrespective of the 
 </li>
 </ul>
 <p>
-For a general force, the accumulated work up to an intermediate position may depend on the path followed to reach that position. Therefore, work is generally described as a <strong>path function</strong>, rather than a state function. For a conservative force, however, work is path-independent and can be expressed as a change in potential energy (with the appropriate sign).
+For a general force, the accumulated work up to an intermediate position may depend on the path followed to reach that position. Therefore, work is generally described as a <strong>path function</strong> rather than a state function. For a conservative force, however, work is path-independent and can be expressed as a change in potential energy (with the appropriate sign).
 </p>
 <p>
 We study work because the <strong>Work-Energy Theorem</strong> directly connects the net work done on a body to the change in its kinetic energy, giving us a powerful way to analyze motion without always tracking acceleration over time.

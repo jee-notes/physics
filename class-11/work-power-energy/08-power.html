@@ -1,119 +1,314 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Work, Power & Energy | Power</title>
-    <link rel="stylesheet" href="./assets/css/style.css">
-    <script src="./assets/js/math.js"></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Power | Work, Power & Energy</title>
+<link rel="stylesheet" href="./assets/css/style.css">
+<script src="./assets/js/math.js"></script>
 </head>
-
 <body>
-    <div class="container">
-        <nav class="top-nav">
-            <a href="./index.html" class="back-btn">
-                <span>&larr;</span> Back to Work, Power &amp; Energy
-            </a>
-        </nav>
-
-        <h1>Power</h1>
-        <p class="subtitle">
-            The rate of doing work — how quickly energy is transferred or converted.
-        </p>
-
-        <section>
-            <h2>Definition</h2>
-            <p>
-                Power is the rate at which work is done, or equivalently, the rate at which energy is transferred or
-                converted. A powerful machine does the same amount of work as a less powerful one, but in less time.
-            </p>
-            <p>
-                The SI unit of power is the Watt (W), where \(1\,\text{W} = 1\,\text{J/s} =
-                1\,\text{kg\,m}^2\,\text{s}^{-3}\).
-            </p>
-            <div class="insightbox">
-                Power describes <em>how fast</em> work is done, not how much. A human climbing stairs and an elevator
-                doing the same job have the same total work, but the elevator delivers far greater power because it
-                completes it faster.
-            </div>
-        </section>
-
-        <section>
-            <h2>Average Power</h2>
-            <p>
-                Average power over a time interval \(\Delta t\) is the total work \(W\) done divided by the elapsed
-                time:
-            </p>
-            \[P_{\text{avg}} = \frac{W}{\Delta t}\]
-            <p>
-                This gives the average rate of energy transfer, smoothed out over the interval. It does not capture how
-                the power varies within the interval.
-            </p>
-        </section>
-
-        <section>
-            <h2>Instantaneous Power</h2>
-            <p>
-                Instantaneous power is the limit of average power as \(\Delta t \to 0\):
-            </p>
-            \[P = \lim_{\Delta t \to 0} \frac{\Delta W}{\Delta t} = \frac{dW}{dt}\]
-            <p>
-                Since \(dW = \vec{F} \cdot d\vec{r}\), dividing by \(dt\):
-            </p>
-            \[P = \vec{F} \cdot \frac{d\vec{r}}{dt} = \vec{F} \cdot \vec{v}\]
-            <p>
-                This is the most useful form: instantaneous power equals the dot product of the force and velocity
-                vectors at that instant.
-            </p>
-            <div class="insightbox">
-                In component form: \(P = Fv\cos\alpha\), where \(\alpha\) is the angle between the force and velocity.
-                When force and velocity are parallel (e.g., a car accelerating on a straight road), \(P = Fv\).
-            </div>
-        </section>
-
-        <section>
-            <h2>Power and Efficiency</h2>
-            <p>
-                No machine is perfectly efficient. Some of the input power is always dissipated as heat or other losses.
-                The efficiency \(\eta\) of a machine is:
-            </p>
-            \[\eta = \frac{P_{\text{output}}}{P_{\text{input}}} \times 100\%\]
-            <p>
-                An efficiency of 80% means that 80% of the input power is converted to useful output, and 20% is wasted.
-            </p>
-        </section>
-
-        <section>
-            <h2>Practical Units and Orders of Magnitude</h2>
-            <ul>
-                <li>1 horsepower (hp) = 746 W ≈ 0.75 kW (unit used for engines)</li>
-                <li>1 kWh (kilowatt-hour) = \(3.6 \times 10^6\,\text{J}\) — the commercial unit of electrical energy
-                </li>
-                <li>Human body at rest: ~80 W; during intense exercise: ~500–1000 W</li>
-                <li>A 100 W bulb converts 100 J of electrical energy to light and heat every second</li>
-            </ul>
-            <div class="insightbox">
-                The kilowatt-hour is a unit of <em>energy</em>, not power — it equals 1000 W sustained for 3600 seconds.
-                Confusing power and energy is a common error: power is the rate, energy is the total amount.
-            </div>
-        </section>
-
-        <section>
-            <h2>Key Distinctions</h2>
-            <ul>
-                <li>Large force does not imply large power — if the velocity is small, power is small.</li>
-                <li>Large displacement does not imply large power — if the time is long, average power is small.</li>
-                <li>Zero displacement in \(dt\) means zero work in \(dt\), so \(P = 0\) for a stationary force
-                    application (even if the force is huge, e.g., pushing a wall).</li>
-            </ul>
-        </section>
-
-        <footer>
-            <hr>
-            <p>By Hitendra K K</p>
-        </footer>
-    </div>
+<div class="container">
+<nav class="top-nav">
+<a href="./index.html" class="back-btn">
+<span>&larr;</span> Back to Work, Power &amp; Energy
+</a>
+</nav>
+<h1>Power</h1>
+<p class="subtitle">
+The rate of doing work — how quickly energy is transferred or converted.
+</p>
+<section>
+<h2>Concept</h2>
+<p>
+Power is introduced as a distinct physical quantity because many physical interactions depend not merely on the total work done, but on how rapidly that work takes place.
+</p>
+<p>
+For example, consider your mother's hand gently stroking your head to bless you, versus the same hand tapping your head when you do something wrong.
+</p>
+<p>
+Both actions might involve the same amount of work, yet they feel completely different because of the time taken: the tap happens quickly, while the caress happens slowly.
+</p>
+<p>
+As another example, imagine dropping a ball of clay putty from waist height onto the ground. It accelerates downward until it strikes the ground and goes splat.
+</p>
+<p>
+The magnitude of work done by gravity to increase its kinetic energy equals the magnitude of work done by the ground to bring it to a halt — yet the ground does that work at a vastly faster rate.
+</p>
+<p>
+We define the physical quantity <strong>power</strong> to analyze such time-dependent energy transfers.
+</p>
+</section>
+<section>
+<h2>Definition</h2>
+<p>
+Power is defined as the time rate at which work is done (or equivalently, the rate at which energy is transferred or converted).
+</p>
+<p>
+A more powerful machine performs the same amount of work as a less powerful one, but in less time.
+</p>
+<p>
+The SI unit of power is the <strong>Watt (W)</strong>, where \(1\,\text{W} = 1\,\text{J/s} = 1\,\text{kg}\cdot\text{m}^2\cdot\text{s}^{-3}\).
+</p>
+<div class="insightbox">
+Power describes <strong>how fast</strong> work is done, not how much.<br>
+A person climbing stairs and an elevator lifting the same person do the same total work against gravity, but the elevator delivers far greater power because it completes the climb in much less time.
+</div>
+</section>
+<section>
+<h2>Average Power</h2>
+<p>
+Average power over a finite time interval \(\Delta t\) is the total work \(W\) done divided by the elapsed time:
+</p>
+\[
+P_{\text{avg}} = \frac{W}{\Delta t}
+\]
+<p>
+This gives the average rate of energy transfer smoothed out over the interval; it does not capture how power fluctuates from moment to moment within that interval.
+</p>
+</section>
+<section>
+<h2>Instantaneous Power</h2>
+<p>
+Instantaneous power is the limiting value of average power as the time interval becomes infinitesimally small (\(\Delta t \to 0\)):
+</p>
+\[
+P = \lim_{\Delta t \to 0} \frac{\Delta W}{\Delta t} = \frac{\delta W}{dt}
+\]
+<p>
+Since infinitesimal work is \(\delta W = \vec{F} \cdot d\vec{s}\) (with \(d\vec{s} = d\vec{r}\)), dividing by \(dt\) gives:
+</p>
+<div class="math-block">
+\[
+P = \vec{F} \cdot \frac{d\vec{s}}{dt} = \vec{F} \cdot \vec{v}
+\]
+</div>
+<p>
+This is the most useful working form: instantaneous power equals the dot product of the force acting on the point of application and the instantaneous velocity of that point.
+</p>
+<div class="insightbox">
+A large instantaneous power does not mean a large amount of energy has actually been transferred.<br>
+It works just like instantaneous velocity: if a particle has an instantaneous speed of \(v = 100{,}000\,\text{m/s}\), that doesn't mean it has actually traveled \(d = 100{,}000\,\text{m}\).<br>
+Instantaneous power tells us only the rate at which energy is being transferred at that exact instant.
+</div>
+</section>
+<section>
+<h2>Practical Units and Orders of Magnitude</h2>
+<ul class="model-box">
+<li>\(1\text{ horsepower (hp)} = 746\,\text{W} \approx 0.75\,\text{kW}\) (commonly used for engines and motors)</li>
+<li>\(1\,\text{kWh (kilowatt-hour)} = 3.6 \times 10^6\,\text{J}\) — the commercial unit of electrical energy</li>
+<li>Human body at rest: \(\sim 80\,\text{W}\); during intense exercise: \(\sim 500\text{–}1000\,\text{W}\)</li>
+<li>A \(100\,\text{W}\) bulb converts \(100\,\text{J}\) of electrical energy into light and heat every second</li>
+</ul>
+<div class="insightbox">
+The kilowatt-hour is a unit of <strong>energy</strong>, not power — it equals \(1000\,\text{W}\) sustained for \(3600\,\text{s}\).<br>
+Confusing power and energy is a classic mistake: power is the rate of transfer, whereas energy is the total quantity transferred.
+</div>
+</section>
+<section>
+<h2>\(P\text{–}t\) and \(P\text{–}x\) Graphs</h2>
+<p>
+Power (\(P\)) may be given either as a function of time \(t\) or as a function of position \(x\), and used to find the change in kinetic energy \(\Delta\text{KE}\) or final speed.
+</p>
+<div class="examplebox">
+<h3>Illustration</h3>
+<p>
+<strong>Case 1:</strong> Power applied to a particle varies with time as \(P = (3t^2 - 2t + 1)\,\text{W}\), where \(t\) is in seconds. Find the change in its kinetic energy between time \(t = 2\,\text{s}\) and \(t = 4\,\text{s}\).
+</p>
+<p>
+<strong>Case 2:</strong> Power applied to a particle of mass \(m\) varies with 1D position as \(P = (3x^2 - 2x + 1)\,\text{W}\), where \(x\) is in meters. Find its speed at \(x = 4\,\text{m}\) if its speed at \(x = 2\,\text{m}\) is \(v_2\).
+</p>
+<h3>Solution — Case 1 (\(P\) as a Function of \(t\))</h3>
+<p>
+<strong>Step 1: Relate instantaneous power to infinitesimal work.</strong><br>
+By definition, instantaneous power is the rate at which work is done:
+</p>
+\[
+P = \frac{\delta W}{dt} \implies \delta W = P\,dt
+\]
+<p>
+<strong>Step 2: Integrate to find the total work done from \(t = 2\,\text{s}\) to \(t = 4\,\text{s}\).</strong><br>
+Accumulating the infinitesimal work contributions over the given time interval:
+</p>
+\[
+\begin{aligned}
+W &= \int_{2}^{4} P\,dt \\
+&= \int_{2}^{4} (3t^2 - 2t + 1)\,dt \\
+&= \left[ t^3 - t^2 + t \right]_{2}^{4} \\
+&= \left(4^3 - 4^2 + 4\right) - \left(2^3 - 2^2 + 2\right) \\
+&= (64 - 16 + 4) - (8 - 4 + 2) \\
+&= 52 - 6 = 46\,\text{J}
+\end{aligned}
+\]
+<p>
+<strong>Step 3: Apply the Work-Energy Theorem.</strong><br>
+Since this is the net power delivered to the particle, the total work done equals the change in its kinetic energy:
+</p>
+\[
+\Delta \text{KE} = W_{\text{net}}
+\]
+\[
+\boxed{\Delta \text{KE} = 46\,\text{J}}
+\]
+<h3>Solution — Case 2 (\(P\) as a Function of \(x\))</h3>
+<p>
+<strong>Step 1: Express instantaneous power in terms of \(v\) and \(\frac{dv}{dx}\).</strong><br>
+For 1D motion along the \(x\)-axis, instantaneous power is \(P = Fv\). Using \(F = ma = m v \frac{dv}{dx}\):
+</p>
+\[
+P = \left(mv\frac{dv}{dx}\right)v = mv^2\frac{dv}{dx}
+\]
+<p>
+<strong>Step 2: Separate variables and integrate from \(x = 2\,\text{m}\) to \(x = 4\,\text{m}\).</strong>
+</p>
+\[
+P(x)\,dx = mv^2\,dv \implies \int_{2}^{4} (3x^2 - 2x + 1)\,dx = \int_{v_2}^{v_4} mv^2\,dv
+\]
+<p>
+Evaluating both sides:
+</p>
+\[
+\begin{aligned}
+\left[ x^3 - x^2 + x \right]_{2}^{4} &= m\left[ \frac{v^3}{3} \right]_{v_2}^{v_4} \\
+46 &= \frac{m}{3}\left(v_4^3 - v_2^3\right)
+\end{aligned}
+\]
+<p>
+<strong>Step 3: Solve for the speed \(v_4\) at \(x = 4\,\text{m}\).</strong>
+</p>
+\[
+v_4^3 - v_2^3 = \frac{138}{m}
+\]
+\[
+\boxed{v_4 = \left(v_2^3 + \frac{138}{m}\right)^{1/3}}
+\]
+</div>
+<div class="insightbox">
+<strong>Key Difference Between \(P\text{–}t\) and \(P\text{–}x\) Graphs:</strong><br>
+1. <strong>Area under a \(P\text{–}t\) graph:</strong> \(\int P\,dt = W = \Delta\text{KE} = \frac{1}{2}m(v_f^2 - v_i^2)\).<br>
+2. <strong>Area under a \(P\text{–}x\) graph:</strong> \(\int P\,dx = \int mv^2\,dv = \frac{1}{3}m(v_f^3 - v_i^3) \neq \Delta\text{KE}\).<br>
+Always check the horizontal axis before integrating—only integration with respect to <strong>time</strong> yields work directly.
+</div>
+</section>
+<section>
+<h2>Solved Example</h2>
+<div class="examplebox">
+<h3>Illustration</h3>
+<p>
+A particle of mass \(m\) is moving in a circular path of constant radius \(r\) such that its centripetal acceleration (\(a\)) is varying with time \(t\) as \(a = k^2 r t^2\), where \(k\) is a constant. The power delivered to the particle by the force acting on it is given as:
+</p>
+<p>
+<strong>[JEE Main — 28 June, 2022 (Morning Shift)]</strong>
+</p>
+<h3>Solution</h3>
+<p>
+<strong>Step 1: Find the instantaneous speed \(v\) as a function of time.</strong><br>
+For circular motion of radius \(r\), centripetal acceleration is \(a_c = \frac{v^2}{r}\):
+</p>
+\[
+\frac{v^2}{r} = k^2 r t^2 \implies v^2 = k^2 r^2 t^2 \implies v = krt
+\]
+<p>
+<strong>Step 2: Resolve the net force into radial and tangential components.</strong><br>
+This is the key step. A common error here is assuming that since \(v = krt\) and \(a = k^2 r t^2\), the force is \(F = ma = mk^2 r t^2\) and the power is \(P = Fv = mk^3 r^2 t^3\) — forgetting that \(a\) is the <em>centripetal</em> acceleration, which is perpendicular to \(\vec{v}\) and contributes zero power.
+</p>
+<p>
+Since speed is changing with time, the particle experiences both a centripetal force \(\vec{F}_c\) (perpendicular to \(\vec{v}\)) and a tangential force \(\vec{F}_t\) (along \(\vec{v}\)):
+</p>
+\[
+a_t = \frac{dv}{dt} = kr \implies F_t = m a_t = mkr
+\]
+<p>
+<strong>Step 3: Calculate instantaneous power delivered by the net force.</strong>
+</p>
+\[
+\begin{aligned}
+P &= \vec{F}_{\text{net}} \cdot \vec{v} \\
+&= (\vec{F}_c + \vec{F}_t) \cdot \vec{v} \\
+&= \vec{F}_c \cdot \vec{v} + \vec{F}_t \cdot \vec{v} \\
+&= 0 + (mkr)(krt)
+\end{aligned}
+\]
+\[
+\boxed{P = mk^2 r^2 t}
+\]
+</div>
+<div class="insightbox">
+<strong>Alternative Approach (Work-Energy Rate):</strong><br>
+Since instantaneous power equals the rate of change of kinetic energy (\(P = \frac{d(\text{KE})}{dt}\)):
+\[
+\text{KE} = \frac{1}{2}mv^2 = \frac{1}{2}mk^2 r^2 t^2 \implies P = \frac{d(\text{KE})}{dt} = mk^2 r^2 t
+\]
+Notice that the centripetal force \(\vec{F}_c\) is always perpendicular to \(\vec{v}\), so it delivers <strong>zero power</strong>—all power comes purely from the tangential component \(\vec{F}_t\).
+</div>
+</section>
+<section>
+<h2>Constant Power Motion</h2>
+<div class="examplebox">
+<h3>Illustration</h3>
+<p>
+An automobile of mass \(m\) accelerates along a straight line, starting from rest, while the engine supplies constant power \(P\). Find its instantaneous velocity and position as functions of time \(t\).
+</p>
+<h3>Solution</h3>
+<p>
+<strong>Part 1: Instantaneous Velocity as a Function of Time</strong><br>
+Since the engine delivers constant power \(P\) along the direction of motion:
+</p>
+\[
+P = Fv = \text{constant}
+\]
+<p>
+Substituting \(F = ma = m\frac{dv}{dt}\):
+</p>
+\[
+m\frac{dv}{dt}\,v = P \implies v\,dv = \frac{P}{m}\,dt
+\]
+<p>
+Since the automobile starts from rest (\(v = 0\) at \(t = 0\)), integrating both sides gives:
+</p>
+\[
+\begin{aligned}
+\int_{0}^{v} v\,dv &= \int_{0}^{t} \frac{P}{m}\,dt \\
+\frac{v^2}{2} &= \frac{P}{m}t
+\end{aligned}
+\]
+\[
+\boxed{v(t) = \left(\frac{2Pt}{m}\right)^{1/2}}
+\]
+<p>
+<strong>Part 2: Position as a Function of Time</strong><br>
+Taking the starting point as the origin (\(s = 0\) at \(t = 0\)) and using \(v = \frac{ds}{dt}\):
+</p>
+\[
+\frac{ds}{dt} = \left(\frac{2Pt}{m}\right)^{1/2} \implies ds = \left(\frac{2P}{m}\right)^{1/2} t^{1/2}\,dt
+\]
+<p>
+Integrating both sides from \(0\) to \(t\):
+</p>
+\[
+\begin{aligned}
+\int_{0}^{s} ds &= \left(\frac{2P}{m}\right)^{1/2} \int_{0}^{t} t^{1/2}\,dt \\
+s &= \left(\frac{2P}{m}\right)^{1/2} \left[\frac{t^{3/2}}{3/2}\right]_{0}^{t}
+\end{aligned}
+\]
+\[
+\boxed{s(t) = \frac{2}{3}\left(\frac{2P}{m}\right)^{1/2} t^{3/2} = \left(\frac{8P}{9m}\right)^{1/2} t^{3/2}}
+\]
+</div>
+<div class="insightbox">
+<strong>Key Scaling Laws for Constant-Power Motion (Starting from Rest):</strong><br>
+<ul class="model-box">
+<li><strong>Velocity vs. Time:</strong> \(v \propto t^{1/2}\) (can also be obtained directly from Work-Energy Theorem: \(W = Pt = \frac{1}{2}mv^2\)).</li>
+<li><strong>Displacement vs. Time:</strong> \(s \propto t^{3/2}\).</li>
+<li><strong>Acceleration vs. Time:</strong> \(a = \frac{dv}{dt} = \left(\frac{P}{2m}\right)^{1/2} t^{-1/2} \propto t^{-1/2}\) — acceleration decreases as speed increases because \(F = \frac{P}{v}\).</li>
+<li><strong>Velocity vs. Displacement:</strong> Eliminating \(t\) between \(v\) and \(s\) gives \(v \propto s^{1/3}\) (or \(s \propto v^3\)).</li>
+</ul>
+</div>
+</section>
+<footer>
+<hr>
+<p>By Hitendra K K</p>
+</footer>
+</div>
 </body>
-
 </html>
