@@ -48,10 +48,13 @@ Different physical setups follow the same mathematical framework, so we start wi
 Consider a particle of mass \(m\) tied to a light inextensible string of length \(R\) and whirled in a vertical circle.
 </p>
 <p>
-Our first goal is to determine the minimum speed that must be given to the particle at the bottom-most point so that it crosses the top without the string going slack, thereby completing the entire circle.
+Our goal is to determine the minimum speed that must be given to the particle at the bottom-most point so that it crosses the top without the string going slack, thereby completing the entire circle. This goal requires a full-blown analysis of the setup.
 </p>
 <p>
-On this circular trajectory, there are three critical positions that govern the nature of the motion:
+On this circular trajectory, there are three critical positions that govern the nature of the motion, and we need to analyze all three positions quantitatively.
+</p>
+<p>
+For this, we take \(\theta\) as the angular position measured upward from the lowest vertical position, with launch speed \(v_0\) at the bottom. The 3 critical positions are marked by specific values of \(\theta\):
 </p>
 <ul class="model-box">
 <li><strong>The bottom-most point (\(\theta = 0^\circ\)):</strong> At this position, gravity \(mg\) exerts zero torque about the pivot, and both the speed and string tension reach their maximum values.</li>
@@ -59,121 +62,395 @@ On this circular trajectory, there are three critical positions that govern the 
 <li><strong>The top-most point (\(\theta = 180^\circ\), at height \(R\) above the pivot):</strong> The highest point of the trajectory, where tension is minimum and the string is most likely to go slack.</li>
 </ul>
 <p>
-To analyze all three positions quantitatively, let \(\theta\) be the angular position measured upward from the lowest vertical position, with launch speed \(v_0\) at the bottom. The height gained is \(h = R(1 - \cos\theta)\), so mechanical energy conservation gives:
+The variable \(\theta\) is used as a parametric variable to relate \(v(\theta)\) and \(T(\theta)\).
+</p>
+<p>
+To obtain \(v(\theta)\), we use the fact that only two forces act on the particle: gravity and tension. Work done by the tension force is \(0\,\text{J}\) as long as the particle moves along the circular arc (since \(\vec{T} \perp d\vec{s}\) at every instant).
+</p>
+<p>
+As a result, the change in kinetic energy depends solely on the change in gravitational potential energy, meaning mechanical energy is conserved.
+</p>
+<p>
+We categorize the trajectory into 3 regions based on the behaviour of \(v(\theta)\) and \(T(\theta)\), dividing the motion into three distinct regimes depending on the region reached for a given launch speed \(v_0\):
+</p>
+<ul class="model-box">
+<li><strong>Lower Region — Oscillation (\(0^\circ \le \theta \le 90^\circ\)):</strong> In this lower half, gravity has no inward radial component (\(\cos\theta \ge 0\)), so tension is always required to keep the particle on the circular arc and the string never goes slack. If the particle's speed drops to zero (\(v = 0\)) before or just at \(\theta = 90^\circ\), it simply reverses direction and oscillates back and forth like a pendulum.</li>
+<li><strong>Upper Region — Slackening &amp; Projectile Motion (\(90^\circ \lt \theta \lt 180^\circ\)):</strong> Once the particle crosses the horizontal position into the upper half (\(\theta \gt 90^\circ\)), gravity acquires an inward radial component (\(\cos\theta \lt 0\)) that assists in providing centripetal acceleration. If the particle cannot sustain circular motion up to the top, tension drops to zero (\(T = 0\) while \(v \neq 0\)) at some angle in this region—the string goes slack and the particle leaves the circular path to follow a parabolic projectile trajectory.</li>
+<li><strong>Top-Most Point — Complete Circular Loop (\(\theta = 180^\circ\)):</strong> At the highest point of the circle, gravity points entirely toward the centre. If the particle reaches \(\theta = 180^\circ\) with the string still taut (\(T \ge 0\)), it crosses the top without slackening and completes the full vertical circle (\(0^\circ \le \theta \le 360^\circ\)).</li>
+</ul>
+<h3>Case 1: Lower Region — Oscillation</h3>
+<p>
+In this case, we find the limit on the launch speed \(v_0\) such that the particle does not cross the horizontal (\(0^\circ \le \theta \le 90^\circ\)).
+</p>
+<p>
+Let us consider that the launch speed \(v_0\) is such that the particle reaches a maximum angle \(\theta_{\text{max}} \le 90^\circ\). We take an intermediate angle \(\theta\) (\(\theta \lt \theta_{\text{max}}\)) and find \(v(\theta)\) and \(T(\theta)\).
+</p>
+<p>
+At angle \(\theta\), the vertical height gained above the bottom-most point is \(h = R(1 - \cos\theta)\). Applying Mechanical Energy Conservation between \(\theta = 0^\circ\) and \(\theta\):
 </p>
 \[
-\frac{1}{2}mv^2 = \frac{1}{2}mv_0^2 - mgR(1 - \cos\theta) \implies \frac{mv^2}{R} = \frac{mv_0^2}{R} - 2mg(1 - \cos\theta)
+\frac{1}{2}mv^2(\theta) = \frac{1}{2}mv_0^2 - mgR(1 - \cos\theta) \implies v^2(\theta) = v_0^2 - 2gR(1 - \cos\theta)
 \]
 <p>
-At this same angle \(\theta\), the radial equation of motion toward the centre is:
+The energy conservation equation gives the relation between \(v_0\) and \(\theta_{\text{max}}\) because at the extreme position, the entire kinetic energy is converted into gravitational potential energy:
 </p>
 \[
-T - mg\cos\theta = \frac{mv^2}{R}
+v(\theta_{\text{max}}) = 0 \implies 0 = v_0^2 - 2gR(1 - \cos(\theta_{\text{max}})) \implies v_0^2 = 2gR(1 - \cos(\theta_{\text{max}}))
 \]
 <p>
-(This single equation holds across the entire circle—for \(\theta \gt 90^\circ\), \(\cos\theta\) is negative, automatically accounting for gravity pointing radially inward in the upper half.) Substituting \(\frac{mv^2}{R}\) yields tension as an explicit function of position:
+Next, applying Newton's second law along the inward radial direction at angle \(\theta\):
 </p>
 \[
-T(\theta) = \frac{mv_0^2}{R} - 2mg + 3mg\cos\theta
+T(\theta) - mg\cos\theta = \frac{mv^2(\theta)}{R} \implies T(\theta) = mg\cos\theta + \frac{mv^2(\theta)}{R}
 \]
+<p>
+Notice what happens throughout this lower region (\(0^\circ \le \theta \le 90^\circ\)). For this, consider the extremum case \(\theta = \theta_{\text{max}}\).
+</p>
+<p>
+At the extremum, speed momentarily vanishes (\(v(\theta_{\text{max}}) = 0\)) and the particle turns back to continue oscillation. The tension in the string (\(T(\theta_{\text{max}})\)) is given by:
+</p>
+\[
+T(\theta) = mg\cos\theta + \frac{mv^2(\theta)}{R} \implies T(\theta_{\text{max}}) = mg\cos(\theta_{\text{max}})
+\]
+<p>
+Since \(\cos(\theta_{\text{max}}) \ge 0\), \(T(\theta_{\text{max}})\) can <strong>never</strong> become zero before \(v(\theta)\) becomes zero.
+</p>
+<p>
+As \(\theta\) increases, both \(v(\theta)\) and \(T(\theta)\) decrease, but \(v(\theta)\) decreases faster. This is the main peculiarity of this region.
+</p>
+<p>
+We find the limit on \(v_0\) for the particle to remain in lower-region oscillation indefinitely using the limit on \(\theta_{\text{max}}\).
+</p>
+<p>
+In the lower region (\(\theta_{\text{max}} \le 90^\circ\), and using the relation \(v_0^2 = 2gR(1 - \cos(\theta_{\text{max}}))\)), we get:
+</p>
+\[
+v_0^2 \le 2gR(1 - \cos 90^\circ) \implies \boxed{0 \lt v_0 \le \sqrt{2gR}}
+\]
+<p>
+At the boundary \(v_0 = \sqrt{2gR}\), the particle reaches \(\theta = 90^\circ\) with \(v = 0\) and \(T = 0\) simultaneously, then swings back down in simple pendulum-like oscillation.
+</p>
+<h3>Case 2: Upper Region — Slackening &amp; Projectile Motion</h3>
+<p>
+In this case, we measure the angle \(\theta\) from the <strong>upper vertical axis</strong> (so \(\theta = 0^\circ\) corresponds to the top-most point and \(\theta = 90^\circ\) corresponds to the horizontal position). We find the limits on the launch speed \(v_0\) such that the particle crosses the horizontal into the upper half (\(0^\circ \lt \theta \lt 90^\circ\)), but the string goes slack before reaching the top-most point.
+</p>
+<p>
+Let us consider that the launch speed \(v_0\) is such that the string goes slack at a critical angle \(\theta_{\text{slack}}\) (\(0^\circ \lt \theta_{\text{slack}} \lt 90^\circ\)). We take an intermediate angle \(\theta\) before slackening occurs (\(\theta \gt \theta_{\text{slack}}\), as \(\theta\) decreases from \(90^\circ\) toward \(\theta_{\text{slack}}\) while the particle rises) and find \(v(\theta)\) and \(T(\theta)\).
+</p>
+<p>
+At angle \(\theta\) from the upper vertical, the vertical height gained above the bottom-most point is \(h = R(1 + \cos\theta)\). Applying Mechanical Energy Conservation between the bottom-most point and angle \(\theta\):
+</p>
+\[
+\frac{1}{2}mv^2(\theta) = \frac{1}{2}mv_0^2 - mgR(1 + \cos\theta) \implies v^2(\theta) = v_0^2 - 2gR(1 + \cos\theta)
+\]
+<p>
+Next, applying Newton's second law along the inward radial direction at angle \(\theta\) (where gravity has an inward radial component \(mg\cos\theta\)):
+</p>
+\[
+T(\theta) + mg\cos\theta = \frac{mv^2(\theta)}{R} \implies T(\theta) = \frac{mv^2(\theta)}{R} - mg\cos\theta
+\]
+<p>
+Notice what happens throughout this upper region (\(0^\circ \lt \theta \lt 90^\circ\)). For this, consider the critical slackening point \(\theta = \theta_{\text{slack}}\).
+</p>
+<p>
+At \(\theta = \theta_{\text{slack}}\), the string loses tautness (\(T(\theta_{\text{slack}}) = 0\)) and the particle leaves the circular trajectory to follow a parabolic projectile path. The speed at this critical point is given by the radial equation:
+</p>
+\[
+T(\theta) = \frac{mv^2(\theta)}{R} - mg\cos\theta \implies 0 = \frac{mv^2(\theta_{\text{slack}})}{R} - mg\cos(\theta_{\text{slack}}) \implies v^2(\theta_{\text{slack}}) = gR\cos(\theta_{\text{slack}})
+\]
+<p>
+Since \(\cos(\theta_{\text{slack}}) \gt 0\) in the upper half, \(v(\theta_{\text{slack}}) = \sqrt{gR\cos(\theta_{\text{slack}})} \gt 0\). Thus, \(v(\theta)\) can <strong>never</strong> become zero before \(T(\theta)\) becomes zero.
+</p>
+<p>
+As the particle rises (\(\theta\) decreases from \(90^\circ\) toward \(0^\circ\)), both \(v(\theta)\) and \(T(\theta)\) decrease, but \(T(\theta)\) decreases faster and reaches zero first while the particle still has non-zero speed. This is the main peculiarity of this region.
+</p>
+<p>
+Substituting \(v^2(\theta_{\text{slack}}) = gR\cos(\theta_{\text{slack}})\) back into the energy conservation equation gives the relation between \(v_0\) and \(\theta_{\text{slack}}\):
+</p>
+\[
+gR\cos(\theta_{\text{slack}}) = v_0^2 - 2gR(1 + \cos(\theta_{\text{slack}})) \implies v_0^2 = gR(2 + 3\cos(\theta_{\text{slack}}))
+\]
+<p>
+We find the limits on \(v_0\) for slackening to occur. This is tricky because as \(v_0\) increases, \(\theta_{\text{slack}}\) decreases.
+</p>
+<p>
+We write the limit as \(90^\circ \gt \theta_{\text{slack}} \gt 0^\circ\) and using it in the relation, \(v_0^2 = gR(2 + 3\cos(\theta_{\text{slack}}))\) , we get:
+</p>
+\[
+gR(2 + 3\cos 90^\circ) \lt v_0^2 \lt gR(2 + 3\cos 0^\circ) \implies \boxed{\sqrt{2gR} \lt v_0 \lt \sqrt{5gR}}
+\]
+<p>
+Notice that for slackening cases, we do not consider equality conditions, as those are covered in the boundary cases.
+</p>
+<p>
+At the upper boundary \(v_0 = \sqrt{5gR}\), the string reaches \(T = 0\) right at the top-most point (\(\theta_{\text{slack}} = 0^\circ\)) with non-zero speed \(v_{\text{top}} = \sqrt{gR}\), allowing the particle to carry right past the top and complete the circular loop.
+</p>
+<h3>Case 3: Beyond Top-Most Point — Complete Circular Loop</h3>
+<p>
+This case does not require a separate derivation. As long as \(v_0 \ge \sqrt{5gR}\), the particle is able to cross the top-most point with \(T(\theta) \ge 0\).
+</p>
+<p>
+When the particle performs complete vertical circular motion, the top-most point is the location where tension is minimum across the entire trajectory.
+</p>
+<p>
+If tension at this point satisfies \(T_{\text{top}} \ge 0\), then tension at every other point on the circle is guaranteed to be positive, so we do not need to check any other angle \(\theta\) along the trajectory.
+</p>
+<p>
+To complete the full vertical circle without the string ever going slack, the particle must cross the top-most point (\(\theta = 0^\circ\) from the upper vertical) with \(T_{\text{top}} \ge 0\).
+</p>
+<p>
+To evaluate \(T_{\text{top}}\), we first find \(v_{\text{top}}\) at \(\theta = 0^\circ\):
+</p>
+\[
+v^2(\theta) = v_0^2 - 2gR(1 + \cos\theta) \implies v_{\text{top}}^2 = v_0^2 - 4gR
+\]
+<p>
+Evaluating \(T_{\text{top}}\) at \(\theta = 0^\circ\) using \(T(\theta) = \frac{mv^2(\theta)}{R} - mg\cos\theta\):
+</p>
+\[
+T_{\text{top}} = T(0^\circ) = \frac{mv_0^2}{R} - 4mg - mg(1) = \frac{mv_0^2}{R} - 5mg
+\]
+<p>
+Applying the taut-string condition \(T_{\text{top}} \ge 0\):
+</p>
+\[
+\frac{mv_0^2}{R} - 5mg \ge 0 \implies \boxed{v_0 \ge \sqrt{5gR}}
+\]
+<p>
+At the minimum launch speed \(v_0 = \sqrt{5gR}\), tension at the top momentarily hits \(T_{\text{top}} = 0\), while the speed at the top is:
+</p>
+\[
+v_{\min,\text{top}} = \sqrt{v_0^2 - 4gR} = \sqrt{5gR - 4gR} = \sqrt{gR}
+\]
+<p>
+Because \(v_{\min,\text{top}} = \sqrt{gR} \neq 0\), the particle carries right past the top-most point, tension immediately rises above zero again as it descends, and the particle completes the full circular loop.
+</p>
+<p>
+To understand the values of speed and tension at symmetric positions beyond the top-most point, we use the <strong>Tension Difference Invariant</strong> and <strong>Speed Difference Invariant</strong> explained in the next section.
+</p>
 <div class="insightbox">
-Evaluating \(T(\theta)\) at the bottom (\(\theta = 0^\circ\)) and the top (\(\theta = 180^\circ\)):<br>
-\(T_{\text{bottom}} = \frac{mv_0^2}{R} + mg\) &nbsp;and&nbsp; \(T_{\text{top}} = \frac{mv_0^2}{R} - 5mg\).<br>
-Subtracting the two gives a classic invariant for any complete vertical loop:<br>
-\[
-T_{\text{bottom}} - T_{\text{top}} = 6mg
-\]
+<strong>Complete Summary of Launch Speed Regimes &amp; Tension Invariant:</strong>
+<ul>
+<li><strong>\(0 \lt v_0 \le \sqrt{2gR}\):</strong> Particle oscillates in the lower half (\(0^\circ \le \theta_{\text{max}} \le 90^\circ\) from the lower vertical); \(v\) hits zero before \(T\). Therefore, we equate \(v(\theta) = 0\) to find \(\theta_{\text{max}}\).</li>
+<li><strong>\(\sqrt{2gR} \lt v_0 \lt \sqrt{5gR}\):</strong> String goes slack in the upper half (\(0^\circ \lt \theta_{\text{slack}} \lt 90^\circ\) from the upper vertical) with \(v \neq 0\); particle enters projectile motion. Therefore, we equate \(T(\theta) = 0\) to find \(\theta_{\text{slack}}\).</li>
+<li><strong>\(v_0 \ge \sqrt{5gR}\):</strong> Particle completes full vertical circles with \(v_{\text{top}} \ge \sqrt{gR}\) and \(T_{\text{top}} \ge 0\).</li>
+</ul>
 </div>
 </section>
 <section>
-<h2>Object on a String (Complete Loop)</h2>
+<h2>Tension and Speed Difference Invariance</h2>
 <p>
-Consider a particle of mass \(m\) tied to a light inextensible string of length \(R\) and whirled in a vertical circle. The critical point is the top of the loop, where the string is most likely to go slack.
+Consider the particle from the previous setup given the critical launch speed \(v_0 = \sqrt{5gR}\) from the bottom-most point.
 </p>
-<h3>Condition at the Top</h3>
 <p>
-At the top, both the tension \(T\) and gravity \(mg\) act downward (toward the centre), providing the centripetal force:
+We know that this speed is just sufficient for the particle to complete the vertical circular loop without the string going slack.
+</p>
+<p>
+Our goal is to evaluate the speed and tension at key symmetric points along the trajectory and uncover the underlying invariants.
+</p>
+<p>
+The 8 special points along the circular trajectory are:
+</p>
+<ul class="model-box">
+<li><strong>Point \(A\):</strong> Bottom-most point (\(\theta = 0^\circ\) from lower vertical).</li>
+<li><strong>Point \(B\):</strong> Lower region right (\(\theta = 60^\circ\) from lower vertical).</li>
+<li><strong>Point \(C\):</strong> Horizontal right (\(\theta = 90^\circ\)).</li>
+<li><strong>Point \(D\):</strong> Upper region right (\(\theta = 60^\circ\) from upper vertical).</li>
+<li><strong>Point \(E\):</strong> Top-most point (\(\theta = 0^\circ\) from upper vertical).</li>
+<li><strong>Point \(F\):</strong> Upper region left (\(\theta = -60^\circ\) from upper vertical).</li>
+<li><strong>Point \(G\):</strong> Horizontal left (\(\theta = -90^\circ\)).</li>
+<li><strong>Point \(H\):</strong> Lower region left (\(\theta = -60^\circ\) from lower vertical).</li>
+</ul>
+<p>
+Using Mechanical Energy Conservation (\(\frac{1}{2}mv^2 - \frac{1}{2}mv_0^2 = -mgh\)), where \(h = R(1 - \cos\theta)\) for the lower region and \(h = R(1 + \cos\theta)\) for the upper region, we can easily find \(v(\theta)\) for all points.
+</p>
+<p>
+We see that Point \(D\) and Point \(F\) are both at the same reference height from the bottom-most point; as a result, the particle has the same speed at both points.
+</p>
+<p>
+Similar logic applies to the pair of Point \(C\) and Point \(G\), and to the pair of Point \(B\) and Point \(H\).
+</p>
+<p>
+To determine tension \(T(\theta)\), we use \(T = \frac{mv(\theta)^2}{R} + mg\cos\theta\) for the lower region and \(T = \frac{mv(\theta)^2}{R} - mg\cos\theta\) for the upper region. We first find \(v(\theta)\) at a particular \(\theta\) and then substitute it to find \(T(\theta)\).
+</p>
+<p>
+The tensions are also identical for each symmetric pair of points: Point \(C\) and Point \(G\), Point \(B\) and Point \(H\), and Point \(D\) and Point \(F\).
+</p>
+<p>
+This is because both the speeds \(v(\theta)\) and the angular terms \(\cos\theta\) (since \(\cos(-\theta) = \cos\theta\)) are identical at these symmetric points.
+</p>
+<h3>Evaluating Speed and Tension at the 8 Points (\(v_0 = \sqrt{5gR}\))</h3>
+<p>
+Substituting \(v_0^2 = 5gR\) into the energy and radial equations gives the exact values across the entire loop:
+</p>
+<table>
+<thead>
+<tr>
+<th>Point</th>
+<th>Location &amp; Angle</th>
+<th>Height \(h\)</th>
+<th>Speed \(v\)</th>
+<th>Tension \(T\)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>\(A\)</td>
+<td>Bottom-most (\(\theta = 0^\circ\) from lower vertical)</td>
+<td>\(0\)</td>
+<td>\(\sqrt{5gR}\)</td>
+<td>\(6mg\)</td>
+</tr>
+<tr>
+<td>\(B, H\)</td>
+<td>Lower right / left (\(\theta = \pm 60^\circ\) from lower vertical)</td>
+<td>\(0.5R\)</td>
+<td>\(\sqrt{4gR}\)</td>
+<td>\(4.5mg\)</td>
+</tr>
+<tr>
+<td>\(C, G\)</td>
+<td>Horizontal right / left (\(\theta = \pm 90^\circ\))</td>
+<td>\(R\)</td>
+<td>\(\sqrt{3gR}\)</td>
+<td>\(3mg\)</td>
+</tr>
+<tr>
+<td>\(D, F\)</td>
+<td>Upper right / left (\(\theta = \pm 60^\circ\) from upper vertical)</td>
+<td>\(1.5R\)</td>
+<td>\(\sqrt{2gR}\)</td>
+<td>\(1.5mg\)</td>
+</tr>
+<tr>
+<td>\(E\)</td>
+<td>Top-most (\(\theta = 0^\circ\) from upper vertical)</td>
+<td>\(2R\)</td>
+<td>\(\sqrt{gR}\)</td>
+<td>\(0\)</td>
+</tr>
+</tbody>
+</table>
+<h3>Speed and Tension Difference Invariants (General \(v_0 \ge \sqrt{5gR}\))</h3>
+<p>
+Now consider any launch speed \(v_0 \ge \sqrt{5gR}\) and pick any two <strong>diametrically opposite points</strong> on the circle: a lower point \(P_1\) at angle \(\alpha\) from the lower vertical, and an upper point \(P_2\) at the same angle \(\alpha\) from the upper vertical.
+</p>
+<p>
+<strong>1. Speed-Squared Difference Invariant:</strong><br>
+The vertical height difference between \(P_1\) and \(P_2\) is \(\Delta h = 2R\cos\alpha\). Applying Mechanical Energy Conservation between \(P_1\) and \(P_2\):
 </p>
 \[
-T + mg = \frac{mv_{\text{top}}^2}{R}
+\frac{1}{2}mv_1^2 - \frac{1}{2}mv_2^2 = mg(2R\cos\alpha) \implies v_1^2 - v_2^2 = 4gR\cos\alpha
 \]
 <p>
-For the string to remain taut, \(T \geq 0\). The minimum speed at the top corresponds to the limiting case \(T = 0\):
+Notice that \(v_0\) cancels out completely—the difference in \(v^2\) between two diametrically opposite points depends only on the diameter's angle \(\alpha\) with the vertical.
+</p>
+<p>
+<strong>2. Tension Difference Invariant:</strong><br>
+Writing the radial equations at the lower point \(P_1\) and upper point \(P_2\):
 </p>
 \[
-mg = \frac{mv_{\min, \text{top}}^2}{R} \implies v_{\min, \text{top}} = \sqrt{gR}
+T_1 = \frac{mv_1^2}{R} + mg\cos\alpha \qquad \text{and} \qquad T_2 = \frac{mv_2^2}{R} - mg\cos\alpha
+\]
+<p>
+Subtracting \(T_2\) from \(T_1\) and substituting \(v_1^2 - v_2^2 = 4gR\cos\alpha\):
+</p>
+\[
+\begin{aligned}
+T_1 - T_2 &= \frac{m(v_1^2 - v_2^2)}{R} + 2mg\cos\alpha \\
+&= 4mg\cos\alpha + 2mg\cos\alpha \\
+&= 6mg\cos\alpha
+\end{aligned}
 \]
 <div class="insightbox">
-\(v_{\min, \text{top}} = \sqrt{gR}\) is the threshold speed at the top required to keep the string taut.<br>
-Below this speed, the string goes slack before reaching the top and the particle leaves the circular path (entering projectile motion).
+<strong>Key Invariants Across Diametrically Opposite Points (Valid for Any \(v_0 \ge \sqrt{5gR}\)):</strong>
+<ul>
+<li><strong>Vertical Diameter (\(\alpha = 0^\circ\), Points \(A\) and \(E\)):</strong>
+\[
+v_{\text{bottom}}^2 - v_{\text{top}}^2 = 4gR \qquad \text{and} \qquad T_{\text{bottom}} - T_{\text{top}} = 6mg
+\]
+</li>
+<li><strong>\(60^\circ\) Diameters (\(\alpha = 60^\circ\), Pairs \((B, F)\) and \((H, D)\)):</strong>
+\[
+v_B^2 - v_F^2 = 2gR \qquad \text{and} \qquad T_B - T_F = 3mg
+\]
+</li>
+<li><strong>Horizontal Diameter (\(\alpha = 90^\circ\), Points \(C\) and \(G\)):</strong>
+\[
+v_C^2 - v_G^2 = 0 \qquad \text{and} \qquad T_C - T_G = 0
+\]
+</li>
+</ul>
 </div>
-<h3>Minimum Speed at the Bottom</h3>
+<h3>Evaluating Speed and Tension at the 8 Points (\(v_0 = \sqrt{10gR}\))</h3>
+<table>
+<thead>
+<tr>
+<th>Point</th>
+<th>Location &amp; Angle</th>
+<th>Height \(h\)</th>
+<th>Speed \(v\)</th>
+<th>Tension \(T\)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>\(A\)</td>
+<td>Bottom-most (\(\theta = 0^\circ\) from lower vertical)</td>
+<td>\(0\)</td>
+<td>\(\sqrt{10gR}\)</td>
+<td>\(11mg\)</td>
+</tr>
+<tr>
+<td>\(B, H\)</td>
+<td>Lower right / left (\(\theta = \pm 60^\circ\) from lower vertical)</td>
+<td>\(0.5R\)</td>
+<td>\(\sqrt{9gR}\)</td>
+<td>\(9.5mg\)</td>
+</tr>
+<tr>
+<td>\(C, G\)</td>
+<td>Horizontal right / left (\(\theta = \pm 90^\circ\))</td>
+<td>\(R\)</td>
+<td>\(\sqrt{8gR}\)</td>
+<td>\(8mg\)</td>
+</tr>
+<tr>
+<td>\(D, F\)</td>
+<td>Upper right / left (\(\theta = \pm 60^\circ\) from upper vertical)</td>
+<td>\(1.5R\)</td>
+<td>\(\sqrt{7gR}\)</td>
+<td>\(6.5mg\)</td>
+</tr>
+<tr>
+<td>\(E\)</td>
+<td>Top-most (\(\theta = 0^\circ\) from upper vertical)</td>
+<td>\(2R\)</td>
+<td>\(\sqrt{6gR}\)</td>
+<td>\(5mg\)</td>
+</tr>
+</tbody>
+</table>
 <p>
-Using mechanical energy conservation between the bottom and the top (height gain \(= 2R\)):
+Because of invariance of difference, we need not always impart \(v_0 = \sqrt{5gR}\) from the bottom-most point.
 </p>
-\[
-\frac{1}{2}mv_{\text{bottom}}^2 = \frac{1}{2}mv_{\text{top}}^2 + mg(2R)
-\]
 <p>
-Substituting \(v_{\min, \text{top}} = \sqrt{gR}\):
+The critical mechanical energy required for a complete vertical circle can also be supplied by launching the particle tangentially from the top-most point with speed \(v_{\text{top}}=\sqrt{gR}\).
 </p>
-\[
-\frac{1}{2}mv_{\min, \text{bottom}}^2 = \frac{1}{2}m(gR) + 2mgR = \frac{5mgR}{2}
-\]
-\[
-v_{\min, \text{bottom}} = \sqrt{5gR}
-\]
+<p>
+This is energetically equivalent to launching it from the bottom-most point with speed \(v_0=\sqrt{5gR}\).
+</p>
+<p>
+In either case, tension becomes zero only at the top-most point and remains positive everywhere else along the circular trajectory.
+</p>
 </section>
 <section>
-<h2>Object on a Track (Inner Surface of a Loop)</h2>
-<p>
-For a small block sliding smoothly on the inner surface of a vertical circular track (like a loop-the-loop), the normal force \(N\) replaces tension. At the top, \(N\) acts downward toward the centre:
-</p>
-\[
-N + mg = \frac{mv_{\text{top}}^2}{R}
-\]
-<p>
-The contact condition \(N \geq 0\) gives the exact same thresholds:
-</p>
-\[
-v_{\min, \text{top}} = \sqrt{gR} \qquad v_{\min, \text{bottom}} = \sqrt{5gR}
-\]
-<p>
-The governing equations are identical; only the physical agent providing the inward radial force (string tension vs. track normal reaction) differs.
-</p>
-</section>
-<section>
-<h2>Object on the Outer Surface (Particle on Top of a Sphere)</h2>
-<p>
-A particle placed on top of a smooth fixed sphere of radius \(R\) and given a slight nudge slides down the outer surface. At angle \(\theta\) measured from the top vertical, the normal force \(N\) acts radially outward (away from the centre) and gravity acts downward. The radial equation is:
-</p>
-\[
-mg\cos\theta - N = \frac{mv^2}{R}
-\]
-<p>
-Applying mechanical energy conservation from the top (initial speed \(\approx 0\)) to angle \(\theta\) (vertical drop \(\Delta h = R - R\cos\theta\)):
-</p>
-\[
-\frac{1}{2}mv^2 = mgR(1 - \cos\theta) \implies v^2 = 2gR(1 - \cos\theta)
-\]
-<p>
-Substituting \(v^2\) into the radial equation:
-</p>
-\[
-N = mg\cos\theta - 2mg(1 - \cos\theta) = mg(3\cos\theta - 2)
-\]
-<p>
-The particle loses contact with the sphere when \(N = 0\):
-</p>
-\[
-3\cos\theta = 2 \implies \cos\theta = \frac{2}{3} \implies \theta \approx 48.2^\circ
-\]
-<div class="insightbox">
-A particle sliding from rest at the top always leaves a smooth sphere at \(\cos\theta = \frac{2}{3}\), independent of the radius \(R\) or the mass \(m\).<br>
-The vertical height above the centre at the point of separation is \(h = R\cos\theta = \frac{2R}{3}\).
+<h2>Sub-Topics</h2>
+<div class="chapter-list">
+<a href="./10a-vcm-other-setup.html">1. VCM – Other Setups</a>
+<a href="./10b-vcm-g-effective.html">2. Effective Acceleration due to Gravity – \(g_{\text{eff}}\)</a>
 </div>
 </section>
-
 <footer>
 <hr>
 <p>By Hitendra K K</p>

@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Effective Acceleration Due to Gravity | Vertical Circular Motion</title>
+<link rel="stylesheet" href="./assets/css/style.css">
+<script src="./assets/js/math.js"></script>
+</head>
+<body>
+<div class="container">
+<nav class="top-nav">
+<a href="./10-vertical-circular-motion.html" class="back-btn">
+<span>&larr;</span> Back to Vertical Circular Motion
+</a>
+</nav>
+<h1>Effective Acc Due to Gravity (\(g_{\text{eff}}\))</h1>
+<p class="subtitle">
+Mapping generic VCM onto the standard \(g_{\text{eff}}\) - framework.
+</p>
+<section>
+<h2>Concept</h2>
+<p>
+Another key variant of vertical circular motion involves the concept of <strong>effective acceleration due to gravity (\(g_{\text{eff}}\))</strong>.
+</p>
+<p>
+The core idea is that in addition to Earth's gravitational force \(m\vec{g}\), another <strong>constant, uniform force</strong> \(\vec{F}_0\) acts on the particle.
+</p>
+<p>
+Because any constant uniform force is conservative—just like gravity—their vector sum acts as a single effective gravitational field.
+</p>
+<p>
+Common physical situations where this arises include:
+</p>
+<ul class="model-box">
+<li><strong>Vertically Accelerating Lift:</strong> In the non-inertial frame of the lift, we apply a vertical pseudo force \(-m\vec{a}_0\) and rewrite all VCM equations using \(g_{\text{eff}}\).</li>
+<li><strong>Horizontally Accelerating Cart:</strong> In the non-inertial frame of the cart, we apply a horizontal pseudo force \(-m\vec{a}_0\), which tilts the direction of \(g_{\text{eff}}\) at an angle to the vertical.</li>
+<li><strong>Charged Particle in a Uniform Electrostatic Field:</strong> A constant electric force \(q\vec{E}\) combines with \(m\vec{g}\) to define an effective gravitational vector \(\vec{g}_{\text{eff}}\).</li>
+</ul>
+</section>
+<section>
+<h2>Mathematical Definition &amp; Mapping Rules</h2>
+<p>
+Suppose a particle of mass \(m\) experiences gravity \(m\vec{g}\) along with an additional constant force \(\vec{F}_0\) (such as a pseudo force \(-m\vec{a}_0\) or an electrostatic force \(q\vec{E}\)). The net constant body force is:
+</p>
+\[
+\vec{F}_{\text{eff}} = m\vec{g} + \vec{F}_0 = m\left(\vec{g} + \frac{\vec{F}_0}{m}\right)
+\]
+<p>
+We define the <strong>effective acceleration due to gravity vector</strong> \(\vec{g}_{\text{eff}}\) as:
+</p>
+\[
+\vec{g}_{\text{eff}} = \vec{g} + \frac{\vec{F}_0}{m}
+\]
+<p>
+In an accelerating frame of reference with acceleration \(\vec{a}_0\), the pseudo force is \(\vec{F}_0 = -m\vec{a}_0\), so this simplifies to:
+</p>
+\[
+\vec{g}_{\text{eff}} = \vec{g} - \vec{a}_0
+\]
+<div class="insightbox">
+Every equation, speed threshold, slackening angle, and tension invariant derived for standard vertical circular motion remains <strong>100% valid</strong> under the following two substitutions:
+<ol>
+<li><strong>Replace magnitude:</strong> Substitute \(g \longrightarrow g_{\text{eff}} = |\vec{g}_{\text{eff}}|\).</li>
+<li><strong>Rotate the reference axis:</strong> The <strong>effective bottom-most point</strong> (stable equilibrium position) lies along the direction of \(\vec{g}_{\text{eff}}\), and the <strong>effective top-most point</strong> (critical point of minimum tension) lies diametrically opposite to \(\vec{g}_{\text{eff}}\). All angles \(\theta\) are measured from this \(\vec{g}_{\text{eff}}\) axis.</li>
+</ol>
+</div>
+</section>
+<section>
+<h2>Case 1: Vertically Accelerating Lift</h2>
+<p>
+Consider a pendulum of length \(R\) suspended inside a lift accelerating vertically with acceleration \(a_0\). Because both \(\vec{g}\) and \(\vec{a}_0\) are vertical, the direction of the equilibrium axis does not tilt (unless \(a_0 \gt g\) downward), and only the magnitude changes:
+</p>
+<ul class="model-box">
+<li><strong>Lift accelerating upward (\(\vec{a}_0\) upward):</strong> The pseudo force \(ma_0\) acts downward, reinforcing gravity:
+\[
+g_{\text{eff}} = g + a_0 \quad (\text{downward})
+\]
+Minimum launch speed at the bottom to complete the loop: \(v_{\min,\text{bottom}} = \sqrt{5(g + a_0)R}\).<br>
+Tension difference invariant: \(T_{\text{bottom}} - T_{\text{top}} = 6m(g + a_0)\).
+</li>
+<li><strong>Lift accelerating downward (\(\vec{a}_0\) downward, \(a_0 \lt g\)):</strong> The pseudo force \(ma_0\) acts upward, opposing gravity:
+\[
+g_{\text{eff}} = g - a_0 \quad (\text{downward})
+\]
+Minimum launch speed at the bottom to complete the loop: \(v_{\min,\text{bottom}} = \sqrt{5(g - a_0)R}\).<br>
+Tension difference invariant: \(T_{\text{bottom}} - T_{\text{top}} = 6m(g - a_0)\).
+</li>
+<li><strong>Free Fall (\(a_0 = g\) downward):</strong> Here \(g_{\text{eff}} = g - g = 0\). Gravity is completely cancelled by the pseudo force! The particle is in a zero-gravity environment and performs <strong>uniform circular motion</strong> for any non-zero launch speed \(v_0 \gt 0\), with constant tension \(T = \frac{mv_0^2}{R}\) everywhere along the circle.</li>
+<li><strong>Downward acceleration exceeding \(g\) (\(a_0 \gt g\) downward):</strong> Here \(g_{\text{eff}} = a_0 - g\) points <strong>vertically upward</strong>. The stable equilibrium ("effective bottom") flips to the geometric top of the circle, while the critical slackening point ("effective top") flips to the geometric bottom.</li>
+</ul>
+</section>
+<section>
+<h2>Case 2: Horizontally Accelerating Cart</h2>
+<p>
+Consider a pendulum of length \(R\) suspended from the ceiling of a cart accelerating horizontally to the right with constant acceleration \(a_0\).
+</p>
+<p>
+In the non-inertial frame of the cart, a pseudo force \(ma_0\) acts horizontally to the left, while \(mg\) acts vertically downward:
+</p>
+\[
+\vec{g}_{\text{eff}} = g(-\hat{j}) + a_0(-\hat{i}) \implies g_{\text{eff}} = \sqrt{g^2 + a_0^2}
+\]
+<p>
+The effective vertical axis tilts backward (to the left) by an angle \(\alpha\) from the true downward vertical, where:
+</p>
+\[
+\tan\alpha = \frac{a_0}{g} \qquad \sin\alpha = \frac{a_0}{\sqrt{g^2 + a_0^2}} \qquad \cos\alpha = \frac{g}{\sqrt{g^2 + a_0^2}}
+\]
+<ul class="model-box">
+<li><strong>Effective Bottom-Most Point (\(A'\)):</strong> Located at angle \(\alpha\) backward from the downward vertical. If launched from \(A'\), the minimum speed required to complete a full circle is \(v_{\min, A'} = \sqrt{5g_{\text{eff}}R}\).</li>
+<li><strong>Effective Top-Most Point (\(E'\)):</strong> Diametrically opposite to \(A'\), located at angle \(\alpha\) forward from the upward vertical. At this point, the critical speed for a taut string is \(v_{\min, E'} = \sqrt{g_{\text{eff}}R}\).</li>
+<li><strong>Tension Difference Invariant:</strong> Between \(A'\) and \(E'\), \(T_{A'} - T_{E'} = 6mg_{\text{eff}} = 6m\sqrt{g^2 + a_0^2}\).</li>
+</ul>
+<div class="insightbox">
+<strong>Common JEE Trap — Launching from the Geometric Bottom vs. Effective Bottom:</strong><br>
+In horizontally accelerating cart problems, the particle is often launched from the <strong>geometric bottom</strong> (\(\theta = 0^\circ\) from the true vertical) rather than the effective bottom \(A'\).<br>
+Do <strong>not</strong> blindly write \(v_{\min} = \sqrt{5g_{\text{eff}}R}\) at the geometric bottom! Because the geometric bottom is already displaced by angle \(\alpha\) from \(A'\), the particle must still reach the <strong>effective top \(E'\)</strong> with speed \(v_{E'} = \sqrt{g_{\text{eff}}R}\). Apply Mechanical Energy Conservation (including the work done by the pseudo force) between the geometric bottom and \(E'\).
+</div>
+</section>
+<section>
+<h2>Case 3: Charged Particle in a Uniform Electric Field</h2>
+<p>
+Consider a particle of mass \(m\) and charge \(q\) tied to a string of length \(R\) in a region with a uniform electric field \(\vec{E}\). The constant electrostatic force \(\vec{F}_e = q\vec{E}\) yields:
+</p>
+\[
+\vec{g}_{\text{eff}} = \vec{g} + \frac{q\vec{E}}{m}
+\]
+<table>
+<thead>
+<tr>
+<th>Field Orientation &amp; Charge</th>
+<th>\(\vec{g}_{\text{eff}}\) Vector</th>
+<th>Effective Bottom (Equilibrium)</th>
+<th>Critical Point (Min Tension)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>\(\vec{E}\) downward, \(q \gt 0\)</td>
+<td>\(g_{\text{eff}} = g + \frac{qE}{m}\) (downward)</td>
+<td>Geometric bottom</td>
+<td>Geometric top</td>
+</tr>
+<tr>
+<td>\(\vec{E}\) upward, \(q \gt 0\) and \(\frac{qE}{m} \lt g\)</td>
+<td>\(g_{\text{eff}} = g - \frac{qE}{m}\) (downward)</td>
+<td>Geometric bottom</td>
+<td>Geometric top</td>
+</tr>
+<tr>
+<td>\(\vec{E}\) upward, \(q \gt 0\) and \(\frac{qE}{m} \gt g\)</td>
+<td>\(g_{\text{eff}} = \frac{qE}{m} - g\) (<strong>upward</strong>)</td>
+<td><strong>Geometric top</strong></td>
+<td><strong>Geometric bottom</strong></td>
+</tr>
+<tr>
+<td>\(\vec{E}\) horizontal, \(q \gt 0\)</td>
+<td>\(g_{\text{eff}} = \sqrt{g^2 + \left(\frac{qE}{m}\right)^2}\)</td>
+<td>Tilted along \(\vec{E}\) by \(\tan^{-1}\!\left(\frac{qE}{mg}\right)\)</td>
+<td>Diametrically opposite</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section>
+<h2>Solved Example</h2>
+<div class="examplebox">
+<h3>Illustration</h3>
+<p>
+A simple pendulum of length \(R\) and bob mass \(m\) is suspended inside a trolley moving horizontally to the right with constant acceleration \(a_0 = \frac{3}{4}g\). When the string is hanging vertically downward (at the geometric bottom), the bob is given a horizontal velocity \(v_0\) to the right. Find the minimum value of \(v_0\) so that the bob completes a full vertical circle in the trolley's frame.
+</p>
+<h3>Solution</h3>
+<p>
+<strong>Step 1: Determine \(\vec{g}_{\text{eff}}\) and its direction.</strong><br>
+In the trolley's frame, a pseudo force \(ma_0 = \frac{3}{4}mg\) acts to the left, while \(mg\) acts downward:
+</p>
+\[
+g_{\text{eff}} = \sqrt{g^2 + \left(\frac{3}{4}g\right)^2} = \frac{5}{4}g
+\]
+<p>
+The \(\vec{g}_{\text{eff}}\) vector tilts to the left of the downward vertical by angle \(\alpha\), where:
+</p>
+\[
+\tan\alpha = \frac{a_0}{g} = \frac{3}{4} \implies \sin\alpha = \frac{3}{5}, \quad \cos\alpha = \frac{4}{5}
+\]
+<p>
+<strong>Step 2: Identify the critical point for slackening.</strong><br>
+The string is most likely to go slack at the <strong>effective top-most point \(E'\)</strong>, located diametrically opposite to \(\vec{g}_{\text{eff}}\) (at angle \(\alpha\) to the right of the upward vertical). At \(E'\), the minimum speed required to keep the string taut is:
+</p>
+\[
+v_{E'} = \sqrt{g_{\text{eff}} R} = \sqrt{\frac{5}{4}gR}
+\]
+<p>
+<strong>Step 3: Apply Work-Energy Theorem (or Energy Conservation with \(\vec{g}_{\text{eff}}\)) from the geometric bottom to \(E'\).</strong><br>
+Taking the suspension pivot \(O\) as origin:
+</p>
+<ul class="model-box">
+<li>At the geometric bottom (launch point): \(\vec{r}_i = (0,\, -R)\).</li>
+<li>At the effective top \(E'\): \(\vec{r}_f = (R\sin\alpha,\, +R\cos\alpha) = \left(\frac{3}{5}R,\, \frac{4}{5}R\right)\).</li>
+</ul>
+<p>
+Using \(\Delta K = W_{\text{gravity}} + W_{\text{pseudo}}\) (since \(W_{\text{tension}} = 0\)):
+</p>
+\[
+\begin{aligned}
+\frac{1}{2}mv_{E'}^2 - \frac{1}{2}mv_0^2 &= -mg\,\Delta y - ma_0\,\Delta x \\
+&= -mg\left(\frac{4}{5}R - (-R)\right) - m\left(\frac{3}{4}g\right)\left(\frac{3}{5}R - 0\right) \\
+&= -\frac{9}{5}mgR - \frac{9}{20}mgR = -\frac{45}{20}mgR = -\frac{9}{4}mgR
+\end{aligned}
+\]
+<p>
+<strong>Step 4: Solve for \(v_0\).</strong><br>
+Substituting \(v_{E'}^2 = \frac{5}{4}gR\):
+</p>
+\[
+\frac{1}{2}m\left(\frac{5}{4}gR\right) - \frac{1}{2}mv_0^2 = -\frac{9}{4}mgR \implies \frac{1}{2}v_0^2 = \frac{5}{8}gR + \frac{18}{8}gR = \frac{23}{8}gR
+\]
+\[
+\boxed{v_0 = \sqrt{\frac{23}{4}gR} = \frac{\sqrt{23gR}}{2}}
+\]
+</div>
+<div class="insightbox">
+<strong>Shortcut Check Using Effective Height \(\Delta h_{\text{eff}}\):</strong><br>
+Along the \(\vec{g}_{\text{eff}}\) axis, the effective top \(E'\) is at distance \(+R\) opposite to \(\vec{g}_{\text{eff}}\), while the geometric bottom is at distance \(-R\cos\alpha = -\frac{4}{5}R\) along \(\vec{g}_{\text{eff}}\). Thus, the effective height climbed against \(g_{\text{eff}}\) is:
+\[
+\Delta h_{\text{eff}} = R - (-R\cos\alpha) = R\left(1 + \frac{4}{5}\right) = \frac{9}{5}R
+\]
+Applying \(v_0^2 = v_{E'}^2 + 2g_{\text{eff}}\Delta h_{\text{eff}}\) directly gives:
+\[
+v_0^2 = \frac{5}{4}gR + 2\left(\frac{5}{4}g\right)\left(\frac{9}{5}R\right) = \frac{5}{4}gR + \frac{9}{2}gR = \frac{23}{4}gR
+\]
+</div>
+</section>
+<footer>
+<hr>
+<p>By Hitendra K K</p>
+</footer>
+</div>
+</body>
+</html>

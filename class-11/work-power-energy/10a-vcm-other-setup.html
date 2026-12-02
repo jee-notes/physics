@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Other Setups | Vertical Circular Motion</title>
+<link rel="stylesheet" href="./assets/css/style.css">
+<script src="./assets/js/math.js"></script>
+</head>
+<body>
+<div class="container">
+<nav class="top-nav">
+<a href="./10-vertical-circular-motion.html" class="back-btn">
+<span>&larr;</span> Back to Vertical Circular Motion
+</a>
+</nav>
+<h1>Other Setups</h1>
+<p class="subtitle">
+Other setups of VCM involving normal reaction, rigid rods, and post-slackening projectile motion.
+</p>
+<section>
+<h2>Concept</h2>
+<p>
+Everything we derived for a particle attached to a light string is directly applicable to a particle sliding along the <strong>inner surface of a smooth vertical circular track</strong> of radius \(R\).
+</p>
+<p>
+The role played by tension \(T\) in the string setup is fulfilled by the normal reaction \(N\) from the track.
+</p>
+<p>
+In every equation, we may directly replace \(T\) with \(N\) and all results—including the critical launch speeds \(\sqrt{2gR}\) and \(\sqrt{5gR}\), slackening angles, and difference invariants—remain identical.
+</p>
+<p>
+Thus, we will not repeat the inner-track derivation separately. Instead, we examine three essential variations:
+</p>
+<ul class="model-box">
+<li><strong>Projectile Motion After Slackening:</strong> Analyzing the parabolic trajectory once a string goes slack (or a block leaves an inner track) in the upper half.</li>
+<li><strong>Outer Surface of a Smooth Sphere:</strong> A one-sided constraint where normal reaction acts radially outward rather than inward.</li>
+<li><strong>Massless Rigid Rod (or Narrow Smooth Tube):</strong> A two-sided constraint that can both pull and push, preventing slackening altogether.</li>
+</ul>
+</section>
+<section>
+<h2>Setup 1: Projectile Motion After Slackening</h2>
+<p>
+We start with this setup as it is a direct continuation of the string setup (or inner circular track) with a launch speed in the intermediate regime:
+</p>
+\[
+\sqrt{2gR} \lt v_0 \lt \sqrt{5gR}
+\]
+<p>
+As established earlier, the particle crosses the horizontal and enters the upper half, where the string goes slack at an angle \(\theta_{\text{slack}}\) measured from the <strong>upper vertical</strong> (\(0^\circ \lt \theta_{\text{slack}} \lt 90^\circ\)):
+</p>
+\[
+\cos(\theta_{\text{slack}}) = \frac{v_0^2 - 2gR}{3gR} \qquad v_{\text{slack}} = \sqrt{gR\cos(\theta_{\text{slack}})} \qquad T_{\text{slack}} = 0
+\]
+<p>
+At the exact instant when the constraint force disappears (\(T = 0\)), gravity becomes the sole force acting on the particle. From this point onward, the particle moves as a <strong>free projectile</strong>.
+</p>
+<p>
+From that instant, we analyse the motion of the particle using the equations of projectile motion learned in previous chapters.
+</p>
+<h3>Launch Parameters of the Projectile</h3>
+<p>
+The standard launch parameters of projectile motion are the initial speed \(u\) and the angle of projection \(\theta\) above the horizontal.
+</p>
+<p>
+An interesting geometric relation connects the projectile launch angle \(\theta\) with \(\theta_{\text{slack}}\): they are equal.
+</p>
+<p>
+This is because the radius vector (during VCM) made an angle \(\theta_{\text{slack}}\) with the upper vertical. Since the velocity vector is perpendicular to the radius vector and the horizontal is perpendicular to the vertical, the tangential velocity at that instant makes the exact same angle \(\theta_{\text{slack}}\) with the horizontal.
+</p>
+<ul class="model-box">
+<li><strong>Initial projection speed:</strong> \(u = v_{\text{slack}} = \sqrt{gR\cos(\theta_{\text{slack}})}\)</li>
+<li><strong>Angle of projection above horizontal:</strong> \(\theta = \theta_{\text{slack}}\) (directed upward and inward toward the vertical axis)</li>
+<li><strong>Coordinates of projectile launch (taking the centre \(O\) as origin):</strong> \(x_0 = R\sin(\theta_{\text{slack}})\), &nbsp;\(y_0 = R\cos(\theta_{\text{slack}})\) (launched toward \(-x\)). To use this, first find the projectile's displacement \((\Delta x, \Delta y)\) taking the launch point as the origin, and then apply a shift of origin: \(x = x_0 + \Delta x\) and \(y = y_0 + \Delta y\).</li>
+</ul>
+<h3>Key Trajectory Results</h3>
+<p>
+<strong>1. Maximum Height Reached:</strong><br>
+Taking the slackening point as the local origin, the additional vertical height gained by the projectile is:
+</p>
+\[
+\Delta y_{\max} = \frac{u^2 \sin^2\theta_{\text{slack}}}{2g} = \frac{\left(gR\cos\theta_{\text{slack}}\right)\sin^2\theta_{\text{slack}}}{2g} = \frac{1}{2}R\cos\theta_{\text{slack}}\sin^2\theta_{\text{slack}}
+\]
+<p>
+Shifting the origin to the bottom-most point of the circle (where \(y_{\text{launch}} = R + R\cos\theta_{\text{slack}}\)), the maximum height attained from the bottom is:
+</p>
+\[
+H_{\max} = R(1 + \cos\theta_{\text{slack}}) + \frac{1}{2}R\cos\theta_{\text{slack}}\sin^2\theta_{\text{slack}}
+\]
+<div class="insightbox">
+<strong>Classic Case — Projectile Passing Through the Centre \(O\):</strong><br>
+Suppose we want the launch speed \(v_0\) such that after slackening at \((x_0, y_0) = (R\sin\theta_{\text{slack}},\, R\cos\theta_{\text{slack}})\), the particle passes directly through the centre \(O(0, 0)\).<br>
+Relative to the launch point, the required displacement to reach \(O\) is \(\Delta x = -R\sin\theta_{\text{slack}}\) and \(\Delta y = -R\cos\theta_{\text{slack}}\). For leftward motion (\(u_x = -u\cos\theta_{\text{slack}}\), \(u_y = +u\sin\theta_{\text{slack}}\)), the equation of trajectory is \(\Delta y = -\Delta x\tan\theta_{\text{slack}} - \frac{g(\Delta x)^2}{2u^2\cos^2\theta_{\text{slack}}}\). Substituting \(\Delta x\) and \(\Delta y\):
+\[
+-R\cos\theta_{\text{slack}} = +R\sin\theta_{\text{slack}}\tan\theta_{\text{slack}} - \frac{g(R\sin\theta_{\text{slack}})^2}{2\left(gR\cos\theta_{\text{slack}}\right)\cos^2\theta_{\text{slack}}}
+\]
+Simplifying gives \(\cos^2\theta_{\text{slack}} = \frac{1}{3} \implies \cos\theta_{\text{slack}} = \frac{1}{\sqrt{3}}\), which yields the required launch speed at the bottom:
+\[
+v_0 = \sqrt{gR(2 + 3\cos\theta_{\text{slack}})} = \sqrt{(2 + \sqrt{3})gR}
+\]
+</div>
+</section>
+<section>
+<h2>Setup 2: Outer Surface of a Smooth Sphere</h2>
+<p>
+Consider a particle of mass \(m\) placed at the top of a smooth fixed sphere of radius \(R\) and given a slight nudge (so \(v_{\text{top}} \approx 0\)). As it slides down the outer surface, let \(\theta\) be its angular position measured from the <strong>upper vertical</strong>.
+</p>
+<p>
+Unlike the inner track, the normal reaction \(N\) here pushes <strong>radially outward</strong>, while the radial component of gravity \(mg\cos\theta\) pulls <strong>radially inward</strong>:
+</p>
+\[
+mg\cos\theta - N = \frac{mv^2(\theta)}{R}
+\]
+<p>
+Applying Mechanical Energy Conservation from the top (\(h_{\text{drop}} = R(1 - \cos\theta)\)):
+</p>
+\[
+\frac{1}{2}mv^2(\theta) = mgR(1 - \cos\theta) \implies v^2(\theta) = 2gR(1 - \cos\theta)
+\]
+<p>
+Substituting \(v^2(\theta)\) into the radial equation gives \(N(\theta)\):
+</p>
+\[
+N(\theta) = mg\cos\theta - 2mg(1 - \cos\theta) = mg(3\cos\theta - 2)
+\]
+<p>
+The particle loses contact with the sphere when \(N(\theta) = 0\):
+</p>
+\[
+3\cos\theta - 2 = 0 \implies \boxed{\cos\theta = \frac{2}{3}} \quad (\theta \approx 48.2^\circ)
+\]
+<div class="insightbox">
+<strong>Separation Geometry on a Smooth Sphere:</strong><br>
+A particle sliding from rest at the top always leaves a smooth sphere at \(\cos\theta = \frac{2}{3}\) (height \(h = \frac{2R}{3}\) above the centre, or a vertical drop of \(\frac{R}{3}\) from the top), independent of \(m\) and \(R\).<br>
+From that instant onward, it becomes a projectile launched downward at angle \(\theta\) below the horizontal with speed \(v = \sqrt{\frac{2}{3}gR}\).<br>
+Also, note that if the particle is imparted a non-zero horizontal speed \(v_0\) at the top, separation occurs earlier at \(\cos\theta = \frac{2}{3} + \frac{v_0^2}{3gR}\) (i.e., at a smaller \(\theta\)). For \(\theta = 0^\circ\) (immediate loss of contact right at the top), the required speed is \(v_0 = \sqrt{gR}\) (and for any \(v_0 \ge \sqrt{gR}\), it leaves the sphere immediately as a horizontal projectile).
+</div>
+</section>
+<section>
+<h2>Setup 3: Massless Rigid Rod (or Narrow Smooth Tube)</h2>
+<p>
+Consider a particle of mass \(m\) attached to one end of a light, rigid rod of length \(R\) hinged smoothly at the other end. The difference is that unlike a string, a rod can push or pull. 
+</p>
+<p>
+In case of Normal force, a similar setup would be a bead sliding inside a smooth narrow circular tube of radius \(R\) or on a smooth wire. Constraint force difference:
+</p>
+<ul class="model-box">
+<li><strong>String / Inner Track (One-Sided Constraint):</strong> Can only exert force radially inward (\(T \ge 0\)). If inward force is no longer needed, the string goes slack.</li>
+<li><strong>Rigid Rod / Narrow Tube (Two-Sided Constraint):</strong> Can exert force both radially inward (<strong>tension</strong>) and radially outward (<strong>compression</strong>). Consequently, the particle can never leave the circular path—slackening never occurs.</li>
+</ul>
+<h3>Condition for Completing the Vertical Loop</h3>
+<p>
+Since the rod prevents the particle from falling inward off the circle, the particle does not need a minimum speed \(\sqrt{gR}\) at the top.
+</p>
+<p>
+It only needs to reach the top-most point with a non-zero speed (\(v_{\text{top}} \gt 0\)) to carry across:
+</p>
+\[
+v_{\min,\text{top}} = 0
+\]
+<p>
+Applying Mechanical Energy Conservation from the bottom-most point (height \(0\), speed \(v_0\)) to the top-most point (height \(2R\), speed \(v_{\text{top}}\)):
+</p>
+\[
+\frac{1}{2}mv_0^2 = \frac{1}{2}mv_{\text{top}}^2 + mg(2R)
+\]
+<p>
+Setting \(v_{\text{top}} = 0\) gives the critical launch speed at the bottom:
+</p>
+\[
+\frac{1}{2}mv_{\min}^2 = 2mgR \implies \boxed{v_{\min} = \sqrt{4gR}}
+\]
+<h3>Regimes of Motion for a Rigid Rod</h3>
+<ul class="model-box">
+<li><strong>\(0 \lt v_0 \lt \sqrt{4gR}\) (Oscillation):</strong> Because slackening is impossible, the particle oscillates even if it rises above the horizontal (\(\sqrt{2gR} \lt v_0 \lt \sqrt{4gR}\)). It climbs into the upper half, comes to rest (\(v = 0\)) at some angle \(\theta_{\text{max}}\) from the upper vertical while the rod supports its radial weight via outward compression, and swings back down.</li>
+<li><strong>\(v_0 = \sqrt{4gR}\) (Limiting Case):</strong> The particle reaches the top-most point with \(v_{\text{top}} = 0\). At this instant, the rod exerts an upward (outward) compressive force \(F_{\text{rod}} = mg\) to balance gravity.</li>
+<li><strong>\(v_0 \gt \sqrt{4gR}\) (Complete Circular Loop):</strong> The particle crosses the top with \(v_{\text{top}} \gt 0\) and completes continuous vertical circles.</li>
+</ul>
+<h3>Tension vs. Compression in the Rod</h3>
+<p>
+This is a major analysis in this setup.
+</p>
+<p>
+From the previous setup (with a string), we know that if \(v_0 \ge \sqrt{5gR}\), the string remains taut throughout the loop—meaning there will never be any compression in the rod.
+</p>
+<p>
+Similarly, if \(v_0 \le \sqrt{2gR}\), the particle remains in the lower half (\(90^\circ \le \theta \le 180^\circ\) from the upper vertical), so there will never be any compression in the rod here either. In this case, the rod remains under tension (\(F_{\text{in}} \gt 0\)) throughout the oscillation, reaching \(F_{\text{in}} = 0\) only in the limiting case \(v_0 = \sqrt{2gR}\) at the horizontal position (\(\theta = 90^\circ\)).
+</p>
+<p>
+Compression occurs <strong>only</strong> in the intermediate regime \(\sqrt{2gR} \lt v_0 \lt \sqrt{5gR}\)—the exact speed window where a string would have gone slack.
+</p>
+<p>
+Measuring angle \(\theta\) from the <strong>upper vertical</strong> and taking the radially inward force \(F_{\text{in}}\) (tension pull force) exerted by the rod as positive:
+</p>
+\[
+F_{\text{in}} + mg\cos\theta = \frac{mv^2(\theta)}{R}
+\]
+<p>
+Using \(v^2(\theta) = v_0^2 - 2gR(1 + \cos\theta)\):
+</p>
+\[
+F_{\text{in}}(\theta) = \frac{mv_0^2}{R} - 2mg - 3mg\cos\theta
+\]
+<ul class="model-box">
+<li>If \(F_{\text{in}} \gt 0\), the rod pulls radially inward (<strong>tension pull</strong>).</li>
+<li>If \(F_{\text{in}} \lt 0\), the rod pushes radially outward (<strong>compression push</strong>).</li>
+</ul>
+<p>
+In the case of a rigid rod, for \(v_0 \gt \sqrt{4gR}\), the particle crosses the top-most point to perform full circular motion, and the pattern of \(\left(F_{\text{in}}(\theta),\, v(\theta)\right)\) simply repeats symmetrically on the other side of the top-most point.
+</p>
+<p>
+Therefore, we only need to study the ascending side in full, dividing the intermediate range \(\sqrt{2gR} \lt v_0 \lt \sqrt{5gR}\) further into two sub-regimes: \(\sqrt{2gR} \lt v_0 \le \sqrt{4gR}\) and \(\sqrt{4gR} \lt v_0 \lt \sqrt{5gR}\).
+</p>
+<p>
+This distinction arises because for \(v_0 \le \sqrt{4gR}\), the particle never crosses to the other side of the top-most point—it stops at or before the top and returns along the exact same path.
+</p>
+<p>
+This region \(\sqrt{2gR} \lt v_0 \le \sqrt{4gR}\) will have a minimum turning angle \(\theta_{\text{min}}\), similar to how the lower oscillatory region has a maximum turning angle \(\theta_{\text{max}}\).
+</p>
+<p>
+It is denoted \(\theta_{\text{min}}\) because \(\theta\) decreases in the upper region from \(90^\circ \to \theta_{\text{min}}\) as the particle climbs. Setting \(v(\theta_{\text{min}}) = 0\):
+</p>
+\[
+\cos\theta_{\text{min}} = \frac{v_0^2 - 2gR}{2gR}
+\]
+<p>
+<strong>Transition Angle:</strong> As the particle rises past the horizontal (\(\theta \lt 90^\circ\)), the rod transitions from tension to compression (\(F_{\text{in}} = 0\)) at:
+</p>
+\[
+\cos\theta_{\text{trans}} = \frac{v_0^2 - 2gR}{3gR}
+\]
+<ul class="model-box">
+<li><strong>Upper-Half Oscillation (\(\sqrt{2gR} \lt v_0 \le \sqrt{4gR}\)):</strong> Since \(\cos\theta_{\text{trans}} \lt \cos\theta_{\text{min}}\) (i.e., \(\theta_{\text{trans}} \gt \theta_{\text{min}}\)), the rising particle always crosses \(\theta_{\text{trans}}\) first — entering compression — before coming to rest at \(\theta_{\text{min}}\) (reaching \(\theta_{\text{min}} = 0^\circ\) with \(F_{\text{in}} = -mg\) in the limiting case \(v_0 = \sqrt{4gR}\)).</li>
+<li><strong>Full Loop with Upper Compression (\(\sqrt{4gR} \lt v_0 \lt \sqrt{5gR}\)):</strong> The particle crosses the top-most point and completes the full loop, with the rod remaining under compression across the symmetric upper arc \(-\theta_{\text{trans}} \lt \theta \lt \theta_{\text{trans}}\).</li>
+<li><strong>No Compression Regimes (\(v_0 \le \sqrt{2gR}\) and \(v_0 \ge \sqrt{5gR}\)):</strong> \(F_{\text{in}} \ge 0\) everywhere along the trajectory, so the rod remains strictly in tension.</li>
+</ul>
+</section>
+<footer>
+<hr>
+<p>By Hitendra K K</p>
+</footer>
+</div>
+</body>
+</html>
