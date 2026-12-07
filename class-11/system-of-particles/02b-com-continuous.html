@@ -16,66 +16,225 @@
 </nav>
 <h1>Continuous COM</h1>
 <p class="subtitle">
-COM of continuous mass distributions.
+Centre of mass of continuous mass distributions.
 </p>
 <section>
-<h2>Dimensions of Bodies</h2>
+<h2>Concept</h2>
 <p>
-A continuous body possesses an <strong>intrinsic dimension</strong>, which is independent of the space in which it is placed.
-</p>
-<p>
-For example, a straight rod is a one-dimensional body embedded in one-dimensional space.
-</p>
-<p>
-A semicircular arc of a ring is also a one-dimensional body, but it is embedded in two-dimensional space.
-</p>
-<p>
-Similarly, a piece of thread is intrinsically one-dimensional. When stretched straight, it lies in one-dimensional space. If it is coiled into a ball, it occupies a three-dimensional region of space, yet the body itself remains one-dimensional.
-</p>
-<p>
-This distinction is important because the type of mass density depends on the intrinsic dimension of the body, not on the dimension of the space it occupies. Therefore, every one-dimensional body is described using a <strong>linear mass density</strong>, irrespective of its shape.
-</p>
-<p>
-Consequently, an important skill in centre-of-mass problems is identifying the appropriate geometric parameter and expressing the infinitesimal length element \(dl\) in terms of it. This is analogous to identifying geometric constraints while solving mechanics problems.
+Continuous COM is about how we find the centre of mass of a continuous body — an object whose mass is spread out (distributed) smoothly across space rather than concentrated as a discrete point mass.
 </p>
 <div class="insightbox">
-Students memorize COM formulas like solid cone h/4, hollow cone h/3.<br>
-Then they expect derivation to be mostly similar but just about changing some numbers.<br>
-But, the model is entirely different because hollow cone is intrinsically 2D and solid cone is intrinsically 3D 
+In classical physics, we assume that space and time are continuous.<br>
+This is the main reason we use real numbers to represent them mathematically — because real numbers form a continuous line without gaps (in physics, "real" simply means anything that exists in physical space and time).<br>
+For other physical quantities distributed in space or time, we cannot automatically assume they are continuous — we have to check them separately.<br>
+Thus, space (and time) is continuous, but the physical body that exists in that space can be continuous or discrete.
 </div>
+<p>
+Because the mass is distributed continuously, we cannot add up individual particles one by one. Instead, we use integral calculus to add up tiny pieces of mass across the body.
+</p>
+<p>
+Remember what we do in kinematics. We break down total motion (displacement) into infinitesimal displacements over tiny intervals of time \(dt\) (in the time domain), and then add them all up using integration to get the total displacement:
+</p>
+\[
+d\vec{s} = \vec{v} \, dt \qquad \vec{s} = \int \vec{v} \, dt
+\]
+<p>
+When we do something similar for bodies with a continuous mass distribution in space — breaking the body into tiny pieces — each tiny piece is called a <strong>differential element</strong>, or simply an "element".
+</p>
+<p>
+It is called an element because it acts like a basic building block (similar to a unit cell).
+</p>
+<p>
+By repeating this basic shape across the region — sometimes with a gradual change in size, like thin circular discs stacked to form a cone — we build up the entire body.
+</p>
+<div class="insightbox">
+An element is chosen such that every part of it has the same relevant coordinate.<br>
+We will understand more through examples what we mean by "relevant coordinate" and how it makes integration simple.
+</div>
+<p>
+Just as we use velocity in kinematics as a bridging quantity to connect displacement with time, here we use <strong>density</strong> to connect mass with space.
+</p>
 </section>
 <section>
-<h2>Choosing the Infinitesimal Element</h2>
+<h2>Density and Dimension of Bodies</h2>
 <p>
-Once the intrinsic dimension of the body has been identified, the next step is to choose the appropriate infinitesimal element for integration.
+A continuous body has an <strong>intrinsic dimension</strong>, which does not depend on how the body is shaped or bent in physical space.
 </p>
 <p>
-The guiding principle is simple:
-</p>
-<div class="insightbox">
-The integration variable must move only along the region where the mass is distributed.
-</div>
-<p>
-If the mass is distributed along a curve, we use an infinitesimal length element \(dl\). If the mass is distributed over a surface, we use an infinitesimal area element \(dA\). If the mass is distributed throughout a volume, we use an infinitesimal volume element \(dV\).
+For example, a straight rod is a one-dimensional body occupying one-dimensional space. A semicircular wire (or arc of a ring) is also a one-dimensional body, even though it lies in two-dimensional space. Similarly, a piece of thread is intrinsically one-dimensional: when stretched straight, it lies along a one-dimensional line, and if coiled into a ball, it takes up a three-dimensional region of space—yet the thread itself is still a one-dimensional body.
 </p>
 <p>
-The external shape of the body is not the deciding factor. What matters is where the mass actually exists.
+This distinction is important because the type of mass density we use depends on the intrinsic dimension of the body, not on the space it occupies. For example, all one-dimensional bodies have <strong>linear mass density</strong>, regardless of their shape.
 </p>
+<h3>Types of Density</h3>
+<p>
+The definition of the centre of mass involves the product of mass and position vector—two different physical quantities.
+</p>
+<p>
+For a discrete point mass, the mass of the particle is independent of its position. For a continuous body, however, mass is built from the geometry of the body.
+</p>
+<p>
+This process requires a <strong>bridge</strong> between geometry and mass. This bridge is provided by the appropriate mass density:
+</p>
+\[
+dm = \lambda\,dl \qquad dm = \sigma\,dA \qquad dm = \rho\,dV
+\]
 <ul class="model-box">
-<li>A straight rod, a circular ring, a semicircular arc, a spring and a coiled wire are all one-dimensional bodies. In every case, the integration variable moves <strong>along the wire</strong>, so \(dm=\lambda\,dl\).</li>
-<li>A thin disc, a hollow sphere and a thin conical shell are two-dimensional bodies. Their mass is distributed over a surface, so \(dm=\sigma\,dA\).</li>
-<li>A solid sphere, a solid cylinder and a solid cone are three-dimensional bodies. Their mass occupies a volume, so \(dm=\rho\,dV\).</li>
+<li><strong>Linear distribution</strong> (rod, wire, ring): \(dm = \lambda\,dl\), where \(\lambda\) is the linear mass density (mass per unit length).</li>
+<li><strong>Surface distribution</strong> (disc, hollow cone, hollow sphere / shell): \(dm = \sigma\,dA\), where \(\sigma\) is the surface mass density (mass per unit area).</li>
+<li><strong>Volume distribution</strong> (solid sphere, solid cube, solid cone): \(dm = \rho\,dV\), where \(\rho\) is the volume mass density (mass per unit volume).</li>
 </ul>
 <p>
-To understand this better, consider a wire. If the wire is straight, the infinitesimal length element \(dl\) moves along a straight line. If the same wire is bent into a circular ring, a semicircular arc or any other curved shape, the integration variable is still \(dl\). The only difference is that \(dl\) now moves along the curved length of the wire rather than along a straight line.
+The geometric differential elements are \(dl\), \(dA\), and \(dV\), which are chosen based on the intrinsic dimension of the body.
 </p>
 <p>
-This is why the centre of mass of a ring is <strong>not</strong> obtained using the disc method. Although the ring encloses a circular region, its mass is distributed only along the circumference. Therefore, the infinitesimal element must move along the circumference, where the mass actually exists.
+Once we represent a continuous body as a collection of infinitesimal mass elements in space, we replace discrete summation with integration. In integral form, the position vector of the centre of mass is:
 </p>
+\[
+\vec{R}_{\text{CM}} = \frac{1}{M}\int \vec{r}\,dm
+\]
 <div class="insightbox">
-Many integration methods become obvious once the mass distribution is identified.<br>
-For example, the centre of mass of a ring is obtained by moving the infinitesimal element along its circumference—not by treating it as a disc.<br>
-Likewise, a hollow cone is analysed using surface elements, whereas a solid cone is analysed using volume elements.
+The geometric element of a 1D body will always be a tiny length \(dl\).<br>
+If the 1D body lies along a straight line (1D space), we only need one coordinate (such as \(x\)) to locate \(dl\) — like a straight rod.<br>
+If the 1D body curves through a plane (2D space), we need two coordinates (\(x\) and \(y\)) to locate \(dl\) — like a circular arc.
+</div>
+<h3>Relation Between Density Types</h3>
+<p>
+Many times, a real 3D rod is given in problems, which can confuse students.
+</p>
+<p>
+Consider a case where we take a material (such as stainless steel) with volume density \(\rho\) and use it to make straight rods of uniform cross-sectional area \(A\). Suppose two such rods are made with lengths \(L_1\) and \(L_2\), and we want to find the ratio of their masses, \(\dfrac{M_1}{M_2}\).
+</p>
+<p>
+Even though each rod is a 3D solid object, we only care about how its mass is distributed along its length—that is, its <strong>linear mass density (\(\lambda\))</strong>.
+</p>
+<p>
+We can write the masses \(M_1\) and \(M_2\) using volume density as:
+</p>
+\[
+M_1 = \rho \, A \, L_1 \qquad M_2 = \rho \, A \, L_2
+\]
+<p>
+Notice that we can group \(\rho A\) together to write linear density \(\lambda\) in terms of volume density \(\rho\):
+</p>
+\[
+\lambda = \rho \, A \implies M_1 = \lambda \, L_1 \qquad M_2 = \lambda \, L_2
+\]
+<p>
+Using this relation, we get:
+</p>
+\[
+\frac{M_1}{M_2} = \frac{L_1}{L_2}
+\]
+<p>
+We discuss this because exam questions often say, "a rod has linear density \(\lambda\)," which makes students wonder if the rod must be an imaginary 1D line with zero thickness. 
+</p>
+<p>
+In reality, a real 3D rod with uniform cross-section \(A\) can be modelled using \(\lambda = \rho A\) for simplicity, whenever its thickness is negligible compared to its length.
+</p>
+<p>
+Similarly, a thin sheet of thickness \(t\) can be modelled using surface density \(\sigma = \rho t\) .
+</p>
+</section>
+<section>
+<h2>Assigning Coordinates to an Element</h2>
+<p>
+The trickiest part of solving continuous COM problems is deciding how to set up and assign coordinates to the differential element. To see why this choice matters, let us compare two cases of the exact same uniform rod.
+</p>
+<p>
+<strong>Case 1:</strong> A uniform rod of length \(L\) and linear density \(\lambda\) is placed along the \(X\)-axis from \((0, 0)\) to \((L, 0)\).
+</p>
+<p>
+<strong>Case 2:</strong> The same uniform rod of length \(L\) and linear density \(\lambda\) is placed at an angle along the line \(y = 2x\), from \((0, 0)\) to \(\left(\dfrac{L}{\sqrt{5}}, \dfrac{2L}{\sqrt{5}}\right)\).
+</p>
+<p>
+In both cases, the coordinates of the COM look different because the rod is oriented differently in the coordinate system. For Case 1:
+</p>
+\[
+(x_{\text{COM}}, y_{\text{COM}}) = \left(\frac{L}{2}, 0\right)
+\]
+<p>
+For Case 2:
+</p>
+\[
+(x_{\text{COM}}, y_{\text{COM}}) = \left(\frac{L}{2\sqrt{5}}, \frac{L}{\sqrt{5}}\right)
+\]
+<p>
+We could make this look even harder by tilting the rod in 3D space. However, remember a key property of the centre of mass: for any rigid body, the physical location of the COM relative to the body itself never changes — only its coordinate numbers change when we tilt the axes.
+</p>
+<p>
+Because we are free to choose our coordinate axes, we follow a simple step-by-step approach:
+</p>
+<ol class="model-box">
+<li>Identify the intrinsic dimension of the body (for a rod, it is 1D).</li>
+<li>Choose the matching differential element (for a 1D body, it is \(dl\)).</li>
+<li>Align the coordinate axes with the body's natural symmetry so the math becomes as simple as possible.</li>
+</ol>
+<p>
+When deriving standard results, we always align the axes conveniently: we place a straight 1D rod along the \(X\)-axis (so \(dl = dx\)), and we place a flat 2D disc in the \(XY\)-plane. This is how we take advantage of a shape's symmetry.
+</p>
+<p>
+Notice that even if the rod is actually a solid 3D cylinder of uniform cross-section, aligning its central axis along the \(X\)-axis lets us treat it just like a compressed 1D rod along the \(X\)-axis, because by symmetry its COM must lie right on that central axis.
+</p>
+<p>
+We can, however, calculate the COM coordinates without aligning the axes with the body, by using hardcore maths. The guiding principle is: <strong>the differential element must trace only along the path or region where the mass actually lies.</strong>
+</p>
+<p>
+For example, in Case 2 above, the element \(dl\) has both an \(x\)-coordinate and a \(y\)-coordinate, and it moves along the line \(y = 2x\) (so \(dy = 2\,dx\)). Using the arc-length relation:
+</p>
+\[
+dl^2 = dx^2 + dy^2 = dx^2 + (2\,dx)^2 = 5\,dx^2 \implies dl = \sqrt{5}\,dx
+\]
+<p>
+Now we can integrate to find \(x_{\text{COM}}\):
+</p>
+\[
+x_{\text{COM}} = \frac{\int x \, dm}{\int dm} = \frac{\int x \, \lambda \, dl}{\int \lambda \, dl} = \frac{\lambda}{\lambda L} \int_{0}^{L/\sqrt{5}} x \left(\sqrt{5}\,dx\right) = \frac{\sqrt{5}}{L} \left[\frac{x^2}{2}\right]_{0}^{L/\sqrt{5}} = \frac{L}{2\sqrt{5}}
+\]
+<p>
+The key takeaway here is that the differential element \(dl\) in \(dm = \lambda\,dl\) is measured along the physical body — where the mass actually exists in space — and not along the coordinate axis. \(dl\) changes to define \(dm\), and not to determine its coordinate \((x, y, z)\).
+</p>
+<h3>Multi-Variable Calculus</h3>
+<p>
+For 2D bodies like a disc, the infinitesimal mass element \(dm = \sigma\,dA\) has 2 coordinates, and writing \(dA = dx\,dy\) would require multi-variable calculus (double integration) because \(x\) and \(y\) vary independently across the surface.
+</p>
+<p>
+Multi-variable calculus is out of syllabus. Instead, we bypass it by using two key ideas together:
+</p>
+<ul class="model-box">
+<li><strong>Choosing a 1D-parameterized element:</strong> Rather than chopping the 2D surface into tiny \(dx\,dy\) squares, we slice the body into strips or rings whose size and position depend on just <strong>one variable</strong> (for example, slicing a semicircular disc of radius \(R\) into thin concentric semicircular rings of radius \(r\) and thickness \(dr\), so \(dA = \pi r\,dr\)).</li>
+<li><strong>Using the COM replacement property:</strong> Since each thin ring is itself a 1D subsystem whose centre of mass we already know (\(y_{\text{ring}} = \dfrac{2r}{\pi}\)), we replace the entire ring by a point mass \(dm = \sigma(\pi r\,dr)\) placed at its own COM, reducing the problem to a simple single-variable integral over \(r\).</li>
+</ul>
+<p>
+Using these integration tricks and COM properties, we can easily determine the COM of a semicircular disc of radius \(R\) and uniform surface density \(\sigma\) — as well as 3D bodies like solid cones and hemispheres — without ever needing multi-variable calculus.
+</p>
+</section>
+<section>
+<h2>Standard Results</h2>
+<h3>Uniform Bodies with Symmetry</h3>
+<p>
+For any uniform body with a geometrical centre of symmetry, the COM lies at the geometric centre. This includes:
+</p>
+<ul>
+<li>Uniform rod → midpoint</li>
+<li>Uniform rectangular plate → intersection of diagonals</li>
+<li>Uniform disc / ring → centre</li>
+<li>Uniform sphere / spherical shell → centre</li>
+<li>Uniform cube → body centre</li>
+</ul>
+<h3>Bodies Without Full Symmetry</h3>
+<ul>
+<li>Semicircular ring of radius \(R\): \(y_{\text{CM}} = \dfrac{2R}{\pi}\) from centre</li>
+<li>Semicircular disc of radius \(R\): \(y_{\text{CM}} = \dfrac{4R}{3\pi}\) from centre</li>
+<li>Hemisphere (solid) of radius \(R\): \(y_{\text{CM}} = \dfrac{3R}{8}\) from centre</li>
+<li>Hemispherical shell of radius \(R\): \(y_{\text{CM}} = \dfrac{R}{2}\) from centre</li>
+<li>Triangular lamina: at the centroid (intersection of medians), \(\frac{1}{3}\) of the way from each side</li>
+<li>Solid cone of height \(h\): \(y_{\text{CM}} = \dfrac{h}{4}\) from base</li>
+<li>Hollow cone of height \(h\): \(y_{\text{CM}} = \dfrac{h}{3}\) from base</li>
+</ul>
+<div class="insightbox">
+These results are derived by integration and should be memorised for rapid use in exam problems.<br>
+The pattern is clear: hollow bodies have their COM further from the base than solid bodies.
 </div>
 </section>
 <footer>

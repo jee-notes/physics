@@ -19,74 +19,118 @@
 Centre of Mass Location and Characteristics.
 </p>
 <section>
-<h2>Definition</h2>
+<h2>Concept</h2>
 <p>
-The <strong>centre of mass (COM)</strong> of a system of particles is the point about which the vector sum of the mass moments of all particles is zero.
+Centre of mass is a mathematical concept used to represent a collection (or system) of particles as a single point.
 </p>
 <div class="insightbox">
-It is spelled "center" as per American English and "centre" as per British English.<br>
-Pronunciation is same in both versions.
+It is spelled "center" in American English and "centre" in British English.<br>
+The pronunciation is the same in both versions.
+</div>
+<p>
+Suppose we want to compare the performance of two different batches (collections) of students who took a physics exam, based on their individual scores.
+</p>
+<p>
+Instead of comparing every student's score one by one, we can define a single mathematical quantity called the <strong>"average score of the batch"</strong> to represent the entire group.
+</p>
+<p>
+We can then use this single number to easily compare different batches.
+</p>
+<p>
+Centre of mass is a similar idea in the sense that it gives us a single representative point for an entire system of point masses.
+</p>
+<p>
+However, in physics, mathematics is always applied to the real world, so every mathematical quantity must have a clear physical meaning. Measurable quantities must be real numbers.
+</p>
+<p>
+We cannot write negative numbers using the imaginary unit \(i\) just because \(i^2 = -1\). For example, we don't say, "The freezing point of pure ethanol is \(-114.14^\circ\text{C} = (i^2)\,114.14^\circ\text{C}\)."
+</p>
+<p>
+Similarly, we do not define centre of mass just because it's a math trick; we define it because it has a physical meaning in dynamics (the study of motion and forces), which we will explore in later topics.
+</p>
+<p>
+In this topic, we will first learn the mathematical definition of the centre of mass and study its key characteristics.
+</p>
+</section>
+<section>
+<h2>Definition</h2>
+<p>
+The <strong>centre of mass (COM)</strong> of a system of particles (or point masses) is the point about which the vector sum of the mass moments of all particles is zero.
+</p>
+<div class="insightbox">
+Thus, the centre of mass is a special point (or location) in space having a specific position vector.
 </div>
 <p>
 Consider a system of \(n\) particles having masses \(m_1, m_2, \ldots, m_n\) located at position vectors \(\vec{r}_1, \vec{r}_2, \ldots, \vec{r}_n\) with respect to a chosen origin.
 </p>
 <p>
+This definition of centre of mass uses the idea of a <strong>mass moment</strong>. We intentionally use this definition to understand what "moment of something" means in physics. In Class 12 physics, we have moment of charge (electric dipole moment), and later in the Rotational Motion chapter, we have moment of vector quantities like linear momentum (angular momentum) and force (torque).
+</p>
+<p>
+The moment of mass is a quantity that combines the location (information) of a point mass (its position vector) with the amount of mass it has.
+</p>
+<p>
+If a point mass \(m_1\) is at a location with position vector \(\vec{r}_1\), then its moment of mass about the origin is given by:
+</p>
+\[
+\text{Moment of } m_1 = m_1\vec{r}_1
+\]
+<p>
+Notice two important things here: first, a moment always depends on the chosen origin (since \(\vec{r}_1\) is measured from the origin). Second, for a scalar quantity like mass, taking its moment simply means scaling its position vector by the scalar's value.
+</p>
+<p>
 Let the position vector of the centre of mass be \(\vec{r}_c\). If \(\vec{r}_{ic}\) denotes the position vector of the \(i^{\text{th}}\) particle with respect to the centre of mass, then by definition,
 </p>
 \[
-\sum_{i=1}^{n} m_i \vec{r}_{ic}=0.
+\sum_{i=1}^{n} m_i \vec{r}_{ic} = 0
 \]
 <p>
-Since
+Since the relative position vector is
 </p>
 \[
-\vec{r}_{ic}=\vec{r}_i-\vec{r}_c
+\vec{r}_{ic} = \vec{r}_i - \vec{r}_c
 \]
 <p>
-substituting into the above equation gives
+substituting this into the equation gives
 </p>
 \[
-\sum_{i=1}^{n}m_i(\vec{r}_i-\vec{r}_c) = 0
+\sum_{i=1}^{n} m_i(\vec{r}_i - \vec{r}_c) = 0
 \]
 <p>
 Expanding the summation,
 </p>
 \[
-\sum_{i=1}^{n}m_i\vec{r}_i  - \vec{r}_c\sum_{i=1}^{n}m_i = 0
+\sum_{i=1}^{n} m_i\vec{r}_i - \vec{r}_c\sum_{i=1}^{n} m_i = 0
 \]
 <p>
 Hence, the position vector of the centre of mass is
 </p>
 \[
-\boxed{\vec{r}_c = \vec{r}_{\text{CM}} = \frac{\sum_{i=1}^{n}m_i\vec{r}_i}{\sum_{i=1}^{n}m_i} = \frac{1}{M}\sum_{i=1}^{n}m_i\vec{r}_i}
+\boxed{\vec{r}_c = \vec{r}_{\text{CM}} = \frac{\sum_{i=1}^{n} m_i\vec{r}_i}{\sum_{i=1}^{n} m_i} = \frac{1}{M}\sum_{i=1}^{n} m_i\vec{r}_i}
 \]
 <div class="insightbox">
-The quantity \(\displaystyle \sum m_i\vec{r}_i\) is the <strong>total mass moment</strong> of the system about the chosen origin.<br>
-Thus, the centre of mass is obtained by dividing the total mass moment by the total mass of the system.
+The quantity \(\displaystyle \sum_{i=1}^{n} m_i\vec{r}_i\) is the <strong>total mass moment</strong> of the system about the chosen origin.<br>
+Thus, the position vector of the centre of mass is obtained by dividing the total mass moment by the total mass \(M\) of the system.
 </div>
 </section>
 <section>
 <h2>Characteristics of the Centre of Mass</h2>
 <p>
-The centre of mass possesses several important properties that can be understood most easily by considering simple two-particle and three-particle systems.
+The centre of mass has several important properties that are explained using simple two-particle and three-particle systems.
+</p>
+<p>
+These characteristics are the most important part of this topic, and most of this topic is spent explaining them. In fact, these very properties are what make the centre of mass such a useful physical quantity in mechanics.
 </p>
 <ul class="model-box">
-<li>
-<strong>Towards the heavier particle:</strong> The centre of mass always lies closer to the heavier particle or, more generally, towards the heavier region of the mass distribution.
-</li>
-<li>
-<strong>Between the particles:</strong> For a two-particle system, the centre of mass always lies on the line joining the two particles. More generally, it lies within the overall region occupied by the mass distribution.
-</li>
-<li>
-<strong>Independent of the choice of origin:</strong> The relative position of the centre of mass within a system depends only on the mass distribution and is completely independent of the origin chosen to describe the position vectors.
-</li>
-<li>
-<strong>Collection is replaceable by point mass at centre of mass:</strong> While determining the centre of mass of a larger system, an entire subsystem may be replaced by a single point mass equal to its total mass placed at the centre of mass of that subsystem. This greatly simplifies the analysis of composite bodies.
-</li>
+<li><strong>Closer to the heavier particle:</strong> The centre of mass always lies closer to the heavier particle — or, more generally, closer to the heavier side of the mass distribution.</li>
+<li><strong>Between the particles:</strong> For a two-particle system, the centre of mass always lies on the straight line joining the two particles, somewhere between them. More generally, for any system of particles, it always lies inside the outer boundary enclosing all the particles (even if there is no actual material at that exact point, such as at the centre of a hollow ring).</li>
+<li><strong>Independent of the choice of origin:</strong> The physical location of the centre of mass relative to the particles depends only on how the mass is distributed. It does not depend on which origin you pick to measure the position vectors.</li>
+<li><strong>A group of particles can be replaced by a single point mass:</strong> When finding the centre of mass of a larger system, you can replace any smaller group (subsystem) of particles with a single point mass equal to the total mass of that group, placed at that group's own centre of mass. This makes solving problems with complex or combined bodies much easier.</li>
 </ul>
 <div class="insightbox">
-Changing the origin changes the numerical values of the position vectors of every particle as well as that of the centre of mass by exactly the same amount.<br>
-Consequently, the relative location of the centre of mass within the system remains unchanged.
+If you shift the origin, the position vectors of all the particles and the position vector of the centre of mass shift by the exact same vector.<br>
+As a result, the relative position of the centre of mass with respect to the particles stays completely unchanged.<br>
+Because its relative position never changes, we often choose the centre of mass itself as our origin — which makes the total mass moment zero and simplifies calculations.
 </div>
 </section>
 <section>
@@ -247,77 +291,6 @@ x_s = \frac{{M'}_{\text{S}} {x'}_{s} - m_{\text{p}} {x}_{p} }{{M'}_{\text{S}} - 
 \[
 y_s = \frac{{M'}_{\text{S}} {y'}_{s} - m_{\text{p}} {y}_{p} }{{M'}_{\text{S}} - m_{\text{p}}}
 \]
-</section>
-<section>
-<h2>Continuous Bodies</h2>
-<p>
-So far, we have considered systems consisting of a finite number of discrete particles. We now extend the idea of the centre of mass to <strong>continuous bodies</strong>, whose mass is continuously distributed in space.
-</p>
-<p>
-The definition of the centre of mass involves the product of two different physical quantities, namely mass and position vector. For discrete particles, the masses are already known. For a continuous body, however, mass itself must first be constructed from the geometry of the body.
-</p>
-<p>
-This construction requires a <strong>bridge</strong> between geometry and mass. The bridge is provided by the appropriate mass density:
-</p>
-\[
-dm=\lambda\,dl\qquad dm=\sigma\,dA\qquad dm=\rho\,dV
-\]
-<p>
-This idea is exactly analogous to the role of instantaneous velocity in kinematics. There, time is the continuous quantity, and velocity acts as the bridge that constructs displacement through
-</p>
-\[
-d\vec{s}=\vec{v}\,dt
-\]
-<p>
-Here, space is the continuous quantity, and density acts as the bridge that constructs mass through infinitesimal geometric elements. In this way, the continuity of space is transferred to mass, allowing mass to be treated as a continuous distribution.
-</p>
-<p>
-Once the body has been represented as a continuous distribution of infinitesimal mass elements, the discrete summation naturally becomes an integration. Thus, the definition of the centre of mass becomes
-</p>
-\[
-\vec{R}_{\text{CM}} = \frac{1}{M}\int \vec{r}\,dm
-\]
-<p>
-Depending on the nature of the distribution, the infinitesimal mass element is written as
-</p>
-<ul class="model-box">
-<li><strong>Linear distribution</strong> (rod, wire): \(dm=\lambda\,dl\), where \(\lambda\) is the linear mass density.</li>
-<li><strong>Surface distribution</strong> (disc, plate): \(dm=\sigma\,dA\), where \(\sigma\) is the surface mass density.</li>
-<li><strong>Volume distribution</strong> (sphere, cube): \(dm=\rho\,dV\), where \(\rho\) is the volume mass density.</li>
-</ul>
-<div class="insightbox">
-Bridge quantities transfer continuity from one physical quantity to another.<br>
-Velocity transfers the continuity of time to displacement, while density transfers the continuity of geometry to mass.<br>
-Once the new quantity becomes continuously distributed, its infinitesimal contributions can be accumulated by integration.
-</div>
-</section>
-<section>
-<h2>Standard Results</h2>
-<h3>Uniform Bodies with Symmetry</h3>
-<p>
-For any uniform body with a geometrical centre of symmetry, the COM lies at the geometric centre. This includes:
-</p>
-<ul>
-<li>Uniform rod → midpoint</li>
-<li>Uniform rectangular plate → intersection of diagonals</li>
-<li>Uniform disc / ring → centre</li>
-<li>Uniform sphere / spherical shell → centre</li>
-<li>Uniform cube → body centre</li>
-</ul>
-<h3>Bodies Without Full Symmetry</h3>
-<ul>
-<li>Semicircular ring of radius \(R\): \(y_{\text{CM}} = \dfrac{2R}{\pi}\) from centre</li>
-<li>Semicircular disc of radius \(R\): \(y_{\text{CM}} = \dfrac{4R}{3\pi}\) from centre</li>
-<li>Hemisphere (solid) of radius \(R\): \(y_{\text{CM}} = \dfrac{3R}{8}\) from centre</li>
-<li>Hemispherical shell of radius \(R\): \(y_{\text{CM}} = \dfrac{R}{2}\) from centre</li>
-<li>Triangular lamina: at the centroid (intersection of medians), \(\frac{1}{3}\) of the way from each side</li>
-<li>Solid cone of height \(h\): \(y_{\text{CM}} = \dfrac{h}{4}\) from base</li>
-<li>Hollow cone of height \(h\): \(y_{\text{CM}} = \dfrac{h}{3}\) from base</li>
-</ul>
-<div class="insightbox">
-These results are derived by integration and should be memorised for rapid use in exam problems.<br>
-The pattern is clear: hollow bodies have their COM further from the base than solid bodies.
-</div>
 </section>
 <section>
 <h2>COM of Bodies with Cavities</h2>
