@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Vector Operations | Maths of Space</title>
+<title>Maths of Space | Vector</title>
 <link rel="stylesheet" href="./assets/css/style.css">
 <script src="./assets/js/math.js"></script>
 </head>
@@ -16,267 +16,321 @@
 </nav>
 <h1>Vector as Mathematization of Space</h1>
 <p class="subtitle">
-How geometry of space becomes algebra.
+How vectors provide a mathematical language for spatial quantities and relationships.
 </p>
 <section>
-<h2>Space is Geometry first, then Algebra</h2>
+<h2>Concept</h2>
 <p>
-Before we introduce vectors, let us pause and think about space itself. Mathematics does not create space — it only helps us describe it. So first we ask: what does space naturally allow us to experience?
+Mathematics provides different frameworks for representing physical space.
 </p>
 <p>
-Whenever we talk about something in space, two basic ideas are always present:
+<strong>Geometry</strong> describes spatial objects and their relationships through concepts such as points, lines, planes, angles, lengths, areas, and volumes.
 </p>
-<ul>
-<li><strong>Extent</strong> — how much (length, distance, magnitude).</li>
-<li><strong>Orientation</strong> — where (direction in space).</li>
+<p>
+<strong>Coordinate geometry</strong> introduces a reference frame and assigns numerical coordinates to spatial locations. This allows us to describe geometric relationships using numbers, algebraic operations, and equations.
+</p>
+<p>
+<strong>Vector mathematics</strong> provides another mathematical framework. It allows us to represent directed spatial quantities and mathematically describe how they combine and relate to one another.
+</p>
+<p>
+To understand what a vector represents, let us first examine what information is required to describe a displacement.
+</p>
+<p>
+Whenever we describe a displacement, two basic pieces of information are needed:
+</p>
+<ul class="model-box">
+<li><strong>Extent (Magnitude)</strong> — how much displacement occurs.</li>
+<li><strong>Orientation (Direction)</strong> — in which direction the displacement occurs.</li>
 </ul>
 <p>
-Suppose I tell you: “Move 5 meters.” You will immediately ask, “Which direction?” The statement feels incomplete. But if I say, “Move 5 meters east,” now the instruction is complete. I have told you both how much and where.
+Suppose I tell you: "Move \(5\text{ meters}\)." You will immediately ask, "In which direction?" The statement is incomplete because magnitude alone does not specify the displacement.
 </p>
 <p>
-So any spatial description automatically contains two parts: a magnitude and a direction. Geometry gives us this structure naturally, even before algebra enters the picture.
+But if I say, "Move \(5\text{ meters}\) east," the instruction is now complete. I have specified both how much and in which direction.
+</p>
+<p>
+A vector is the mathematical object that captures these two pieces of information together. It allows us to represent directed spatial quantities as single mathematical entities and study their geometrical relationships through mathematical operations.
 </p>
 <div class="insightbox">
-Space = Extent + Orientation. Vectors appear when we decide to describe both using mathematics.
+A directed spatial quantity has both magnitude and orientation.<br>
+A vector provides a mathematical representation of both together.
 </div>
 <p>
-Now notice something interesting. The word “east” is not the same as the word “right.”
+Now notice an important distinction: the word "east" is not the same as the word "right."
 </p>
 <p>
-“East” is a fixed direction. It does not change from person to person. It is the same everywhere. But “right” depends on how someone is facing.
+"East" identifies a geographical reference direction. "Right," on the other hand, depends on how an observer is facing.
 </p>
 <p>
-If a person is facing North, then East is to their right.  
-If they face South, East becomes left.  
-If they face West, East is behind them.  
-If they face East, East is forward.
+If you face North, East is to your right. If you face South, East is to your left. If you face West, East is behind you. If you face East, East is straight ahead.
 </p>
 <p>
-So “right” depends on the observer, but “east” does not. In that sense, “east” behaves like a standard direction in space — just like “5 meters” behaves like a standard length. One tells us how far; the other tells us which way.
-</p>
-<p>
-When we build mathematics, we need a way to encode both of these clearly and consistently.
+Thus, "right" is observer-dependent, whereas East is fixed relative to the chosen geographical reference. This illustrates an important point: to describe directions consistently, we need a common reference orientation, just as we need a standard unit of length to describe magnitudes consistently.
 </p>
 </section>
 <section>
 <h2>Arithmetization of Extent</h2>
 <p>
-Let us first understand how length becomes a number.
+Let us see how geometrical length can be represented numerically.
 </p>
 <p>
-Suppose you draw two line segments on paper. You can compare them. One may be longer, shorter, or equal. You can place one after another and form a longer segment. You can also say one segment is twice another.
+Suppose you draw two line segments on paper. You can compare their lengths directly: one may be longer, shorter, or equal to the other. You can also place them end-to-end to form a longer segment, or observe that one segment is twice as long as another.
 </p>
 <p>
-All these operations — comparing, adding, scaling — suggest something important. Length behaves in a way that can be captured numerically.
+These geometrical relationships can be expressed numerically. To do so, we first choose a standard length as our unit of measurement.
 </p>
 <p>
-If one segment is twice another, we do not need to draw both every time. We simply say its length is 2 units instead of 1 unit. In this way, geometry slowly turns into arithmetic.
+For example, if we choose a particular segment as our unit length, another segment twice as long can be assigned a numerical value of \(2\). Its length is then expressed as \(2\text{ units}\).
 </p>
 <p>
-This idea leads to the number line.
+In general, the length of a segment can be expressed as:
+</p>
+\[
+L = n\,u
+\]
+<p>
+Here, \(u\) is the chosen unit of length and \(n\) is its numerical value. The unit provides the physical reference, while the number tells us how many times that unit is contained in the measured length.
 </p>
 <p>
-On a number line, every point represents a certain distance from a chosen reference point (usually zero). Moving to the right increases length positively. Moving to the left decreases it. Addition of numbers corresponds to joining lengths.
+This numerical representation allows geometrical relationships to be handled arithmetically. Comparing lengths becomes comparing numbers, joining successive lengths becomes addition, and scaling a length becomes multiplication.
 </p>
 <p>
-So the number line is not just a drawing — it is the algebraic encoding of pure extent. It allows us to replace physical segments with real numbers.
+The number line takes this idea a step further. We choose an origin (zero) and a positive direction along a straight line. Every point can now be assigned a signed numerical coordinate relative to that origin.
 </p>
 <p>
-In this way:
+The magnitude of the coordinate tells us the distance from the origin, while its sign tells us on which side of the origin the point lies. Thus, the number line combines numerical representation of extent with a reference orientation along the line.
 </p>
 <p>
-Extent → Real Numbers (ℝ)
+It also makes the composition of one-dimensional displacements algebraic: moving in the positive direction adds a positive number, while moving in the opposite direction adds a negative number.
 </p>
-<p>
-Length, which was originally geometric, becomes arithmetic.
-</p>
+<div class="insightbox">
+A chosen unit allows geometrical length to be represented numerically.<br>
+A reference origin and orientation extend this representation to signed positions and displacements.
+</div>
 </section>
 <section>
 <h2>Arithmetization of Direction</h2>
 <p>
-Now comes the more subtle part — direction.
+We have seen how geometrical lengths can be represented numerically. A signed position or displacement along a straight line can take any real value, extending indefinitely in either direction.
 </p>
 <p>
-Unlike length, direction cannot be described by a single number in the same simple way. There is no natural ordering of directions. We cannot say east is "greater" than north. Directions do not behave like quantities that increase or decrease.
+Direction, however, has a different mathematical character. Unlike a numerical coordinate, it does not extend indefinitely. When we rotate an arrow through one complete revolution, it returns to its original orientation. Thus, angular representation is cyclic: after \(360^\circ\) (\(2\pi\text{ radians}\)), the same direction repeats.
 </p>
 <p>
-Instead, directions are distinguished by how they are oriented relative to one another. And the natural way to compare orientations is through angles.
+Let us see how this idea allows us to represent all possible directions in two and three dimensions.
+</p>
+<h3>Direction in 2D: The Unit Circle</h3>
+<p>
+Imagine standing at a point and rotating an arrow around you while keeping its length fixed. As the arrow turns, its tip traces a circle.
 </p>
 <p>
-In two dimensions, imagine standing at a point and looking in different directions. As you slowly rotate, your facing direction changes continuously. All possible directions you can face lie along a circle around you.
+If we choose the arrow's length to be \(1\), its tip traces a circle of radius \(1\), called the <strong>unit circle</strong>.
 </p>
 <p>
-If we draw a circle of radius 1 (a unit circle), every point on that circle corresponds to exactly one direction. Rotating by an angle changes your direction. So in two dimensions, direction is encoded by angle — and visually represented by the unit circle. We often talk about a 360 degree viewpoint  or coverage. It simply means that all directions are covered.
+Every point on this circle corresponds to one possible direction from its centre. By choosing a reference direction, we can specify any other direction through the angle of rotation from that reference.
 </p>
 <p>
-In three dimensions, something similar happens. From a single point, you can look in infinitely many directions — not just in a flat circle, but in all directions around you. These directions form a sphere. If we take a sphere of radius 1 (a unit sphere), every point on that sphere corresponds to one possible direction in space.
+A complete revolution covers every possible direction in the plane:
+</p>
+\[
+0 \leq \theta \lt 2\pi
+\]
+<p>
+The starting and ending orientations are identical, which is why \(0\) and \(2\pi\) represent the same direction.
 </p>
 <p>
-A unit vector is simply a mathematical symbol that represents one such direction. Its magnitude is 1, so it carries no information about length — only orientation.
+Thus, in two dimensions, the unit circle provides a geometrical representation of all possible directions, while an angle provides their numerical specification.
+</p>
+<h3>Extending the Idea to 3D: The Unit Sphere</h3>
+<p>
+In three dimensions, the same idea expands into space. From a single point, an arrow of fixed unit length can point in any direction around us. Its tip can occupy any point on the surface of a sphere of radius \(1\), called the <strong>unit sphere</strong>.
 </p>
 <p>
-So we can say:
+Every point on this sphere corresponds to one possible direction from its centre. Thus, the unit sphere provides a geometrical representation of all possible directions in three-dimensional space.
 </p>
 <p>
-Direction → Unit Circle (2D) / Unit Sphere (3D)
+However, there is an important difference between 2D and 3D. In two dimensions, the plane of rotation is already fixed. We can rotate our reference arrow within that plane to cover all possible directions.
 </p>
+<p>
+In three dimensions, rotations can take place in different planes. Therefore, representing all possible directions using the unit sphere is sufficient as a geometrical description, but when we want to describe a rotation from one direction to another, we must also identify the plane in which that rotation occurs.
+</p>
+<p>
+Consider two non-collinear directions originating from the same point (if they lie along the same line, the angle between them is simply \(0^\circ\) or \(180^\circ\)). Together, they define a unique plane. We can take one direction as a reference line and measure the angular separation of the other direction within this plane.
+</p>
+<p>
+Thus, an operational description of direction in three dimensions involves two geometrical elements:
+</p>
+<ul class="model-box">
+<li><strong>Plane:</strong> Identifies the plane in which the rotation takes place.</li>
+<li><strong>Reference line and angle:</strong> Specify the orientation of the required direction within that plane.</li>
+</ul>
 <div class="insightbox">
-<p>
-Just as the number line encodes length, the unit circle encodes direction.
-</p>
-<p>
-Even in three dimensions, the angle between two directions is always measured in the plane containing them — so direction is fundamentally described using plane angles, not solid angles.
-</p>
+In 2D, the unit circle represents all possible directions. In 3D, the unit sphere serves the same purpose.<br>
+A single direction corresponds to one point on the sphere, whereas a solid angle represents a spread of directions (a patch on the sphere).<br>
+Any two non-collinear directions, together with their common origin, determine a plane. Therefore, the angle between two directions is always an ordinary plane angle, even in 3D.
 </div>
+<p>
+A unit vector represents one particular direction geometrically. It is a directed line segment of unit length from the centre to a point on the unit circle or unit sphere. Because its magnitude is \(1\), it carries no information about the extent of a physical quantity—only its orientation.
+</p>
 </section>
 <section>
 <h2>Combining Extent and Direction</h2>
 <p>
-A vector is formed when we combine magnitude and direction into a single object.
+We have separately established mathematical representations for extent and direction. We can now combine them to represent a directed spatial quantity.
+</p>
+<p>
+The key idea is to introduce a mathematical vector whose magnitude is fixed at \(1\). Such a vector is called a <strong>unit vector</strong>. Since its magnitude is already fixed, it carries only directional information.
+</p>
+<p>
+This gives us a way to represent direction independently of magnitude. Once a direction is represented by a unit vector, we can obtain a vector of any desired magnitude simply by multiplying it by a scalar.
 </p>
 \[
-\vec{A} = A \hat{a}
+\boxed{\vec{A} = A\hat{a}}
 \]
 <p>
 Here:
 </p>
-<ul>
-<li>\( A \) represents extent (a scalar magnitude).</li>
-<li>\( \hat{a} \) represents pure orientation (a unit direction).</li>
+<ul class="model-box">
+<li>\(A\) is a non-negative scalar representing the magnitude.</li>
+<li>\(\hat{a}\) is a unit vector representing the direction.</li>
 </ul>
 <p>
-This combination transforms geometry into algebra. A spatial displacement becomes something we can calculate with.
+Notice what this representation accomplishes: the unit vector fixes the orientation, while the scalar determines the extent. Changing the scalar changes the magnitude without changing the direction.
 </p>
 <p>
-Geometrically:
+For example, all the following mathematical vectors have the same direction:
 </p>
-<ul>
-<li>Magnitude stretches along a direction.</li>
-<li>Direction determines orientation in space.</li>
-</ul>
+\[
+\vec{A} = 2\hat{a} \qquad \vec{B} = 5\hat{a} \qquad \vec{C} = 10\hat{a}
+\]
 <p>
-Algebraically:
-</p>
-<ul>
-<li>Magnitude becomes a number.</li>
-<li>Direction becomes a unit vector symbol.</li>
-</ul>
-</section>
-<section>
-<h2>Why Addition is Possible</h2>
-<p>
-Now let us think about movement. Suppose you walk 2 steps forward and then 1 more step forward. What really happened? You simply walked 3 steps forward. Nothing mysterious.
+Their magnitudes differ, but they share the same unit vector. We can therefore reuse a single mathematical representation of direction for different vectors, even when they represent different physical quantities.
 </p>
 <p>
-If you walk 2 steps forward and then 1 step backward, you effectively walked 1 step forward. Along a straight line, everything reduces to simple addition and subtraction.
+Geometrically, scalar multiplication stretches or shrinks the unit vector to the required length without changing its orientation.
 </p>
 <p>
-But space allows something more interesting. Suppose you walk 2 steps north and then 1 step east. Your final position is not purely north or purely east. It is somewhere diagonally from where you started.
-</p>
-<p>
-Space allows movements in different directions to combine into one overall movement. That is a geometric fact. It happens physically whether or not we write equations for it.
-</p>
-<p>
-Vector addition is simply our mathematical way of describing this head-to-tail combination of movements.
+Thus, a unit vector is much more than an arrow of unit length. It provides a way to separate directional information from magnitude, allowing any non-zero vector to be represented as the product of these two mathematical ingredients.
 </p>
 <div class="insightbox">
-Vector algebra is not invented out of thin air. It is a way of describing how space naturally allows movements to combine.
+A unit vector isolates direction from magnitude.<br>
+Scalar multiplication attaches the required magnitude to that direction.<br>
+This is the mathematical construction behind the representation of a vector as magnitude multiplied by a unit vector.
 </div>
+</section>
+<section>
+<h2>Composition of Displacements</h2>
 <p>
-When we write something like 2N + 1E, we are just encoding what actually happened in space. Later, we will learn how to calculate the total displacement and how much of it lies in one particular direction. But the basic idea comes from experience: space allows independent directions to combine.
+We have seen how vectors represent directed spatial quantities. But why do we need a separate mathematical framework for these quantities? What makes vector mathematics particularly suitable for describing space?
 </p>
 <p>
-So addition works because space itself allows composition of directions. Algebra simply follows geometry.
+To understand this, let us examine how displacement behaves in physical space.
+</p>
+<p>
+Consider a displacement of \(2\text{ m}\) North. This displacement could occur anywhere. Its starting location may change, but as long as its magnitude and direction remain the same, the displacement itself remains unchanged.
+</p>
+<p>
+Thus, displacement is independent of its location. It is characterized by its magnitude and direction, rather than by the particular position where it occurs. This is precisely the kind of quantity that a vector represents.
+</p>
+<p>
+Now consider successive displacements. Suppose you walk \(2\text{ m}\) North and then \(1\text{ m}\) East. The first displacement takes you from your initial position to an intermediate position. The second begins exactly where the first ends.
+</p>
+<p>
+Your final position is neither purely North nor purely East. The two successive displacements together produce a single net displacement from your initial position to your final position.
+</p>
+<p>
+Notice the geometrical relationship: the two displacements are connected head-to-tail. The endpoint of the first displacement is the starting point of the second. The overall displacement connects the starting point of the first to the endpoint of the second.
+</p>
+<p>
+This is not an arbitrary convention introduced for drawing vector diagrams. It reflects how successive displacements are actually connected in physical space. Scientists observed this consistent behaviour of movement and expressed it mathematically through the <strong>triangle law of vector addition</strong>.
+</p>
+<p>
+When more than two successive displacements are involved, the same geometrical relationship extends to a sequence of connected arrows. This is expressed through the <strong>polygon law of vector addition</strong>.
+</p>
+<div class="insightbox">
+The triangle and polygon laws describe an observed property of physical space: successive displacements connect head-to-tail and combine into a single net displacement.<br>
+They are called laws because they express this consistent physical behaviour, rather than arbitrary rules invented for manipulating mathematical symbols.
+</div>
+<p>
+This is precisely why vectors are such a convenient mathematical tool for representing displacement. A vector represents magnitude and direction independently of location. Its representative arrow can therefore be shifted parallel to itself without changing the vector.
+</p>
+<p>
+We can use this property to arrange successive displacement vectors head-to-tail, matching their actual geometrical relationship in physical space. The resultant vector, joining the tail of the first to the head of the last, represents the overall displacement.
+</p>
+<p>
+Thus, <strong>vector addition</strong> is the mathematical operation that represents the composition of displacements. Its geometrical construction follows the triangle or polygon law, depending on the number of successive displacements involved.
+</p>
+<p>
+When we write
+</p>
+\[
+\vec{A} + \vec{B} = \vec{R}
+\]
+<p>
+we are using a mathematical operation to represent how two successive displacements combine into a single resultant displacement.
+</p>
+<p>
+Later, we will learn how to calculate the magnitude and direction of this resultant and determine how much of it lies along any chosen direction. For now, the important idea is that vector mathematics provides a convenient way to represent and investigate how displacement behaves in physical space.
 </p>
 </section>
 <section>
 <h2>Why Orthogonality Matters</h2>
 <p>
-Now we come to something very important — perpendicular directions.
+We have seen how vector mathematics represents the composition of successive displacements. But space has other geometrical properties that we need to describe mathematically. One such property concerns the relationships between different directions.
 </p>
 <p>
-Imagine you move a small distance \(dx\) in one direction, and then a small distance \(dy\) in another direction. Together, these two movements create a tiny patch of area.
+Consider first two displacements along the same straight line. If you move \(2\text{ m}\) forward and then \(3\text{ m}\) forward, your total displacement is \(5\text{ m}\) forward. If the second displacement is in the opposite direction, the net displacement is only \(1\text{ m}\) forward.
 </p>
 <p>
-But what kind of patch is it?
+Along a common line, directions are either the same or opposite. Their displacements combine through ordinary addition and subtraction, which we can represent using signed numbers.
 </p>
 <p>
-If the two directions are perpendicular, the patch formed is a rectangle. And the area of a rectangle is simple:
-</p>
-\[
-dA = dx \, dy
-\]
-<p>
-Just length multiplied by length.
+In two or three dimensions, however, we can move along different directions. These directions have geometrical relationships that affect how spatial quantities combine.
 </p>
 <p>
-But suppose the two directions are not perpendicular. Suppose the second direction is slightly tilted toward the first. Then the patch formed is no longer a perfect rectangle — it becomes a slanted parallelogram.
+Consider two small displacements, \(ds_1\) and \(ds_2\), along two different directions. Together, they form two adjacent sides of a parallelogram and enclose a small area. Let us examine how the angle \(\theta\) between these directions affects this area.
 </p>
 <p>
-In that case, not all of \(dy\) contributes independently. A part of it “leans into” the first direction. So the true area becomes smaller than \(dx \, dy\). We must multiply by an extra factor that depends on the angle between the directions.
+If the two directions are not perpendicular, the parallelogram is slanted. Part of the second displacement lies along the first direction, while only its perpendicular component contributes to the new width.
 </p>
 <p>
-So something special happens when directions are perpendicular. When they are orthogonal, neither direction “overlaps” with the other. Each contributes fully and independently to the area.
-</p>
-<p>
-This is what we mean by maximal independence.
-</p>
-<p>
-If two directions are almost parallel, they overlap heavily, and the area between them becomes very small. If they are exactly parallel, there is no area at all — only a line.
-</p>
-<p>
-As the angle between them increases, their independence increases. When the angle reaches 90°, the independence is complete. No part of one direction lies inside the other.
-</p>
-<p>
-That is why the simple formula
+This perpendicular contribution is \(ds_2\sin\theta\), so the enclosed area is:
 </p>
 \[
-dA = dx \, dy
+dA = ds_1\,(ds_2\sin\theta)
 \]
 <p>
-works only in perpendicular coordinates.
+Something special happens when the angle is \(90^\circ\) (\(\sin 90^\circ = 1\)). The parallelogram becomes a rectangle, and neither direction has any projection along the other. The entire contribution of each displacement goes into a separate perpendicular dimension.
 </p>
 <p>
-Orthogonality is not just a visual convenience. It ensures that each direction contributes purely and without interference.
-</p>
-<p>
-Because of this independence, spatial measures “factorize cleanly.” That means we can calculate area by multiplying contributions from each direction separately.
-</p>
-<p>
-The same idea extends further. In three dimensions, volume becomes:
+Denoting two perpendicular displacements as \(dx\) and \(dy\), the enclosed area simplifies to:
 </p>
 \[
-dV = dx \, dy \, dz
+dA = dx\,dy
 \]
 <p>
-But this clean multiplication works only when all three directions are mutually perpendicular.
+Conversely, as the angle approaches \(0^\circ\) or \(180^\circ\), the directions approach being parallel or antiparallel. Their perpendicular separation diminishes, and the enclosed area approaches zero. When they lie along exactly the same line, they enclose no area at all.
 </p>
 <p>
-So perpendicularity is not just about right angles — it is about independence. It allows space to be built dimension by dimension, without overlap.
+Thus, perpendicular directions have a special geometrical property: they have zero projection along one another. This makes them particularly convenient for describing and measuring spatial dimensions independently.
+</p>
+<p>
+The same idea extends to three dimensions. Three mutually perpendicular directions define the edges of a rectangular box. If their respective extents are \(dx\), \(dy\), and \(dz\), its volume is simply:
+</p>
+\[
+dV = dx\,dy\,dz
+\]
+<p>
+This simple multiplication is possible because each direction contributes along a separate perpendicular dimension, without any directional projection onto the others.
+</p>
+<p>
+These are geometrical properties of directions in physical space. Vector mathematics provides a convenient framework for representing and working with such relationships. We can describe angles between directions, resolve vectors into components, and mathematically account for their perpendicular and parallel contributions.
 </p>
 <div class="insightbox">
-Orthogonality means zero directional overlap. Zero overlap means full independence. Full independence allows clean multiplication of spatial measures.
-</div>
-</section>
-<section>
-<h2>Final Structural View</h2>
-<p>
-Vectors are not merely arrows with numbers attached. They are the mathematical encoding of how space itself behaves.
-</p>
-<p>
-Space allows:
-</p>
-<ul>
-<li>Measurement of length</li>
-<li>Specification of direction</li>
-<li>Combination of movements</li>
-<li>Independence of perpendicular orientations</li>
-</ul>
-<p>
-Vector algebra is the symbolic system that captures these geometric realities.
-</p>
-<div class="insightbox">
-A vector is the mathematization of spatial experience.
+Directions in space have geometrical relationships that affect how spatial quantities combine.<br>
+Along a common line, displacements combine through signed addition and subtraction.<br>
+Perpendicular directions have zero projection along one another.<br>
+This allows spatial dimensions to be represented and measured independently, giving particularly simple expressions for area and volume.
 </div>
 </section>
 <footer>

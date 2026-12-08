@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Vector Operations | Resolution</title>
+<title>Resolution | Vector</title>
 <link rel="stylesheet" href="./assets/css/style.css">
 <script src="./assets/js/math.js"></script>
 </head>
@@ -14,261 +14,218 @@
 <span>&larr;</span> Back to Vectors
 </a>
 </nav>
-<h1>Vector Resolution: Breaking Down Effects</h1>
+<h1>Vector Resolution: Breaking Down</h1>
 <p class="subtitle">
 Splitting a single vector into independent components along specific directions.
 </p>
 <section>
-<h2>Resolution of Vectors</h2>
+<h2>Concept</h2>
 <p>
-So far, we have seen how vectors combine. Now we ask a reverse question:
+Earlier, we learned how to combine two vectors into a single vector using vector addition.
 </p>
 <p>
-Instead of combining two vectors into one, can we break one vector into simpler parts?
+If we have two vectors \(\vec{A}\) and \(\vec{B}\), we can represent their combined effect by a single resultant vector \(\vec{R} = \vec{A} + \vec{B}\).
 </p>
 <p>
-This process is called <strong>resolution of vectors</strong>.
+Now let us ask the reverse question: instead of combining multiple vectors into one, can we take a single vector and split it into parts? And why would we ever want to do that?
+</p>
+<p>
+The process of expressing a single vector as a sum of two or more vectors along chosen directions is called <strong>resolution of a vector</strong>, and the resulting parts are called its <strong>components</strong>.
 </p>
 <div class="insightbox">
-Resolution means expressing one vector as the sum of vectors along chosen directions.
+Vector addition combines many vectors into one.<br>
+Vector resolution breaks one vector into many.<br>
+Mathematically, resolution is simply the reverse of vector addition.
 </div>
 </section>
 <section>
-<h2>Why Do We Need Resolution?</h2>
+<h2>Why We Resolve Vectors</h2>
 <p>
-Suppose a force acts at an angle. In real physical problems, we often care about how much of that force acts horizontally and how much acts vertically.
+Vector resolution is a mathematical tool that turns messy geometry into simple arithmetic.
 </p>
 <p>
-For example, when a block rests on an inclined plane, gravity acts downward. But its effect along the slope and perpendicular to the slope are what determine motion and normal reaction.
+To see why it is so useful, consider a situation where we have to add three displacements.
 </p>
 <p>
-Instead of changing the force, we change our perspective. We ask:
+Suppose a person walks \(9\text{ m}\) east, then \(12\text{ m}\) north, and finally \(20\text{ m}\) in a direction \(53^\circ\) west of north. What is the person's net displacement?
 </p>
 <p>
-"How much of this vector lies along this direction?"
+Using the triangle law directly, we would first find the resultant of the first two displacements (magnitude and angle), and then apply the triangle law all over again with the third displacement. With four or five vectors, this step-by-step geometry becomes tedious.
 </p>
 <p>
-Resolution is simply answering that question.
+Why can we not simply add the numbers \(9 + 12 + 20\)? Because these displacements point in different directions.
+</p>
+<p>
+If all three movements had been purely eastward—\(9\text{ m}\) east, \(12\text{ m}\) east, and \(20\text{ m}\) east—we would have added the numbers directly to get \(9 + 12 + 20 = 41\text{ m}\) east.
+</p>
+<p>
+Vector resolution lets us bring back that simplicity.
+</p>
+<p>
+Instead of working with vectors pointing in every possible direction, we replace each vector with equivalent parts aligned along fixed, perpendicular reference directions—such as East–West and North–South.
 </p>
 </section>
 <section>
-<h2>Geometric Idea Behind Resolution</h2>
+<h2>Rectangular Resolution in 2D</h2>
 <p>
-Take a vector \( \vec{A} \) making an angle \( \theta \) with the horizontal.
+The most common and useful way to resolve a vector is along two mutually perpendicular axes—typically the \(X\)-axis and the \(Y\)-axis.
 </p>
 <p>
-We want to express it as the sum of two perpendicular components:
-</p>
-\[
-\vec{A} = A_x \hat{i} + A_y \hat{j}
-\]
-<p>
-Geometrically, we drop perpendiculars from the tip of the vector to the coordinate axes. This forms a right triangle.
+This is called <strong>rectangular resolution</strong>.
 </p>
 <p>
-The horizontal component is:
+Consider a vector \(\vec{A}\) of magnitude \(A\) making an angle \(\theta\) with the positive \(X\)-axis. From the tip of \(\vec{A}\), drop perpendiculars onto the \(X\)-axis and the \(Y\)-axis.
+</p>
+<p>
+By the triangle law of vector addition, \(\vec{A}\) can be written as the sum of two perpendicular vectors:
 </p>
 \[
-A_x = A \cos\theta
+\vec{A} = \vec{A}_x + \vec{A}_y
 \]
 <p>
-The vertical component is:
+Using basic right-angled trigonometry, the magnitudes of these two parts are:
+</p>
+<ul class="model-box">
+<li><strong>Component along the \(X\)-axis:</strong> \(A_x = A \cos\theta\) (adjacent to \(\theta\))</li>
+<li><strong>Component along the \(Y\)-axis:</strong> \(A_y = A \sin\theta\) (opposite to \(\theta\))</li>
+</ul>
+<p>
+Using unit vectors \(\hat{i}\) along the \(X\)-axis and \(\hat{j}\) along the \(Y\)-axis, we write \(\vec{A}\) completely in algebraic form:
 </p>
 \[
-A_y = A \sin\theta
+\boxed{\vec{A} = A_x\hat{i} + A_y\hat{j} = (A\cos\theta)\hat{i} + (A\sin\theta)\hat{j}}
 \]
 <p>
-So the original vector is reconstructed as:
+Conversely, if the components \(A_x\) and \(A_y\) are known, we can reconstruct the magnitude and direction of \(\vec{A}\) using Pythagoras' theorem:
+</p>
+\[
+A = \sqrt{A_x^2 + A_y^2} \qquad \text{and} \qquad \tan\theta = \frac{A_y}{A_x}
+\]
+<div class="insightbox">
+The \(\cos\theta\) component always lies along the axis that forms the angle \(\theta\) with the vector—it is not specific to the \(X\)-axis.<br>
+For example, if a vector makes an angle \(\alpha\) with the \(Y\)-axis, then \(A_y = A\cos\alpha\) and \(A_x = A\sin\alpha\).
+</div>
+</section>
+<section>
+<h2>Solving Our Three-Displacement Example</h2>
+<div class="examplebox">
+<p>
+<strong>Problem:</strong> A person moves \(9\text{ m}\) east, then \(12\text{ m}\) north, and finally \(20\text{ m}\) at \(53^\circ\) west of north. Find the net displacement. (Take \(\sin 53^\circ = \frac{4}{5}\) and \(\cos 53^\circ = \frac{3}{5}\).)
+</p>
+<p>
+<strong>Solution:</strong> Choose East as the \(+X\) direction (\(\hat{i}\)) and North as the \(+Y\) direction (\(\hat{j}\)).
+</p>
+<ul>
+<li><strong>First displacement:</strong> Since \(\vec{S}_1\) points purely east, its angle with \(\hat{i}\) is \(0^\circ\). Splitting it along the axes:<br>
+East component: \(S_{1,x} = 9\cos 0^\circ = 9\text{ m}\)<br>
+North component: \(S_{1,y} = 9\sin 0^\circ = 0\text{ m}\)<br>
+So, \(\vec{S}_1 = S_{1,x}\hat{i} + S_{1,y}\hat{j} = 9\hat{i}\text{ m}\)</li>
+<li><strong>Second displacement:</strong> Since \(\vec{S}_2\) points purely north, its angle with \(\hat{i}\) is \(90^\circ\). Splitting it along the axes:<br>
+East component: \(S_{2,x} = 12\cos 90^\circ = 0\text{ m}\)<br>
+North component: \(S_{2,y} = 12\sin 90^\circ = 12\text{ m}\)<br>
+So, \(\vec{S}_2 = S_{2,x}\hat{i} + S_{2,y}\hat{j} = 12\hat{j}\text{ m}\)</li>
+<li><strong>Third displacement:</strong> The \(20\text{ m}\) step makes an angle of \(53^\circ\) with North (\(+Y\)) toward West (\(-X\)). Splitting it along the axes:<br>
+East component: \(S_{3,x} = -20\sin 53^\circ = -20 \times \frac{4}{5} = -16\text{ m}\)<br>
+North component: \(S_{3,y} = 20\cos 53^\circ = 20 \times \frac{3}{5} = 12\text{ m}\)<br>
+So, \(\vec{S}_3 = S_{3,x}\hat{i} + S_{3,y}\hat{j} = -16\hat{i} + 12\hat{j}\text{ m}\)</li>
+</ul>
+<p>
+Now, to find the resultant of all three vectors, we simply add the components along each axis independently:
+</p>
+\[
+\vec{S}_{\text{net}} = \vec{S}_1 + \vec{S}_2 + \vec{S}_3 = (S_{1,x} + S_{2,x} + S_{3,x})\hat{i} + (S_{1,y} + S_{2,y} + S_{3,y})\hat{j}
+\]
+\[
+\vec{S}_{\text{net}} = (9 + 0 - 16)\hat{i} + (0 + 12 + 12)\hat{j} = -7\hat{i} + 24\hat{j}\text{ m}
+\]
+<p>
+This means the net effect of all three movements is simply \(7\text{ m}\) west and \(24\text{ m}\) north. Its magnitude is:
+</p>
+\[
+|\vec{S}_{\text{net}}| = \sqrt{(-7)^2 + 24^2} = \sqrt{49 + 576} = \sqrt{625} = 25\text{ m}
+\]
+<p>
+And its angle \(\alpha\) west of north is given by \(\tan\alpha = \frac{7}{24}\).
+</p>
+</div>
+</section>
+<section>
+<h2>Idea Behind Resolution</h2>
+<p>
+Let us examine closely what we just did. First, we fixed two standard reference directions—East–West and North–South.
+</p>
+<p>
+Then we defined unit vectors along those directions: \(\hat{i}\) along East and \(\hat{j}\) along North. For all three vectors, these two reference directions remain fixed.
+</p>
+<p>
+Unit vectors along standard reference directions are called <strong>base vectors</strong>.
+</p>
+<p>
+Now, if we take any vector \(\vec{A}\) making an angle \(\theta\) with a base vector—say the horizontal \(\hat{i}\)—we express \(\vec{A}\) as the sum of two perpendicular vectors called the <strong>components</strong> of \(\vec{A}\):
+</p>
+\[
+\vec{A} = A_x\hat{i} + A_y\hat{j} \qquad \text{where} \qquad A_x = A\cos\theta, \quad A_y = A\sin\theta
+\]
+<p>
+We repeat this for every vector we want to add, and then simply add the algebraic components that share the same base vector.
+</p>
+<h3>Why Does This Work?</h3>
+<p>
+When we resolve a vector, we are breaking it down directionally by asking: <em>"How much of this vector lies along a given direction?"</em>
 </p>
 \[
 \vec{A} = (A\cos\theta)\hat{i} + (A\sin\theta)\hat{j}
 \]
-</section>
-<section>
-<h2>Why Does This Work?</h2>
 <p>
-This works because perpendicular directions are independent.
+The answer comes from angle and trigonometry. In general, if \(\vec{A}\) makes an angle \(\theta\) with another vector \(\vec{B}\), the part (or projection) of \(\vec{A}\) along \(\vec{B}\) has magnitude \(A\cos\theta\) and points along \(\hat{b}\) (the unit vector along \(\vec{B}\)).
 </p>
 <p>
-A movement in the x-direction does not interfere with movement in the y-direction.
+This is also why we choose base vectors to be mutually perpendicular. Since \(\cos 90^\circ = 0\), a vector along one axis has zero projection along a perpendicular axis—meaning perpendicular directions are completely independent.
 </p>
 <p>
-Because of orthogonality, the contributions along each axis do not overlap. Each component contributes fully along its own direction.
+A movement along the \(X\)-axis (\(\hat{i}\)) does not interfere with a movement along the \(Y\)-axis (\(\hat{j}\)). Because of orthogonality, the contributions along each axis do not overlap, and each component contributes purely along its own direction.
 </p>
 <p>
-If the axes were not perpendicular, this clean separation would not be possible.
-</p>
-<div class="insightbox">
-Resolution works because orthogonal directions are independent.
-</div>
-</section>
-<section>
-<h2>Physical Meaning of Components</h2>
-<p>
-When we resolve a force, we are not creating new forces.
-</p>
-<p>
-We are simply describing the same force in terms of its independent directional effects.
-</p>
-<p>
-For example:
-</p>
-<ul>
-<li>The horizontal component may cause motion.</li>
-<li>The vertical component may balance weight.</li>
-</ul>
-<p>
-Together, they still represent the same original force.
+If the base vectors were not perpendicular, a similar decomposition would still be possible, but the components would not be obtained as simply through independent perpendicular projections.
 </p>
 </section>
 <section>
-<h2>Resolution Along Any Direction</h2>
+<h2>Resolution is Mathematical</h2>
 <p>
-Resolution is not limited to horizontal and vertical axes.
+Resolution of vectors is a mathematical operation—it does not dictate a physical sequence of events.
 </p>
 <p>
-A vector can be resolved along any two perpendicular directions.
+For example, if I give you \(1\) chocolate, then \(2\), and then \(3\), you have \(6\) chocolates in total, regardless of the order in which they were added.
 </p>
 <p>
-The choice of axes depends on the problem. We usually choose directions that simplify calculations.
-</p>
-<p>
-For example, on an inclined plane, it is convenient to resolve forces along:
-</p>
-<ul>
-<li>The slope</li>
-<li>Perpendicular to the slope</li>
-</ul>
-<p>
-The mathematics remains the same — only the reference directions change.
-</p>
-</section>
-<section>
-<h2>Structural Insight</h2>
-<p>
-Resolution is the reverse of vector addition.
-</p>
-<p>
-Addition combines independent directions into one vector. Resolution expresses one vector as the combination of independent directions.
-</p>
-<p>
-Both rely on the same geometric principle:
-</p>
-<p>
-Perpendicular directions are independent.
-</p>
-<div class="insightbox">
-Vector addition builds vectors from components. Resolution breaks vectors into components. Both depend on orthogonal independence.
-</div>
-</section>
-<section>
-<h2>Resolution as a Strategy for Simplification</h2>
-<p>
-Resolution is not something we use only in geometry or physics. We already use this idea in simple arithmetic — often without realizing it.
-</p>
-<p>
-Suppose you need to calculate:
+We use the exact same idea of resolution in ordinary arithmetic. Suppose you need to calculate:
 </p>
 \[
 9 + 7
 \]
 <p>
-One way is to count directly. But mentally, many people do something smarter.
-</p>
-<p>
-They resolve 7 into:
+One way is to count directly. Mentally, however, we often do something smarter—we resolve \(7\) into:
 </p>
 \[
 7 = 1 + 6
 \]
 <p>
-Why? Because 9 + 1 makes 10, and addition with 10 is easier.
-</p>
-<p>
-So we rewrite:
+Why? Because \(9 + 1\) makes \(10\), and adding to \(10\) is easier. So we rewrite:
 </p>
 \[
 9 + 7 = 9 + 1 + 6 = 10 + 6 = 16
 \]
 <p>
-We did not change the number 7. We simply expressed it as the sum of two more convenient parts.
+We did not change the number \(7\); we simply replaced it with two more convenient parts that give the exact same result.
 </p>
 <p>
-This is resolution.
-</p>
-<p>
-We break a quantity into components that are easier to handle.
+In the exact same way, writing a displacement as \(\vec{S}_3 = -16\hat{i} + 12\hat{j}\text{ m}\) does not mean the particle first walked \(16\text{ m}\) west and then \(12\text{ m}\) north. In reality, it walked diagonally along a straight path—meaning both westward and northward displacements happened simultaneously.
 </p>
 <div class="insightbox">
-Resolution is a general strategy: Break a quantity into convenient parts to simplify operations.
+Resolution is an algebraic identity, not a physical timeline.<br>
+In three dimensions, the same idea extends naturally using three mutually perpendicular base vectors \(\hat{i}, \hat{j}, \hat{k}\):<br>
+\(\vec{A} = A_x\hat{i} + A_y\hat{j} + A_z\hat{k}\), with magnitude \(A = \sqrt{A_x^2 + A_y^2 + A_z^2}\).
 </div>
-<p>
-In arithmetic, we resolve numbers to simplify addition. In vectors, we resolve directions to simplify calculation.
-</p>
-<p>
-When we resolve a vector into horizontal and vertical components, we are doing the same thing:
-</p>
-<p>
-We are rewriting a complicated directional quantity as the sum of simpler, independent parts.
-</p>
-<p>
-The underlying idea is identical — only the setting changes.
-</p>
-</section>
-<section>
-<h2>Addition and Resolution: Two Opposite Directions of Thinking</h2>
-<p>
-Vector addition and vector resolution are closely related — but they arise from opposite directions of thinking.
-</p>
-<p>
-When we study the <strong>Triangle Law of Vector Addition</strong>, we begin with geometry. We physically imagine one displacement followed by another. We draw arrows head-to-tail. We observe the net movement.
-</p>
-<p>
-Only after this geometric construction do we write the algebraic expression:
-</p>
-\[
-\vec{R} = \vec{A} + \vec{B}
-\]
-<p>
-So in vector addition, geometry comes first. Algebra simply records what geometry already shows.
-</p>
-<hr>
-<p>
-Resolution works in the reverse direction.
-</p>
-<p>
-When we resolve a vector, we begin with an algebraic intention:
-</p>
-<p>
-"How can I rewrite this vector as the sum of simpler components?"
-</p>
-<p>
-We write:
-</p>
-\[
-\vec{A} = A_x \hat{i} + A_y \hat{j}
-\]
-<p>
-Only afterward do we justify this geometrically by drawing perpendiculars and forming a right triangle.
-</p>
-<p>
-So in resolution, algebra comes first. Geometry supports and explains why the decomposition works.
-</p>
-<hr>
-<div class="insightbox">
-<p>
-Vector addition is synthesis: Geometry → Algebra  
-</p>
-<p>
-Vector resolution is analysis: Algebra → Geometry
-</p>
-</div>
-<p>
-Addition builds a complex effect from simpler influences. Resolution breaks a complex influence into simpler independent parts.
-</p>
-<p>
-They are reverse operations — not just mathematically, but conceptually.
-</p>
 </section>
 <footer>
 <hr>
