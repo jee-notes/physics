@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Malus's Law | Polarization</title>
+<link rel="stylesheet" href="./assets/css/style.css">
+<script src="./assets/js/math.js"></script>
+</head>
+<body>
+<div class="container">
+<nav class="top-nav">
+<a href="./04-polarization.html" class="back-btn">
+<span>&larr;</span> Back to Polarization
+</a>
+</nav>
+<h1>Malus's Law</h1>
+<p class="subtitle">
+The quantitative study of using a polarizer.
+</p>
+<section>
+<h2>Concept</h2>
+<p>
+The most common way to polarize unpolarized light is by using an optical polarizer, such as a Polaroid sheet, a tourmaline crystal, or a Nicol prism.
+</p>
+<p>
+Every linear polarizer has a specific direction called the <strong>transmission axis</strong> (or <strong>pass axis</strong>).
+</p>
+<p>
+When light enters the polarizer, the electric field vector \(\vec{E}_0\) is resolved into two perpendicular components: one parallel to the pass axis and one perpendicular to it.
+</p>
+<p>
+In an absorptive polarizer (such as a Polaroid film or tourmaline crystal), the component perpendicular to the pass axis is absorbed, and only the component along the pass axis is transmitted.
+</p>
+<p>
+Thus, if an incident electric field vector of amplitude \(E_0\) makes an angle \(\theta\) with the pass axis, only the component \(E = E_0 \cos\theta\) passes through.
+</p>
+</section>
+<section>
+<h2>Malus's Law</h2>
+<p>
+When completely plane-polarized light of intensity \(I_{\text{in}}\) is incident on an analyzer, the intensity \(I_{\text{out}}\) of the transmitted light varies as the square of the cosine of the angle \(\theta\) between the pass axes of the polarizer and the analyzer:
+</p>
+<div class="math-block">
+\[
+I_{\text{out}} = I_{\text{in}} \cos^2 \theta
+\]
+</div>
+<p>
+This relation is known as <strong>Malus's Law</strong>.
+</p>
+<ul class="model-box">
+<li><strong>Parallel Axes (\(\theta = 0^\circ\) or \(180^\circ\)):</strong> \(\cos^2\theta = 1\), so \(I_{\text{out}} = I_{\text{in}}\). Maximum intensity is transmitted.</li>
+<li><strong>Crossed Axes (\(\theta = 90^\circ\)):</strong> \(\cos^2\theta = 0\), so \(I_{\text{out}} = 0\). No light passes through the analyzer.</li>
+</ul>
+</section>
+<section>
+<h2>Origins</h2>
+<p>
+Malus's Law was discovered experimentally, but it follows directly from two fundamental principles of electromagnetic waves:
+</p>
+<ul class="model-box">
+<li>The intensity \(I\) of an electromagnetic wave is directly proportional to the square of its electric field amplitude (\(I \propto E^2\)).</li>
+<li>Only the component of the electric field parallel to the pass axis (\(E = E_0 \cos\theta\)) is transmitted by the polarizer.</li>
+</ul>
+<h3>Derivation</h3>
+<p>
+Let \(E_0\) be the electric field amplitude of the incident plane-polarized light. Its intensity \(I_0\) is:
+</p>
+<div class="math-block">
+\[
+I_0 = k E_0^2
+\]
+</div>
+<p>
+where \(k\) is a proportionality constant depending on the medium.
+</p>
+<p>
+If the pass axis of the analyzer is inclined at an angle \(\theta\) to the plane of vibration of the incident light, the transmitted electric field amplitude is:
+</p>
+<div class="math-block">
+\[
+E = E_0 \cos\theta
+\]
+</div>
+<p>
+Therefore, the intensity \(I\) of the transmitted light is:
+</p>
+<div class="math-block">
+\[
+I = k E^2 = k (E_0 \cos\theta)^2 = (k E_0^2) \cos^2\theta
+\]
+</div>
+<div class="math-block">
+\[
+I = I_0 \cos^2\theta
+\]
+</div>
+<div class="insightbox">
+Malus's Law applies when the incident light is already plane-polarized.<br>
+When <strong>unpolarized light</strong> of intensity \(I_0\) falls on a polarizer, the electric field vectors are oriented randomly at all angles \(\theta\) from \(0\) to \(2\pi\).<br>
+Because the average value of \(\cos^2\theta\) over a complete cycle is \(\langle \cos^2\theta \rangle = \frac{1}{2}\), the transmitted intensity is always:
+\[
+I = \frac{I_0}{2}
+\]
+regardless of how the first polarizer is rotated.
+</div>
+</section>
+<footer>
+<hr>
+<p>By Hitendra K K</p>
+</footer>
+</div>
+</body>
+</html>

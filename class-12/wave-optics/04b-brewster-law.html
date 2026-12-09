@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brewster's Law | Polarization</title>
+<link rel="stylesheet" href="./assets/css/style.css">
+<script src="./assets/js/math.js"></script>
+</head>
+<body>
+<div class="container">
+<nav class="top-nav">
+<a href="./04-polarization.html" class="back-btn">
+<span>&larr;</span> Back to Polarization
+</a>
+</nav>
+<h1>Brewster's Law</h1>
+<p class="subtitle">
+The quantitative study of polarization using reflection.
+</p>
+<section>
+<h2>Concept</h2>
+<p>
+When unpolarized light falls on a smooth boundary between two transparent media (such as air and glass, or air and water), part of the light is reflected and part is refracted into the second medium (assuming no absorption).
+</p>
+<p>
+The incident ray, the reflected ray, the refracted ray, and the normal at the point of incidence all lie in the same plane, called the <strong>plane of incidence</strong>.
+</p>
+<p>
+Reflection and refraction follow the standard laws of geometric optics: the angle of reflection equals the angle of incidence (\(i\)), and the angle of refraction (\(r\)) obeys Snell's Law.
+</p>
+<p>
+At most angles of incidence, both the reflected and refracted rays are partially polarized. However, at one specific angle of incidence, the <strong>reflected ray becomes completely plane-polarized</strong>, while the refracted ray remains partially polarized.
+</p>
+</section>
+<section>
+<h2>Brewster's Law</h2>
+<p>
+When unpolarized light is incident on a transparent boundary at a specific angle called the <strong>Brewster angle</strong> (or <strong>polarizing angle, \(i_p\)</strong>), the reflected light is completely plane-polarized with its electric field vectors oscillating <strong>perpendicular to the plane of incidence</strong>.
+</p>
+<p>
+At this angle of incidence, the reflected ray and the refracted ray are perpendicular to each other (the angle between them is \(90^\circ\)).
+</p>
+<h3>Derivation</h3>
+<p>
+Since the normal is a straight line (\(180^\circ\)), the angles on the reflection-refraction side satisfy:
+</p>
+<div class="math-block">
+\[
+i_p + 90^\circ + r = 180^\circ \implies i_p + r = 90^\circ
+\]
+</div>
+<p>
+Therefore, \(r = 90^\circ - i_p\). Applying Snell's Law when light travels from air (or vacuum) into a medium of refractive index \(\mu\):
+</p>
+<div class="math-block">
+\[
+\mu = \frac{\sin i_p}{\sin r} = \frac{\sin i_p}{\sin(90^\circ - i_p)} = \frac{\sin i_p}{\cos i_p}
+\]
+</div>
+<div class="math-block">
+\[
+\mu = \tan i_p
+\]
+</div>
+<p>
+This relation is <strong>Brewster's Law</strong>: the tangent of the polarizing angle equals the refractive index of the reflecting medium (or \(\mu_2 / \mu_1\) for any two media with refractive indices \(\mu_1\) and \(\mu_2\)).
+</p>
+</section>
+<section>
+<h2>Physical Mechanism (Why This Happens)</h2>
+<p>
+We can understand Brewster's angle using the same oscillating-electron model from Maxwell's electromagnetic theory:
+</p>
+<ul class="model-box">
+<li><strong>Resolving the incident electric field:</strong> Any unpolarized incident wave can be resolved into two independent, perpendicular electric field components:
+<ul>
+<li>A component vibrating <strong>perpendicular</strong> to the plane of incidence (the \(\perp\)-component).</li>
+<li>A component vibrating <strong>parallel</strong> to the plane of incidence (the \(\parallel\)-component).</li>
+</ul>
+</li>
+<li><strong>Electron oscillation in the second medium:</strong> The refracted wave enters the second medium and forces its bound electrons to oscillate perpendicular to the direction of the refracted ray.</li>
+<li><strong>At Brewster's angle (\(i_p + r = 90^\circ\)):</strong> Because the reflected ray is perpendicular to the refracted ray, the oscillations of the electrons driven by the \(\parallel\)-component point <strong>directly along the direction of the reflected ray</strong> (\(\vec{a}_{\parallel}\)).</li>
+<li><strong>Zero radiation along the oscillation axis:</strong> As established earlier, an oscillating charge radiates no electromagnetic energy along its axis of oscillation. Consequently, the \(\parallel\)-component produces <strong>zero</strong> reflected wave.</li>
+</ul>
+<div class="insightbox">
+<strong>Summary of the Two Rays at \(i = i_p\):</strong><br>
+<ul>
+<li><strong>Reflected ray:</strong> Contains <em>only</em> the \(\perp\)-component &mdash; <strong>100% plane-polarized</strong> perpendicular to the plane of incidence (though low in intensity, typically ~10&ndash;15% of the incident light).</li>
+<li><strong>Refracted ray:</strong> Contains <em>all</em> of the \(\parallel\)-component plus the remaining unreflected portion of the \(\perp\)-component &mdash; <strong>partially polarized</strong>, carrying most of the transmitted energy.</li>
+</ul>
+</div>
+</section>
+<footer>
+<hr>
+<p>By Hitendra K K</p>
+</footer>
+</div>
+</body>
+</html>

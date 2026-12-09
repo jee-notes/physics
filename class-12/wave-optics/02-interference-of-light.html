@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Interference of Light | JEE Physics Notes</title>
+<title>Interference of Light | Wave Optics</title>
 <link rel="stylesheet" href="./assets/css/style.css">
 <script src="./assets/js/math.js"></script>
 </head>
@@ -18,35 +18,250 @@
 <p class="subtitle">
 The non-uniform distribution of energy due to the superposition of waves.
 </p>
-
+<section>
+<h2>Concept</h2>
+<p>
+<strong>Interference</strong> is a phenomenon that occurs when two (or more) <strong>coherent</strong> waves travel simultaneously in the same region of a medium.
+</p>
+<p>
+At any point in the medium, the resultant wave disturbance (such as the electric field \(\vec{E}\)) is determined by the <strong>principle of superposition</strong> (\(\vec{E}_R = \vec{E}_1 + \vec{E}_2\)).
+</p>
+<p>
+In optics, we measure the resulting energy flow at that point in terms of <strong>intensity</strong> (\(I \propto E^2\)).
+</p>
+<p>
+Suppose the intensity at a point \(P\) due to source \(S_1\) alone is \(I_1\), and due to source \(S_2\) alone is \(I_2\).
+</p>
+<p>
+When both \(S_1\) and \(S_2\) are switched on simultaneously, we want to find the resultant intensity \(I_R\) at \(P\).
+</p>
+<p>
+Because intensity is a scalar quantity, we might expect simple addition:
+</p>
+<div class="math-block">
+\[
+I_R = I_1 + I_2
+\]
+</div>
+<p>
+This is indeed what happens when the two sources are <strong>incoherent</strong> &mdash; a case of general superposition with uniform energy addition.
+</p>
+<p>
+However, when the sources are <strong>coherent</strong>, a special case of superposition called <strong>interference</strong> is observed.
+</p>
+<p>
+Instead of adding uniformly everywhere, energy is redistributed in space: the resultant intensity \(I_R\) also depends on the <strong>relative position of point \(P\)</strong> (which fixes the path difference) and the <strong>wavelength \(\lambda\)</strong> of the light.
+</p>
+<ul class="model-box">
+<li><strong>General Superposition (Incoherent Sources):</strong> Intensities add directly (\(I_R = I_1 + I_2\)), giving uniform illumination.</li>
+<li><strong>Interference (Coherent Sources):</strong> Wave amplitudes add vectorially first, making the resultant intensity \(I_R(\vec{r})\) a function of position &mdash; creating regions of high intensity (constructive interference) and low or zero intensity (destructive interference).</li>
+</ul>
+</section>
 <section>
 <h2>Principle of Superposition</h2>
 <p>
-When two or more waves travel simultaneously through a medium, the resultant displacement at any point is the vector sum of the displacements due to the individual waves at that point.
+When two (or more) waves travel simultaneously through a medium, the resultant displacement at any point and instant is the vector sum of the displacements due to the individual waves at that point:
 </p>
-\[ \vec{y} = \vec{y}_1 + \vec{y}_2 + \dots + \vec{y}_n \]
-<p>
-Due to this superposition, the resultant intensity of light in the region of superposition may be modified. This modification in the distribution of light energy is called <strong>interference</strong>.
-</p>
-</section>
-
-<section>
-<h2>Coherent and Incoherent Sources</h2>
-<p>
-For a stable, observable interference pattern, the phase difference between the two waves arriving at a point must remain constant over time.
-</p>
-<div class="model-box">
-<strong>Coherent Sources:</strong> Two sources are coherent if they emit light waves of the same frequency (or wavelength) with a constant phase difference (which could be zero).<br><br>
-<strong>Incoherent Sources:</strong> Two sources are incoherent if the phase difference between the waves they emit changes randomly and rapidly with time.
+<div class="math-block">
+\[
+\vec{y} = \vec{y}_1 + \vec{y}_2 + \dots + \vec{y}_n
+\]
 </div>
 <div class="insightbox">
-Two independent light sources (like two distinct bulbs) can never be coherent because light is emitted by billions of independent atoms undergoing random transitions. Therefore, coherent sources are always derived from a single parent source (e.g., using slits, biprisms, or thin films).
+"Displacement" is a generic term carried over from the SHM chapter.<br>
+In wave physics, \(\vec{y}\) does not have to mean physical distance &mdash; it represents the oscillating wave disturbance itself (such as string displacement, acoustic pressure variation, or the electric field vector \(\vec{E}\) for light), rather than energy.<br>
+Mathematically, each \(\vec{y}_i\) is a sinusoid, and adding waves simply means adding sinusoids (or phasors) to get a resultant sinusoid &mdash; the exact same technique we used in the Mechanical Waves and AC chapters.
 </div>
 <p>
-If two sources are incoherent, the resultant intensity is simply the sum of individual intensities: \( I = I_1 + I_2 \). No interference pattern is observed.
+Superposition is a defining characteristic of waves:
+</p>
+<ul class="model-box">
+<li>If two traveling <strong>particles</strong> arrive at the same point in space at the same time, they collide and alter each other's motion.</li>
+<li>In contrast, when two <strong>waves</strong> meet, they pass right through one another. At the region of overlap, their disturbances combine according to the principle of superposition, and afterward each wave continues to propagate completely unchanged &mdash; as if the other wave were never there.</li>
+</ul>
+<p>
+For two coherent waves of the <strong>same frequency \(\omega\)</strong> (and same polarization direction) arriving at a point \(P\), their individual disturbances can be written as:
+</p>
+<div class="math-block">
+\[
+y_1 = A_1 \sin(\omega t + \phi_1), \qquad y_2 = A_2 \sin(\omega t + \phi_2)
+\]
+</div>
+<p>
+where \(\phi_1\) and \(\phi_2\) include both the initial phase and the spatial phase (\(kx\)) accumulated along each path.
+</p>
+<p>
+Since both sinusoids oscillate at the exact same angular frequency \(\omega\), their sum is also a single sinusoid of the same frequency:
+</p>
+<div class="math-block">
+\[
+y_R = y_1 + y_2 = A_R \sin(\omega t + \phi_R)
+\]
+</div>
+<p>
+To find the resultant amplitude \(A_R\) and phase \(\phi_R\), we represent each sinusoid as a <strong>phasor</strong> (rotating vector) of magnitude \(A_i\) at angle \(\phi_i\), and add them using vector addition (\(\vec{A}_R = \vec{A}_1 + \vec{A}_2\)).
 </p>
 </section>
+<section>
+<h2>Derivation</h2>
+<p>
+Consider two coherent sources \(S_1\) and \(S_2\) oscillating in phase with the same angular frequency \(\omega\) and wavelength \(\lambda\). Consider a point \(P\) located at a distance \(x_1\) from \(S_1\) and \(x_2\) from \(S_2\).
+</p>
+<p>
+The individual wave disturbances reaching point \(P\) from \(S_1\) and \(S_2\) are:
+</p>
+<div class="math-block">
+\[
+y_1 = A_1 \sin(\omega t + \phi_1), \qquad y_2 = A_2 \sin(\omega t + \phi_2)
+\]
+</div>
+<p>
+where \(\phi_1 = k x_1\) and \(\phi_2 = k x_2\) are the spatial phase angles accumulated along the two paths (with \(k = \frac{2\pi}{\lambda}\)).
+</p>
 
+<h3>1. Phasor Representation and Component Resolution</h3>
+<p>
+By the principle of superposition, the resultant disturbance at point \(P\) is:
+</p>
+<div class="math-block">
+\[
+y_R = y_1 + y_2 = A_R \sin(\omega t + \phi_R)
+\]
+</div>
+<p>
+We represent the two sinusoids as phasors (rotating vectors) \(\vec{A}_1\) and \(\vec{A}_2\) inclined at angles \(\phi_1\) and \(\phi_2\) with the reference \(X\)-axis, and their resultant \(\vec{A}_R = \vec{A}_1 + \vec{A}_2\) inclined at angle \(\phi_R\):
+</p>
+
+<!-- Self-contained Phasor Diagram -->
+<div style="text-align: center; margin: 1.5rem 0;">
+<svg width="360" height="270" viewBox="0 0 360 270" xmlns="http://www.w3.org/2000/svg" style="max-width: 100%; height: auto; font-family: inherit;">
+  <defs>
+    <marker id="arrow-axis" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#444"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0066cc"/>
+    </marker>
+    <marker id="arrow-black" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#111"/>
+    </marker>
+  </defs>
+
+  <!-- Axes -->
+  <line x1="60" y1="220" x2="330" y2="220" stroke="#444" stroke-width="1.5" marker-end="url(#arrow-axis)"/>
+  <line x1="60" y1="220" x2="60" y2="20" stroke="#444" stroke-width="1.5" marker-end="url(#arrow-axis)"/>
+  <text x="335" y="224" font-size="14" font-style="italic" fill="#333">X</text>
+  <text x="45" y="25" font-size="14" font-style="italic" fill="#333">Y</text>
+
+  <!-- Vector A1 (from (60,220) to (210,175)) -->
+  <line x1="60" y1="220" x2="210" y2="175" stroke="#0066cc" stroke-width="2" marker-end="url(#arrow-blue)"/>
+  <text x="140" y="212" font-size="14" font-style="italic" fill="#0066cc">A₁</text>
+
+  <!-- Vector A2 (from (60,220) to (115,90)) -->
+  <line x1="60" y1="220" x2="115" y2="90" stroke="#0066cc" stroke-width="2" marker-end="url(#arrow-blue)"/>
+  <text x="72" y="145" font-size="14" font-style="italic" fill="#0066cc">A₂</text>
+
+  <!-- Parallelogram completion -->
+  <line x1="210" y1="175" x2="265" y2="45" stroke="#111" stroke-width="1.5" marker-end="url(#arrow-black)"/>
+  <line x1="115" y1="90" x2="265" y2="45" stroke="#111" stroke-width="1.5" marker-end="url(#arrow-black)"/>
+
+  <!-- Horizontal dashed line at tip of A1 -->
+  <line x1="210" y1="175" x2="280" y2="175" stroke="#666" stroke-width="1.2" stroke-dasharray="4,3"/>
+
+  <!-- Resultant Vector AR (from (60,220) to (265,45)) -->
+  <line x1="60" y1="220" x2="265" y2="45" stroke="#0066cc" stroke-width="2.4" marker-end="url(#arrow-blue)"/>
+  <text x="172" y="112" font-size="15" font-weight="bold" font-style="italic" fill="#0066cc">A<tspan dy="3" font-size="11">R</tspan></text>
+
+  <!-- Angle arcs at origin -->
+  <!-- phi_1 arc -->
+  <path d="M 105 220 A 45 45 0 0 0 103 207" fill="none" stroke="#333" stroke-width="1.2"/>
+  <text x="108" y="216" font-size="12" font-style="italic" fill="#222">φ₁</text>
+
+  <!-- phi_R arc -->
+  <path d="M 128 220 A 68 68 0 0 0 112 176" fill="none" stroke="#333" stroke-width="1.2"/>
+  <text x="128" y="192" font-size="12" font-style="italic" fill="#222">φ<tspan dy="2" font-size="9">R</tspan></text>
+
+  <!-- phi_2 arc -->
+  <path d="M 88 220 A 28 28 0 0 0 71 194" fill="none" stroke="#333" stroke-width="1.2"/>
+  <text x="78" y="182" font-size="12" font-style="italic" fill="#222">φ₂</text>
+
+  <!-- phi_2 arc at tip of A1 -->
+  <path d="M 236 175 A 26 26 0 0 0 220 151" fill="none" stroke="#333" stroke-width="1.2"/>
+  <text x="238" y="160" font-size="12" font-style="italic" fill="#222">φ₂</text>
+</svg>
+</div>
+
+<p>
+Resolving \(\vec{A}_R = \vec{A}_1 + \vec{A}_2\) into perpendicular components along the \(X\)-axis and \(Y\)-axis:
+</p>
+<div class="math-block">
+\[
+A_R \cos\phi_R = A_1 \cos\phi_1 + A_2 \cos\phi_2 \qquad \dots \text{(i)}
+\]
+\[
+A_R \sin\phi_R = A_1 \sin\phi_1 + A_2 \sin\phi_2 \qquad \dots \text{(ii)}
+\]
+</div>
+
+<h3>2. Resultant Amplitude (\(A_R\)) and Phase (\(\phi_R\))</h3>
+<p>
+Squaring equations (i) and (ii) and adding them together:
+</p>
+<div class="math-block">
+\[
+A_R^2 (\cos^2\phi_R + \sin^2\phi_R) = (A_1 \cos\phi_1 + A_2 \cos\phi_2)^2 + (A_1 \sin\phi_1 + A_2 \sin\phi_2)^2
+\]
+</div>
+<p>
+Expanding the right-hand side and grouping terms:
+</p>
+<div class="math-block">
+\[
+A_R^2 = A_1^2(\cos^2\phi_1 + \sin^2\phi_1) + A_2^2(\cos^2\phi_2 + \sin^2\phi_2) + 2 A_1 A_2 (\cos\phi_1 \cos\phi_2 + \sin\phi_1 \sin\phi_2)
+\]
+</div>
+<p>
+Using \(\cos^2\theta + \sin^2\theta = 1\) and the identity \(\cos(\phi_2 - \phi_1) = \cos\phi_1 \cos\phi_2 + \sin\phi_1 \sin\phi_2\):
+</p>
+<div class="math-block">
+\[
+A_R^2 = A_1^2 + A_2^2 + 2 A_1 A_2 \cos\Delta\phi
+\]
+</div>
+<p>
+where \(\Delta\phi = \phi_2 - \phi_1 = k(x_2 - x_1) = \frac{2\pi}{\lambda}\Delta x\) is the phase difference between the two waves at point \(P\). Taking the square root gives the resultant amplitude:
+</p>
+<div class="math-block">
+\[
+A_R = \sqrt{A_1^2 + A_2^2 + 2 A_1 A_2 \cos\Delta\phi}
+\]
+</div>
+<p>
+Similarly, dividing equation (ii) by equation (i) gives the phase angle \(\phi_R\) of the resultant wave:
+</p>
+<div class="math-block">
+\[
+\tan\phi_R = \frac{A_1 \sin\phi_1 + A_2 \sin\phi_2}{A_1 \cos\phi_1 + A_2 \cos\phi_2}
+\]
+</div>
+
+<h3>3. Resultant Intensity (\(I_R\))</h3>
+<p>
+Since the intensity of a wave is directly proportional to the square of its amplitude (\(I = c A^2\), where \(c\) is a constant of the medium), we have \(I_1 = c A_1^2\), \(I_2 = c A_2^2\), and \(I_R = c A_R^2\). Multiplying the amplitude equation by \(c\):
+</p>
+<div class="math-block">
+\[
+I_R = I_1 + I_2 + 2\sqrt{I_1 I_2}\cos\Delta\phi
+\]
+</div>
+<div class="concept-box">
+<strong>The Interference Equation:</strong><br>
+\[
+I_R = I_1 + I_2 + 2\sqrt{I_1 I_2}\cos\Delta\phi \qquad \text{where } \Delta\phi = \frac{2\pi}{\lambda}\Delta x
+\]
+The extra term \(2\sqrt{I_1 I_2}\cos\Delta\phi\) is called the <strong>interference term</strong>. Because \(\Delta\phi\) depends on the path difference \(\Delta x = x_2 - x_1\), the resultant intensity \(I_R\) varies with the position of point \(P\).
+</div>
+</section>
 <section>
 <h2>Conditions for Constructive and Destructive Interference</h2>
 <p>
@@ -56,7 +271,6 @@ Since intensity \( I \) is proportional to the square of amplitude (\( I \propto
 \[ I = I_1 + I_2 + 2\sqrt{I_1 I_2} \cos \phi \]
 The term \( 2\sqrt{I_1 I_2} \cos \phi \) is the <em>interference term</em>.
 </p>
-
 <h3>Constructive Interference</h3>
 <p>
 Occurs when the intensity is maximum. This happens when \( \cos \phi = +1 \), which implies the waves are in phase.
@@ -66,7 +280,6 @@ Occurs when the intensity is maximum. This happens when \( \cos \phi = +1 \), wh
 <li><strong>Path Difference:</strong> \( \Delta x = n\lambda \) (where \( \Delta x = \frac{\lambda}{2\pi} \phi \))</li>
 <li><strong>Maximum Intensity:</strong> \( I_{\text{max}} = (\sqrt{I_1} + \sqrt{I_2})^2 \)</li>
 </ul>
-
 <h3>Destructive Interference</h3>
 <p>
 Occurs when the intensity is minimum. This happens when \( \cos \phi = -1 \), which implies the waves are exactly out of phase.
@@ -77,14 +290,12 @@ Occurs when the intensity is minimum. This happens when \( \cos \phi = -1 \), wh
 <li><strong>Minimum Intensity:</strong> \( I_{\text{min}} = (\sqrt{I_1} - \sqrt{I_2})^2 \)</li>
 </ul>
 </section>
-
 <section>
 <h2>Sub-Topics</h2>
 <div class="chapter-list">
-<a href="./02a-youngs-double-slit.html">2a. Young's Double Slit Experiment (YDSE)</a>
+<a href="./02a-youngs-double-slit.html">1. Young's Double Slit Experiment (YDSE)</a>
 </div>
 </section>
-
 <footer>
 <hr>
 <p>By Hitendra K K</p>

@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Polarization | JEE Physics Notes</title>
+<title>Polarization | Wave Optics</title>
 <link rel="stylesheet" href="./assets/css/style.css">
 <script src="./assets/js/math.js"></script>
 </head>
@@ -18,7 +18,78 @@
 <p class="subtitle">
 Restricting the vibrations of light to a single plane.
 </p>
-
+<section>
+<h2>Concept</h2>
+<p>
+We studied interference and diffraction as phenomena displayed by light, which confirmed that light behaves as a wave.
+</p>
+<p>
+However, both interference and diffraction are shown by <strong>longitudinal</strong> as well as <strong>transverse</strong> waves.
+</p>
+<p>
+Neither phenomenon tells us the direction in which the wave is oscillating.
+</p>
+<p>
+The phenomenon of <strong>polarization</strong> confirmed that light is a <strong>transverse electromagnetic wave</strong>.
+</p>
+<div class="concept-box">
+Longitudinal waves oscillate along the direction of wave travel, so they are already symmetric around the axis of propagation and cannot be polarized.<br>
+Only transverse waves have oscillations perpendicular to the direction of travel that can be restricted to a single direction.
+</div>
+</section>
+<section>
+<h2>Mechanical Wave Analogy</h2>
+<p>
+To build clear intuition for polarization before looking at electric and magnetic fields, we use the analogy of a mechanical wave on a stretched string.
+</p>
+<h3>Setup</h3>
+<p>
+Imagine a long, taut string stretched along the \(+X\)-axis, starting from the origin (\(x = 0\)) and extending toward \(+\infty\).
+</p>
+<p>
+You hold the end of the string at the origin and shake it continuously with Simple Harmonic Motion (SHM), sending transverse waves traveling along the \(+X\)-axis.
+</p>
+<p>
+The rope particle that you are holding oscillates in the \(YZ\)-plane (\(x = 0\)) perpendicular to the length of the string. Every other particle along the rope performs SHM in a plane parallel to the \(YZ\)-plane, which makes this a transverse wave.
+</p>
+<h3>Two Modes of Vibration</h3>
+<ul class="model-box">
+<li><strong>Mode 1 (Plane Polarized Wave):</strong> You move your hand strictly up and down along the \(Y\)-axis. Every particle on the string oscillates only along the \(Y\)-axis. The wave is confined to the \(XY\)-plane (the <strong>plane of vibration</strong>).</li>
+<li><strong>Mode 2 (Unpolarized Wave):</strong> You shake your hand with SHM, but continuously and randomly change the direction of shaking in the \(YZ\)-plane. The wave still travels along the \(+X\)-axis, but the vibrations occur in all possible directions in the \(YZ\)-plane.</li>
+</ul>
+<h3>Introducing a Slit (The Polarizer)</h3>
+<p>
+Now pass the string through a narrow vertical slit aligned with the \(Y\)-axis at a point, let's say, \(x = 5\):
+</p>
+<ul class="model-box">
+<li><strong>With Mode 1 (\(Y\)-axis vibration):</strong> Since the string is already vibrating parallel to the slit, the wave pattern from \(0 \le x \le 5\) continues unchanged across the slit (\(x \gt 5\)). The wave is transmitted completely without any loss in amplitude.</li>
+<li><strong>With Mode 2 (random \(YZ\)-plane vibration):</strong> The slit allows vibrations along the \(Y\)-axis to pass through (transmit), while blocking vibrations along the \(Z\)-axis. The wave pattern in \(0 \le x \le 5\) is different from the one across the slit (\(x \gt 5\)). On the far side of the slit, the string vibrates <strong>only</strong> along the \(Y\)-axis. The wave is now <strong>plane-polarized</strong>.</li>
+</ul>
+<h3>Adding a Second Slit (The Analyzer)</h3>
+<p>
+Assume the source at the origin is vibrating in Mode 2 (unpolarized), so the wave emerging from the first slit at \(x = 5\) is plane-polarized along the \(Y\)-axis. Now place a second slit further along the string at \(x = 10\):
+</p>
+<p>
+Note the naming convention: an analyzer is physically the same device as a polarizer. What differentiates them is the input:
+</p>
+<p>
+If the input is unpolarized light, we call the device a <strong>polarizer</strong> because it plane-polarizes the light. If the input is already plane-polarized light, we call the device an <strong>analyzer</strong> because we use it to test (analyze) the plane of vibration of that light.
+</p>
+<ul class="model-box">
+<li>If the second slit is also aligned along the <strong>\(Y\)-axis</strong>, the wave passes straight through.</li>
+<li>If the second slit is rotated by \(90^\circ\) so it lies along the <strong>\(Z\)-axis</strong>, the wave is completely blocked. Beyond the second slit, the string remains completely flat.</li>
+</ul>
+<div class="insightbox">
+While the mechanical slit builds intuition, an optical polarizer is <strong>not</strong> a microscopic grid of physical slots that light squeezes through.<br>
+Instead, an optical polarizer resolves each electric field vector \(\vec{E}_0\) (tilted at angle \(\theta\) to the transmission axis) into two perpendicular components:
+<ul>
+<li>\(E_0 \cos\theta\) (parallel to the transmission axis) &mdash; <strong>transmitted</strong></li>
+<li>\(E_0 \sin\theta\) (perpendicular to the transmission axis) &mdash; <strong>absorbed or reflected</strong></li>
+</ul>
+Because light intensity is proportional to the square of the electric field amplitude (\(I \propto E^2\)), filtering out the perpendicular component reduces the intensity of the light rather than rotating the blocked energy into the allowed direction.<br>
+Later, we will learn about Malus's Law, which gives us the relation between the incident and transmitted intensities.
+</div>
+</section>
 <section>
 <h2>Unpolarized and Polarized Light</h2>
 <p>
@@ -28,49 +99,125 @@ Light is a transverse electromagnetic wave, consisting of oscillating electric a
 <strong>Unpolarized Light:</strong> The electric field vectors vibrate randomly in all possible directions perpendicular to the direction of wave propagation (like light from the sun or a bulb).
 </p>
 <p>
-<strong>Polarized Light:</strong> The electric field vectors are restricted to vibrate in a single specific plane. This phenomenon is called polarization, and it proves that light is a <em>transverse</em> wave (longitudinal waves like sound cannot be polarized).
+<strong>Polarized Light:</strong> The electric field vectors are restricted to vibrate in a single specific plane. This phenomenon is called polarization, and it proves that light is a <strong>transverse</strong> wave (longitudinal waves like sound cannot be polarized).
 </p>
-<div class="concept-box">
-A <strong>polarizer</strong> (like a Polaroid sheet) passes only those electric field vibrations that are parallel to its transmission axis, blocking all others. When unpolarized light of intensity \( I_0 \) passes through a polarizer, the transmitted polarized light has intensity \( I = \frac{I_0}{2} \).
-</div>
+<h3>Origin of Unpolarized Light: Incandescence</h3>
+<p>
+We consider ordinary incandescence to understand how unpolarized light is generated. For incandescence, a metal body is heated to a high temperature using heat (red-hot iron) or an electric current (filament in a bulb).
+</p>
+<p>
+In the classical electromagnetic picture, heating increases the microscopic thermal motion of free electrons in the metal body. This motion is random and irregular. Microscopic interactions continually change the velocities of electrons, so their motion involves accelerations.
+</p>
+<p>
+According to Maxwell's electromagnetic theory, accelerated electrons radiate electromagnetic waves. The radiation from an electron spreads out in different directions. Therefore, to understand the polarization of the emitted radiation, we first consider a particular direction of observation.
+</p>
+<p>
+Imagine an observer looking at the electron along the \(+X\)-direction. The radiation reaching this observer propagates along the \(+X\)-direction. Since electromagnetic waves are transverse, the electric field of this radiation must be perpendicular to the direction of propagation. Therefore, it must lie in the \(YZ\)-plane.
+</p>
+<p>
+Now, the electron itself may have acceleration in any arbitrary direction. Let its instantaneous acceleration be represented by the vector \(\vec{a}\). We can resolve this acceleration into two components:
+</p>
+\[
+\vec{a} = \vec{a}_{\parallel} + \vec{a}_{\perp}
+\]
+<p>
+Here, \(\vec{a}_{\parallel}\) is along the direction of observation (the \(X\)-axis), while \(\vec{a}_{\perp}\) lies in the perpendicular \(YZ\)-plane.
+</p>
+<p>
+The important result from classical electromagnetic theory is that the radiation field reaching the observer is determined by the perpendicular component of acceleration (the transverse component). The electric field is oriented along the projection of the electron's acceleration onto the \(YZ\)-plane. The component of acceleration along the \(X\)-axis (the longitudinal component) does not contribute to the radiation reaching this observer.
+</p>
+<p>
+For example, if the electron accelerates purely along the \(Y\)-axis, the radiation reaching our observer has its electric field along the \(Y\)-axis. If it accelerates purely along the \(Z\)-axis, the electric field is along the \(Z\)-axis. If the acceleration has both \(Y\) and \(Z\) components, the electric field is oriented along their resultant.
+</p>
+<p>
+Thus, depending on the direction of the electron's acceleration, the radiation reaching a particular observer can have different orientations of its electric field within the plane perpendicular to the direction of propagation.
+</p>
+<p>
+A hot metal body contains an enormous number of electrons which behave as independent microscopic emitters. Their emitted wave trains have different polarization directions and unrelated phases. When these contributions combine, there is no preferred direction of electric-field oscillation, producing <strong>unpolarized light</strong>.
+</p>
 </section>
-
 <section>
 <h2>Methods of Polarization</h2>
 <p>
-Besides using Polaroid sheets (dichroism), unpolarized light can become partially or fully polarized through natural processes:
+There are different methods to polarize unpolarized light.
 </p>
-<ul>
-<li><strong>By Scattering:</strong> When unpolarized light is scattered by molecules (like in the sky), the light scattered at 90° to the incident direction is completely plane-polarized.</li>
-<li><strong>By Reflection:</strong> When unpolarized light reflects off a non-metallic surface (like water or glass), the reflected light is partially polarized. At a specific angle, it becomes completely polarized.</li>
+<ul class="insightbox">
+<li><strong>By Polarizers:</strong> When unpolarized light passes through an optical polarizer, it becomes completely plane-polarized.</li>
+<li><strong>By Scattering:</strong> When unpolarized light is scattered by molecules (such as in the atmosphere), the light scattered at \(90^\circ\) to the incident direction is completely plane-polarized.</li>
+<li><strong>By Reflection:</strong> When unpolarized light reflects off a non-metallic surface (such as water or glass), the reflected light is partially polarized. At a specific angle of incidence (Brewster's angle), it becomes completely plane-polarized.</li>
 </ul>
+<p>
+The polarizer method is covered in the Malus's Law sub-topic, and the reflection method is covered in the Brewster's Law sub-topic. Here, we examine the scattering method directly.
+</p>
 </section>
-
 <section>
-<h2>Malus's Law and Brewster's Law</h2>
-
-<h3>Malus's Law</h3>
+<h2>Scattering Method</h2>
+<h3>What is Scattering?</h3>
 <p>
-When completely plane-polarized light of intensity \( I_0 \) is incident on an analyzer, the intensity \( I \) of the transmitted light depends on the angle \( \theta \) between the transmission axes of the polarizer and the analyzer.
+When light travels through a medium containing tiny particles, such as gas molecules in Earth's atmosphere, it interacts with those particles.
 </p>
-<div class="model-box">
-\[ I = I_0 \cos^2 \theta \]
-This is Malus's Law. If the axes are parallel (\( \theta = 0^\circ \)), \( I = I_0 \). If they are crossed (\( \theta = 90^\circ \)), \( I = 0 \).
+<p>
+We are particularly interested in particles whose size is much smaller than the wavelength of light (Rayleigh scattering).
+</p>
+<p>
+Consider an electromagnetic wave incident on an air molecule. The oscillating electric field \(\vec{E}\) of the incident light exerts an oscillating electric force (\(\vec{F}=-e\vec{E}\)) on the electron inside the molecule driving it into oscillatory motion (accelerated motion).
+</p>
+<p>
+Thus, the oscillating electrons emit secondary electromagnetic waves, which spread away from the molecule in different directions.
+</p>
+<p>
+This phenomenon of redirecting incident light through the radiation of the driven electrons is called <strong>scattering</strong>.
+</p>
+<p>
+This scattered radiation is not equally distributed in all directions. The radiation reaching an observer depends on the component of the electron's acceleration perpendicular to the direction of observation.
+</p>
+<h3>How Scattering Polarizes Light</h3>
+<p>
+Consider an unpolarized beam of sunlight traveling along the \(+X\)-axis and striking a single air molecule located at the origin.
+</p>
+<ul class="model-box">
+<li>Since the incident light is unpolarized, its electric field vectors have different orientations within the plane perpendicular to the direction of propagation. In our coordinate system, these orientations lie in the \(YZ\)-plane.</li>
+<li>The electric field of the incident light drives the electrons in the molecule (forced oscillation). Consequently, these electron oscillations also have different orientations within the \(YZ\)-plane. There is no electron oscillation along the \(X\)-axis because the incident electric field has no component along the direction of propagation.</li>
+</ul>
+<p>
+Imagine an observer looking at this molecule from a direction at \(90^\circ\) to the incident beam. Let the observer be along the \(+Y\)-axis.
+</p>
+<p>
+The scattered radiation reaching this observer travels along the \(+Y\)-axis. Since electromagnetic waves are transverse, its electric field must lie in the plane perpendicular to this direction, which is the \(XZ\)-plane and also only along the \(Z\)-axis.
+</p>
+<p>
+Now, let us resolve the electron's acceleration into two perpendicular components, one along the \(Y\)-axis and the other along the \(Z\)-axis:
+</p>
+<ul class="model-box">
+<li><strong>Oscillations along the \(Y\)-axis:</strong> These are parallel to the observer's line of sight. The acceleration has no component perpendicular to the direction of observation. Therefore, these oscillations produce no radiation reaching this observer.</li>
+<li><strong>Oscillations along the \(Z\)-axis:</strong> These are perpendicular to the observer's line of sight. They produce radiation reaching the observer, with its electric field oscillating along the \(Z\)-axis.</li>
+</ul>
+<p>
+Notice what happens: although the incident light has electric field vibrations in different directions within the \(YZ\)-plane, the observer along the \(+Y\)-axis receives only the radiation associated with the \(Z\)-component of electron oscillation. The contribution from the \(Y\)-component is eliminated because an electron does not radiate along its direction of acceleration.
+</p>
+<p>
+Therefore, all the scattered radiation reaching this observer has its electric field oscillating along the \(Z\)-axis. The scattered light is <strong>completely plane-polarized</strong>.
+</p>
+<div class="insightbox">
+The incident ray travels along the \(X\)-axis, and the scattered ray reaches the observer along the \(Y\)-axis.<br>
+These two directions define the \(XY\)-plane, called the <strong>plane of scattering</strong>.<br>
+The electric field of the scattered light oscillates along the \(Z\)-axis, which is perpendicular to the plane of scattering.<br>
+Thus, light scattered at \(90^\circ\) to the incident direction is completely plane-polarized, with its electric field perpendicular to the plane containing the incident and scattered rays.
 </div>
-
-<h3>Brewster's Law</h3>
 <p>
-When unpolarized light is incident on a transparent boundary, at a certain angle of incidence called the <strong>Brewster angle (or polarizing angle, \( i_p \))</strong>, the reflected light is completely plane-polarized (with electric vectors perpendicular to the plane of incidence). 
+For observation directions other than \(90^\circ\), the \(Y\)-component of electron acceleration is no longer exactly parallel to the observer's line of sight.
 </p>
 <p>
-At this specific angle, the reflected and refracted rays are exactly perpendicular to each other (\( i_p + r = 90^\circ \)). Using Snell's Law (\( n = \frac{\sin i_p}{\sin r} \)) and substituting \( r = 90^\circ - i_p \):
+Consequently, it can also contribute to the scattered radiation. Both perpendicular polarization components can then reach the observer, making the scattered light <strong>partially polarized</strong>.
 </p>
-<div class="model-box">
-\[ n = \frac{\sin i_p}{\cos i_p} = \tan i_p \]
-This is Brewster's Law. It relates the refractive index of the medium to the polarizing angle.
+</section>
+<section>
+<h2>Sub Topics</h2>
+<div class="chapter-list">
+<a href="./04a-malus-law.html">1. Malus's Law</a>
+<a href="./04b-brewster-law.html">2. Brewster's Law</a>
 </div>
 </section>
-
 <footer>
 <hr>
 <p>By Hitendra K K</p>
