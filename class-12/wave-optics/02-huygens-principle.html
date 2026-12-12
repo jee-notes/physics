@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Huygens' Principle | Wave Optics</title>
+<link rel="stylesheet" href="./assets/css/style.css">
+<script src="./assets/js/math.js"></script>
+</head>
+<body>
+<div class="container">
+<nav class="top-nav">
+<a href="./index.html" class="back-btn">
+<span>&larr;</span> Back to Wave Optics
+</a>
+</nav>
+<h1>Huygens' Principle</h1>
+<p class="subtitle">
+The geometric algorithm to determine wavefront propagation.
+</p>
+<section>
+<h2>Concept</h2>
+<p>
+Once we know the initial shape of a wavefront, we need a rule to predict where it goes next.
+</p>
+<p>
+Huygens formulated a geometric principle to determine how a wavefront propagates and reshapes depending on the medium and any obstructions in its path.
+</p>
+<p>
+In geometric optics, the laws of reflection and refraction are sufficient when tracking individual rays under the assumption of rectilinear propagation.
+</p>
+<p>
+However, individual ray rules alone do not explain why light bends into the shadow region around small obstacles (diffraction), or how a plane wavefront hitting a convex lens at normal incidence slows down more through the thicker center and reshapes into a converging spherical wavefront.
+</p>
+<div class="insightbox">
+Huygens' principle is the underlying evolution rule of wave propagation.<br>
+Not only does it explain wavefront reshaping in lenses and diffraction, but the familiar laws of reflection and refraction themselves emerge as particular applications of this principle.<br>
+The significance of calling it a <strong>principle</strong> is its general applicability.<br>
+We are not dealing with a geometrical rule designed for one particular source, wavefront or optical arrangement. It provides a common framework for determining how different wavefronts evolve under different propagation conditions.<br>
+Thus, rather than developing separate geometrical rules for reflection, refraction and diffraction, we can use Huygens' principle as a common foundation to understand all these phenomena.
+</div>
+</section>
+<section>
+<h2>Huygens' Construction of Wavefronts</h2>
+<p>
+Huygens proposed a geometrical method to find the new position of a wavefront at any later time \(t\), given its position at an initial instant. It is based on two postulates:
+</p>
+<ol class="model-box">
+<li><strong>Secondary Wavelets:</strong> Every point on a given primary wavefront is treated as an independent point source of a secondary disturbance. Since each point acts as a point source, it produces a spherical wavelet that spreads outward in all directions with the speed \(v\) of the wave in that medium.
+Thus, after a time interval \(\Delta t\), every secondary wavelet has a radius \(r=v\Delta t\). The shape of these individual secondary wavelets is always spherical, irrespective of whether the original (primary) wavefront is plane, spherical or cylindrical.</li>
+<li><strong>New Wavefront:</strong> The common forward envelope (common tangential surface) touching all the secondary wavelets after the time interval \(\Delta t\) gives the new position of the primary wavefront at that instant.</li>
+</ol>
+<div class="insightbox">
+<strong>Why is there no backward wave?</strong><br>
+According to the first postulate, secondary wavelets spread in all directions.<br>
+If we apply the envelope construction symmetrically, we can geometrically obtain another envelope travelling backward towards the source.<br>
+However, such a backward wave is not observed in ordinary wave propagation.<br>
+The original Huygens construction does not provide a physical explanation for the absence of this backward wave.<br>
+It simply selects the forward envelope to construct the new wavefront.<br>
+This limitation was addressed through the later developments of Fresnel and Kirchhoff.<br>
+By considering the interference of secondary wavelets and their direction-dependent contributions (obliquity factor), they provided a more rigorous mathematical treatment of wave propagation.<br><br>
+<strong>Physical interpretation:</strong><br>
+Huygens' Principle is a geometrical construction used to determine the evolution of a wavefront.<br>
+The secondary wavelets should be understood as mathematical representations of wave propagation, not as literal independent sources newly emitting energy.<br>
+It is similar to using complex numbers to represent physical oscillations: the mathematical representation is useful without requiring every mathematical element to correspond to a separate physical entity.
+</div>
+</section>
+<section>
+<h2>Reflection and Refraction based on Huygens' Principle</h2>
+<p>
+We study Huygens' principle to see how the laws of reflection and refraction emerge geometrically for an entire beam, rather than assuming them for isolated rays.
+</p>
+<p>
+The method follows a direct three-step construction:
+</p>
+<ol class="model-box">
+<li><strong>Track Boundary Points on the Wavefront:</strong> Consider a plane wavefront incident on a reflecting or refracting surface at time \(t\), and focus on two extreme points on it (typically one edge already touching the boundary and the other edge still approaching it).</li>
+<li><strong>Construct Secondary Wavelets at \(t + \Delta t\):</strong> Allow the approaching edge to just reach the boundary in time \(\Delta t\) (traveling a distance \(v_1 \Delta t\)). During that exact same interval \(\Delta t\), draw the secondary spherical wavelet spreading from the first point into the appropriate medium (with radius \(v_1 \Delta t\) for reflection, or \(v_2 \Delta t\) for refraction).</li>
+<li><strong>Draw the Tangent Envelope:</strong> Draw the common tangent plane from the newly arrived point to that secondary wavelet. This tangent surface gives the new reflected or refracted wavefront at \(t + \Delta t\), and the normals drawn to it give the reflected or refracted rays.</li>
+</ol>
+<h3>Reflection</h3>
+<p>
+Consider a plane wavefront \(AB\) incident obliquely on a plane reflecting surface (mirror) at an angle of incidence \(i\).
+</p>
+<p>
+At \(t = 0\), the edge \(A\) just touches the mirror, while the other edge \(B\) is still approaching it.
+</p>
+<p>
+Let \(v\) be the speed of the wave in the medium. If edge \(B\) strikes the mirror at point \(D\) after time \(t\), the distance traveled by the wavefront at edge \(B\) is: \(BD = vt\)
+</p>
+<p>
+During this exact same time \(t\), the secondary spherical wavelet originating from point \(A\) spreads outward into the same medium with radius \(AC = vt\) .
+</p>
+<p>
+Drawing a tangent plane \(CD\) from point \(D\) to this secondary wavelet gives the <strong>reflected wavefront</strong> at time \(t\) (so \(AC \perp CD\)).
+</p>
+<p>
+Since the incident ray is perpendicular to \(AB\) and the normal is perpendicular to the mirror \(AD\), the angle of incidence \(i\) equals \(\angle BAD\) .
+</p>
+<p>
+Similarly, the reflected ray is perpendicular to \(CD\), so the angle of reflection \(r\) equals \(\angle CDA\).
+</p>
+<p>
+Comparing the right-angled triangles \(\triangle ABD\) and \(\triangle ACD\):
+</p>
+<ul class="model-box">
+<li>\(\angle ABD = \angle ACD = 90^\circ\) (rays are normal to their respective wavefronts)</li>
+<li>\(BD = AC = vt\) (equal distances covered in the same medium in time \(t\))</li>
+<li>\(AD\) is the common hypotenuse</li>
+</ul>
+<p>
+By RHS congruence, \(\triangle ABD \cong \triangle ACD\), which directly gives:
+</p>
+\[
+\angle BAD = \angle CDA \implies i = r
+\]
+<p>
+Furthermore, because the incident wavefront, the reflecting surface, and the reflected wavefront are all perpendicular to the plane of incidence, the incident ray, the normal, and the reflected ray all lie in the same plane &mdash; recovering both laws of reflection geometrically.
+</p>
+<h3>Refraction</h3>
+<p>
+Consider a plane wavefront \(AB\) incident obliquely on a plane refracting boundary separating two media at an angle of incidence \(i\).
+</p>
+<p>
+At \(t = 0\), the edge \(A\) just touches the boundary, while the other edge \(B\) is still approaching it through the first medium.
+</p>
+<p>
+Let \(v_1\) and \(v_2\) be the speeds of the wave in the first and second media, respectively. If edge \(B\) strikes the boundary at point \(D\) after time \(t\), the distance traveled by the wavefront in the first medium is: \(BD = v_1 t\)
+</p>
+<p>
+During this exact same time \(t\), the secondary spherical wavelet originating from point \(A\) spreads into the second medium with radius \(AC = v_2 t\).
+</p>
+<p>
+Drawing a tangent plane \(CD\) from point \(D\) to this secondary wavelet gives the <strong>refracted wavefront</strong> at time \(t\) (so \(AC \perp CD\)).
+</p>
+<p>
+Since the incident ray is perpendicular to \(AB\) and the normal is perpendicular to the boundary \(AD\), the angle of incidence \(i\) equals \(\angle BAD\).
+</p>
+<p>
+Similarly, the refracted ray is perpendicular to \(CD\), so the angle of refraction \(r\) equals \(\angle CDA\).
+</p>
+<p>
+From the right-angled triangles \(\triangle ABD\) and \(\triangle ACD\) sharing the common hypotenuse \(AD\):
+</p>
+<ul class="model-box">
+<li>In \(\triangle ABD\) (\(\angle ABD = 90^\circ\)): \(\sin i = \dfrac{BD}{AD} = \dfrac{v_1 t}{AD}\)</li>
+<li>In \(\triangle ACD\) (\(\angle ACD = 90^\circ\)): \(\sin r = \dfrac{AC}{AD} = \dfrac{v_2 t}{AD}\)</li>
+</ul>
+<p>
+Dividing the two relations eliminates \(AD\) and \(t\), directly giving Snell's Law:
+</p>
+\[
+\frac{\sin i}{\sin r} = \frac{v_1}{v_2} = \text{constant}
+\]
+<p>
+Defining the absolute refractive index of a medium as \(n = \dfrac{c}{v}\), we can rewrite \(\dfrac{v_1}{v_2} = \dfrac{n_2}{n_1}\), which yields \(n_1 \sin i = n_2 \sin r\). Furthermore, the incident ray, the normal, and the refracted ray all lie in the same plane &mdash; recovering both laws of refraction geometrically.
+</p>
+<div class="insightbox">
+<strong>Decisive Test Between Wave and Particle Models:</strong><br>
+When light enters an optically denser medium (such as air to glass), it bends toward the normal (\(r &lt; i\)).<br>
+From \(\dfrac{\sin i}{\sin r} = \dfrac{v_1}{v_2}\), having \(r &lt; i\) directly requires \(v_2 &lt; v_1\) &mdash; meaning light <strong>slows down</strong> in a denser medium.<br>
+This stood in direct contradiction to Newton's corpuscular theory, which predicted \(v_2 &gt; v_1\), and was later confirmed experimentally by Foucault in 1850.
+</div>
+</section>
+<footer>
+<hr>
+<p>By Hitendra K K</p>
+</footer>
+</div>
+</body>
+</html>

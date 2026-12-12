@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Conservative Force | Work in a System</title>
+<link rel="stylesheet" href="./assets/css/style.css">
+<script src="./assets/js/math.js"></script>
+</head>
+<body>
+<div class="container">
+<nav class="top-nav">
+<a href="./06-work-dynamics.html" class="back-btn">
+<span>&larr;</span> Back to Work in a System
+</a>
+</nav>
+<h1>Conservative Force</h1>
+<p class="subtitle">
+Work done by internal conservative forces and choosing the system boundary.
+</p>
+<section>
+<h2>Concept</h2>
+<p>
+Potential energy \(U\) is never a property of a single object alone—it belongs to a <strong>pair of interacting bodies</strong> (such as <em>Block + Earth</em> for gravity, or <em>Block + Spring</em> for elastic force).
+</p>
+<p>
+Because of this, the way we draw our <strong>system boundary</strong> decides how a conservative force (gravity or spring force) enters the Work–Energy Theorem (WET):
+</p>
+<ul class="model-box">
+<li><strong>1. Partner Excluded (Force is External \(\rightarrow\) Calculate Work \(W_{\text{cons}}\)):</strong><br>
+If we choose only the block(s) as our system—leaving Earth or the spring outside—potential energy is <strong>not defined</strong> for the system. Gravity or spring force acts as an external force, so we calculate its work directly on the left-hand side of WET:
+\[
+W_{\text{all forces}} = \Delta K_{\text{sys}}
+\]
+</li>
+<li><strong>2. Partner Included (Force is Internal \(\rightarrow\) Use Potential Energy \(\Delta U\)):</strong><br>
+If we bring Earth or the spring inside the system boundary, the conservative force becomes an <strong>internal conservative force</strong>. Its work is replaced by potential energy using \(W_{\text{int, cons}} = -\Delta U\), moving it to the right-hand side of WET:
+\[
+W_{\text{ext}} + W_{\text{int, non-cons}} = \Delta K_{\text{sys}} + \Delta U
+\]
+</li>
+</ul>
+<div class="insightbox">
+<strong>One Simple Rule:</strong><br>
+For gravity or a spring, either keep the partner <strong>outside</strong> and compute work \(W_{\text{cons}}\), <strong>or</strong> bring the partner <strong>inside</strong> and write \(\Delta U\)—never both.
+</div>
+</section>
+<section>
+<h2>Atwood Machine</h2>
+<p>
+Consider a simple two-block pulley system (Atwood machine) with masses \(m_1\) and \(m_2\) (\(m_1 \gt m_2\)) connected by a light, inextensible string passing over a smooth, massless pulley.
+</p>
+<p>
+Suppose the system is released from rest. After block \(m_1\) descends by a vertical distance \(h\) (and block \(m_2\) rises by \(h\)), both blocks acquire a common speed \(v\).
+</p>
+<p>
+Let us analyze this setup using two different choices of system boundary to see how conservative forces are handled.
+</p>
+<h3>Approach 1: System = \(\{m_1 + m_2\}\) (Excluding Earth and Rope)</h3>
+<p>
+Here, Earth is outside the system, so gravitational forces \(m_1 g\) and \(m_2 g\) act as <strong>external forces</strong>. At this stage, it does not even matter whether gravity is conservative or not—we simply treat it as an external force doing work on the blocks.
+</p>
+<p>
+Because the rope is also excluded from the system boundary, the tension \(T\) exerted by the rope on each block is an <strong>external force</strong> as well. The total kinetic energy of the system is \(K_{\text{sys}} = K_1 + K_2\), where \(K_1 = \frac{1}{2}m_1 v_1^2\) and \(K_2 = \frac{1}{2}m_2 v_2^2\) (with \(v_1 = v_2 = v\)).
+</p>
+<div class="insightbox">
+When we talk about including or excluding <strong>Earth</strong>, we refer strictly to the gravitational interaction (the Earth as the source of the gravitational field)—not the <strong>ground</strong> or ceiling fixture to which the pulley is attached.
+</div>
+<p>
+We directly use the most fundamental form of the Work–Energy Theorem: <em>net work done by all forces acting on the system equals the change in kinetic energy of the system</em> (\(W_{\text{net}} = \Delta K_{\text{sys}}\)).
+</p>
+<ul class="model-box">
+<li><strong>Work by tension (external to \(\{m_1 + m_2\}\)):</strong> Since the string is inextensible, \(m_1\) moves down by \(h\) (opposite to \(T\)) while \(m_2\) moves up by \(h\) (along \(T\)):
+\[
+W_{T,\text{net}} = W_{T,1} + W_{T,2} = -Th + Th = 0
+\]
+</li>
+<li><strong>Work by gravity (external to \(\{m_1 + m_2\}\)):</strong>
+\[
+W_{g,\text{net}} = W_{g,1} + W_{g,2} = +m_1 g h - m_2 g h = (m_1 - m_2)gh
+\]
+</li>
+<li><strong>Change in kinetic energy of the system:</strong>
+\[
+\Delta K_{\text{sys}} = \frac{1}{2}(m_1 + m_2)v^2 - 0
+\]
+</li>
+</ul>
+<p>
+Applying the Work–Energy Theorem (\(W_{\text{net}} = \Delta K_{\text{sys}}\)):
+</p>
+\[
+(m_1 - m_2)gh = \frac{1}{2}(m_1 + m_2)v^2 \implies \boxed{v = \sqrt{\frac{2(m_1 - m_2)gh}{m_1 + m_2}}}
+\]
+<h3>Approach 2: System = \(\{m_1 + m_2 + \text{Earth} + \text{Rope}\}\) (Including Earth and Rope)</h3>
+<p>
+The form of the Work–Energy Theorem (WET) that we use here begins by partitioning all forces acting on the system into external and internal forces:
+</p>
+\[
+W_{\text{ext}} + W_{\text{int, non-cons}} + W_{\text{int, cons}} = \Delta K_{\text{sys}}
+\]
+<p>
+We first divide forces into those external and internal to the system. Within internal forces, we may have both conservative forces (like gravity or spring force) and non-conservative or constraint forces (like kinetic friction, tension, or normal reaction) for which no potential energy function is defined—so we further split \(W_{\text{int}}\) into \(W_{\text{int, cons}}\) and \(W_{\text{int, non-cons}}\). Now, using the defining relation for internal conservative forces:
+</p>
+\[
+W_{\text{int, cons}} = -\Delta U
+\]
+<p>
+we rewrite the WET in the standard energy form—the exact reason we expanded the system boundary in the first place:
+</p>
+\[
+W_{\text{ext}} + W_{\text{int, non-cons}} = \Delta K_{\text{sys}} + \Delta U
+\]
+<p>
+Now let us evaluate each term for the Atwood machine when block \(m_1\) descends by \(h\) and block \(m_2\) rises by \(h\):
+</p>
+<ul class="model-box">
+<li><strong>External work (\(W_{\text{ext}}\)):</strong> The only external force on the \(\{m_1 + m_2 + \text{Earth} + \text{Rope}\}\) system is the normal reaction exerted by the pulley surface on the rope. Because the rope slides tangentially on the pulley, its work done is zero, giving \(W_{\text{ext}} = 0\) .</li>
+<li><strong>Internal non-conservative / constraint work (\(W_{\text{int, non-cons}}\)):</strong> Tension \(T\) in the light, inextensible rope acts internally on both blocks, doing \(-Th\) on \(m_1\) and \(+Th\) on \(m_2\), so \(W_{T,\text{net}} = -Th + Th = 0\). With no friction present, \(W_{\text{int, non-cons}} = 0\).</li>
+<li><strong>Change in kinetic energy (\(\Delta K_{\text{sys}}\)):</strong> Since the rope is massless (\(m_{\text{rope}} \to 0\)) and Earth remains at rest (Earth is assumed to be stationary in the ground frame), only the two blocks contribute to change in kinetic energy of the system:
+\[
+\Delta K_{\text{sys}} = \frac{1}{2}(m_1 + m_2)v^2 - 0
+\]
+</li>
+<li><strong>Change in gravitational potential energy (\(\Delta U_g\)):</strong> Taking the initial positions as reference, \(m_1\) loses height \(h\) while \(m_2\) gains height \(h\):
+\[
+\Delta U_g = \Delta U_1 + \Delta U_2 = -m_1 g h + m_2 g h = -(m_1 - m_2)gh
+\]
+</li>
+</ul>
+<p>
+Substituting all four terms into \(W_{\text{ext}} + W_{\text{int, non-cons}} = \Delta K_{\text{sys}} + \Delta U_g\):
+</p>
+\[
+0 + 0 = \frac{1}{2}(m_1 + m_2)v^2 - (m_1 - m_2)gh \implies \boxed{v = \sqrt{\frac{2(m_1 - m_2)gh}{m_1 + m_2}}}
+\]
+<div class="insightbox">
+<strong>Comparing Approach 1 and Approach 2:</strong><br>
+Both system boundaries produce the exact same physical result—the only difference is where gravity is accounted for:<br>
+• In <strong>Approach 1</strong> (Earth excluded), gravity is external and appears on the left-hand side as positive work \(W_{g,\text{net}} = +(m_1 - m_2)gh\).<br>
+• In <strong>Approach 2</strong> (Earth included), gravity is internal and moves to the right-hand side as negative potential energy change \(\Delta U_g = -(m_1 - m_2)gh\).
+</div>
+</section>
+<section>
+<h2>Spring–Block System</h2>
+<p>
+Consider a block of mass \(m\) attached to one end of a light spring of spring constant \(k\) resting on a smooth horizontal surface, with the other end of the spring fixed to a rigid wall.
+</p>
+<p>
+Suppose the block is pulled to an initial extension \(x_0\) and released from rest. As the spring pulls the block inward, find its speed \(v\) when the extension reduces to \(x\) (\(0 \le x \lt x_0\)).
+</p>
+<p>
+Let us analyze this setup using both choices of system boundary—excluding and including the spring.
+</p>
+<h3>Approach 1: System = \(\{m\}\) (Excluding Spring)</h3>
+<p>
+Here, the spring is outside the system boundary, so the restoring spring force \(F_s = -kx\) acts as an <strong>external force</strong> on the block. Potential energy is not defined for the block alone.
+</p>
+<p>
+The other external forces acting on the block are gravity \(mg\) and normal reaction \(N\) from the floor, both perpendicular to the horizontal displacement—so they do zero work (\(W_g = 0\), \(W_N = 0\)).
+</p>
+<ul class="model-box">
+<li><strong>Work by spring force (external to \(\{m\}\)):</strong> Since the spring force varies with position \(x\), we integrate from \(x_i = x_0\) to \(x_f = x\):
+\[
+W_s = \int_{x_0}^{x} (-kx)\,dx = -\frac{1}{2}k\left(x^2 - x_0^2\right) = \frac{1}{2}kx_0^2 - \frac{1}{2}kx^2
+\]
+</li>
+<li><strong>Change in kinetic energy of the block:</strong>
+\[
+\Delta K_{\text{sys}} = \frac{1}{2}mv^2 - 0
+\]
+</li>
+</ul>
+<p>
+Applying the fundamental Work–Energy Theorem (\(W_{\text{all forces}} = \Delta K_{\text{sys}}\)):
+</p>
+\[
+\frac{1}{2}kx_0^2 - \frac{1}{2}kx^2 = \frac{1}{2}mv^2 \implies \boxed{v = \sqrt{\frac{k}{m}\left(x_0^2 - x^2\right)}}
+\]
+<h3>Approach 2: System = \(\{m + \text{Spring}\}\) (Including Spring)</h3>
+<p>
+Now the spring is brought inside the system boundary, so the spring force becomes an <strong>internal conservative force</strong>. Instead of integrating \(F_s\,dx\), we account for it through the change in elastic potential energy \(\Delta U_s\).
+</p>
+<ul class="model-box">
+<li><strong>External work (\(W_{\text{ext}}\)):</strong> The external forces on \(\{m + \text{Spring}\}\) are \(mg\) and \(N\) on the block (perpendicular to motion, hence zero work) and the reaction force exerted by the rigid wall on the fixed end of the spring. Because the wall end does not move (\(\Delta x_{\text{wall}} = 0\)), the wall force does zero work—giving \(W_{\text{ext}} = 0\).</li>
+<li><strong>Internal non-conservative work (\(W_{\text{int, non-cons}}\)):</strong> With a smooth surface and no damping, \(W_{\text{int, non-cons}} = 0\).</li>
+<li><strong>Change in kinetic energy (\(\Delta K_{\text{sys}}\)):</strong> Since the spring is massless (\(m_{\text{spring}} \to 0\)), only the block contributes to kinetic energy:
+\[
+\Delta K_{\text{sys}} = \frac{1}{2}mv^2 - 0
+\]
+</li>
+<li><strong>Change in elastic potential energy (\(\Delta U_s\)):</strong> Using \(U_s = \frac{1}{2}kx^2\):
+\[
+\Delta U_s = U_f - U_i = \frac{1}{2}kx^2 - \frac{1}{2}kx_0^2
+\]
+</li>
+</ul>
+<p>
+Substituting all terms into \(W_{\text{ext}} + W_{\text{int, non-cons}} = \Delta K_{\text{sys}} + \Delta U_s\):
+</p>
+\[
+0 + 0 = \frac{1}{2}mv^2 + \left(\frac{1}{2}kx^2 - \frac{1}{2}kx_0^2\right) \implies \boxed{v = \sqrt{\frac{k}{m}\left(x_0^2 - x^2\right)}}
+\]
+<div class="insightbox">
+<strong>Key Takeaway — Why Including the Spring Saves Effort:</strong><br>
+In <strong>Approach 1</strong> (spring excluded), we had to integrate a variable force to get \(W_s = +\frac{1}{2}k(x_0^2 - x^2)\) on the left-hand side.<br>
+In <strong>Approach 2</strong> (spring included), that exact term shifts to the right-hand side as \(\Delta U_s = -\frac{1}{2}k(x_0^2 - x^2)\)—letting us write the answer directly without integration.<br>
+<em>Special case:</em> At the natural length (\(x = 0\)), the block attains its maximum speed \(v_{\max} = x_0\sqrt{\frac{k}{m}}\).
+</div>
+</section>
+<footer>
+<hr>
+<p>By Hitendra K K</p>
+</footer>
+</div>
+</body>
+</html>

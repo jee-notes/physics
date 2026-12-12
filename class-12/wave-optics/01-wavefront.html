@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wavefront | Wave Optics</title>
+<link rel="stylesheet" href="./assets/css/style.css">
+<script src="./assets/js/math.js"></script>
+</head>
+<body>
+<div class="container">
+<nav class="top-nav">
+<a href="./index.html" class="back-btn">
+<span>&larr;</span> Back to Wave Optics
+</a>
+</nav>
+<h1>Wavefront</h1>
+<p class="subtitle">
+The geometrical representation of a travelling wave.
+</p>
+<section>
+<h2>Concept</h2>
+<p>
+In Class 11, we study 1D waves on a taut string. In this one-dimensional setting, a particular wavefront is simply a point whose displacement (energy phase) (\(y(t)\)) can be tracked using a single coordinate \(x_f(t)\).
+</p>
+<p>
+But when we move to <strong>2D or 3D waves</strong> (such as ripples on water, sound, or light spreading through space), energy distributes across surfaces and volumes simultaneously &mdash; requiring a geometric tool capable of tracking the entire advancing disturbance at once.
+</p>
+<p>
+That tool is the <strong>Wavefront</strong>.
+</p>
+<p>
+Today, we have vector calculus and partial differential equations to describe wave fields rigorously. Long before those tools existed, Christiaan Huygens built a purely geometric framework around wavefronts to explain how waves propagate, reflect and refract.
+</p>
+<p>
+The reason we still study it today is that it explains several key optical phenomena using a simple geometric tool that cannot be accounted for by simple rectilinear propagation (treating light merely as rigid straight rays).
+</p>
+<p>
+Rectilinear propagation alone fails to explain how a convex lens reshapes sunlight to concentrate energy at a focal point, or why light bends around sufficiently small obstacles in diffraction.
+</p>
+<p>
+Huygens proposed that light is a wave (like sound) and formulated a principle that acts as a geometric algorithm to determine how a wavefront propagates. Under this wave picture, light slows down when bending toward the normal in glass &mdash; directly contradicting Newton's corpuscular prediction.
+</p>
+<p>
+To explain energy distribution, refraction and diffraction from first principles, Wave Optics separates the geometry of wave motion into two distinct constructs:
+</p>
+<div class="insightbox">
+When we talk about wave propagation in 2D or 3D, we generally talk about wavefront propagation.<br>
+In a 1D wave along a string, a wavefront is just a single point. But in 2D or 3D wave propagation, we first define the geometric object that propagates &mdash; called a <strong>wavefront</strong>.<br>
+The main reason we are able to do this is that a wavefront represents a particular bundle of energy emitted from the source.<br>
+We visualize the source as emitting energy outward in all directions according to its own geometry, making wave propagation simply energy propagation through space.<br>
+How that energy spreads depends on <strong>what</strong> is propagating (the shape of the wavefront) and <strong>where</strong> it is propagating (whether the medium is unobstructed and isotropic).<br>
+Once we geometrically define <strong>what</strong> is propagating in the medium, <strong>Huygens' Principle</strong> is used to define <strong>how</strong> that wavefront advances in time and <strong>reshapes</strong> when encountering lenses, mirrors, media boundaries, or obstacles.
+</div>
+</section>
+<section>
+<h2>Wavefront</h2>
+<p>
+To visualize what a wavefront is, consider a pond of still water into which a pebble is dropped.
+</p>
+<p>
+The point where the pebble strikes the water acts as a source of disturbance (energy).
+</p>
+<p>
+Circular ripples spread outward from this point. Since the water surface is uniform in all directions, the disturbance travels at the same speed in every direction.
+</p>
+<p>
+Now consider all the points reached by the disturbance at a particular instant.
+</p>
+<p>
+Since the disturbance travels at the same speed in every direction, these points are at the exact same distance from the source. They form a circle.
+</p>
+<p>
+An important observation is that all these points have received the corresponding disturbance from the source simultaneously.
+</p>
+<p>
+Therefore, they are at the same stage of their oscillation &mdash; i.e., they are in the same phase.
+</p>
+<p>
+<strong>Definition:</strong> The continuous locus of all points in a medium that are oscillating in the same phase at a given instant is called a <strong>wavefront</strong>.
+</p>
+<p>
+Thus, a wavefront gives us a geometrical representation of all the points that have received the corresponding energy from the source simultaneously. It allows us to track how the energy emitted by a source spreads through space.
+</p>
+<p>
+For a point source emitting energy uniformly in all directions, the shape of the wavefront is determined by the geometry of the space in which the wave propagates. On a uniform 2D water surface, the wavefront is circular; in 3D open space, it is spherical.
+</p>
+<div class="insightbox">
+The shape of energy propagation (the wavefront) depends on the shape of the source as well as the shape of the medium.<br>
+Consider a small speaker emitting sound in open space. Since the medium &mdash; air &mdash; extends across a 3D region, the wavefront will be spherical.<br>
+However, if we confine that air inside a thin 2D layer (between two closely spaced parallel plates), the wavefront will form circular rings just like ripples on a water surface.
+</div>
+</section>
+<section>
+<h2>Wave Normal</h2>
+<p>
+The wave propagates in a direction that is perpendicular to its wavefront locally (at that point).
+</p>
+<p>
+This direction of energy flow that is normal to the wavefront at every point is represented as a <strong>ray</strong>. It is the same ray we learn in ray optics (geometric optics).
+</p>
+<p>
+<strong>Wave Normal (Ray):</strong> An imaginary line drawn perpendicular to the wavefront, indicating the local direction of propagation of the wave.
+</p>
+<p>
+In geometric optics, we studied rays and beams. A <strong>beam</strong> is a collection of rays, such that the rays are of the same wavefront.
+</p>
+<p>
+Depending on the shape of the wavefront and its direction of propagation, a beam can be converging, diverging or parallel.
+</p>
+<ul class="model-box">
+<li><strong>Spherical:</strong> If the radius of the spherical wavefront increases as it propagates, the beam is diverging. If the radius decreases, the beam is converging.</li>
+<li><strong>Cylindrical:</strong> If the radius of the cylindrical wavefront increases as it propagates, the beam is diverging. If the radius decreases, the beam is converging.</li>
+<li><strong>Plane:</strong> The normals to a plane wavefront are parallel. Therefore, the rays remain parallel, and the beam is neither converging nor diverging.</li>
+</ul>
+</section>
+<section>
+<h2>Types of Wavefronts &amp; Intensity Scaling</h2>
+<p>
+In an isotropic, lossless medium, the total power \(P\) emitted by a source is conserved as the wave travels outward, away from the source.
+</p>
+<p>
+Because that power spreads evenly across the advancing wavefront surface of area \(S(r)\), the shape of the wavefront directly determines how <strong>intensity</strong> (\(I = \dfrac{P}{S}\)) and <strong>amplitude</strong> (\(A \propto \sqrt{I}\)) decay with distance \(r\).
+</p>
+<ul class="model-box">
+<li><strong>Spherical Wavefront (Point Source):</strong> Emitted by a point source in 3D space. At distance \(r\), the energy distributes over a sphere of surface area \(S = 4\pi r^2\):
+\[
+I = \frac{P}{4\pi r^2} \implies I \propto \frac{1}{r^2}, \qquad A \propto \frac{1}{r}
+\]
+The wave disturbance takes the form \(y(r, t) = \dfrac{A_0}{r}\sin(\omega t - kr)\).</li>
+<li><strong>Cylindrical Wavefront (Line Source):</strong> Emitted by a long, narrow linear source (such as a thin slit illuminated by light). At radial distance \(r\) from the axis, energy distributes over a cylinder of curved surface area \(S = 2\pi r L\):
+\[
+I = \frac{P}{2\pi r L} \implies I \propto \frac{1}{r}, \qquad A \propto \frac{1}{\sqrt{r}}
+\]
+The wave disturbance takes the form \(y(r, t) = \dfrac{A_0}{\sqrt{r}}\sin(\omega t - kr)\).</li>
+<li><strong>Plane Wavefront (Distant Source):</strong> When a spherical or cylindrical wavefront travels very far from its source (\(r \to \infty\)), a small patch of its surface has negligible curvature and behaves as a flat plane. Because the cross-sectional area \(S\) of a parallel beam remains constant:
+\[
+I = \text{Constant}, \qquad A = \text{Constant}
+\]
+The wave disturbance takes the form \(y(x, t) = A_0\sin(\omega t - kx)\).</li>
+</ul>
+<p>
+Whenever two sources at noticeably different distances \(r_1 \neq r_2\) interfere at a screen point, their individual intensities are unequal (\(I_1 \neq I_2\)) precisely because intensity decays along the expanding wavefront.
+</p>
+<p>
+In Young's Double-Slit Experiment, we treat \(I_1 \approx I_2\) only because the screen distance \(D\) is much larger than the slit separation \(d\) (\(D \gg d\)), making \(r_1 \approx r_2\).
+</p>
+</section>
+<footer>
+<hr>
+<p>By Hitendra K K</p>
+</footer>
+</div>
+</body>
+</html>

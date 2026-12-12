@@ -118,8 +118,7 @@ y_1 = A_1 \sin(\omega t + \phi_1), \qquad y_2 = A_2 \sin(\omega t + \phi_2)
 <p>
 where \(\phi_1 = k x_1\) and \(\phi_2 = k x_2\) are the spatial phase angles accumulated along the two paths (with \(k = \frac{2\pi}{\lambda}\)).
 </p>
-
-<h3>1. Phasor Representation and Component Resolution</h3>
+<h3>Component Resolution using Phasor</h3>
 <p>
 By the principle of superposition, the resultant disturbance at point \(P\) is:
 </p>
@@ -131,66 +130,64 @@ y_R = y_1 + y_2 = A_R \sin(\omega t + \phi_R)
 <p>
 We represent the two sinusoids as phasors (rotating vectors) \(\vec{A}_1\) and \(\vec{A}_2\) inclined at angles \(\phi_1\) and \(\phi_2\) with the reference \(X\)-axis, and their resultant \(\vec{A}_R = \vec{A}_1 + \vec{A}_2\) inclined at angle \(\phi_R\):
 </p>
-
 <!-- Self-contained Phasor Diagram -->
 <div style="text-align: center; margin: 1.5rem 0;">
 <svg width="360" height="270" viewBox="0 0 360 270" xmlns="http://www.w3.org/2000/svg" style="max-width: 100%; height: auto; font-family: inherit;">
-  <defs>
-    <marker id="arrow-axis" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
-      <path d="M 0 1 L 10 5 L 0 9 z" fill="#444"/>
-    </marker>
-    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
-      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0066cc"/>
-    </marker>
-    <marker id="arrow-black" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
-      <path d="M 0 1 L 10 5 L 0 9 z" fill="#111"/>
-    </marker>
-  </defs>
+<defs>
+<marker id="arrow-axis" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+<path d="M 0 1 L 10 5 L 0 9 z" fill="#444"/>
+</marker>
+<marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+<path d="M 0 1 L 10 5 L 0 9 z" fill="#0066cc"/>
+</marker>
+<marker id="arrow-black" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+<path d="M 0 1 L 10 5 L 0 9 z" fill="#111"/>
+</marker>
+</defs>
 
-  <!-- Axes -->
-  <line x1="60" y1="220" x2="330" y2="220" stroke="#444" stroke-width="1.5" marker-end="url(#arrow-axis)"/>
-  <line x1="60" y1="220" x2="60" y2="20" stroke="#444" stroke-width="1.5" marker-end="url(#arrow-axis)"/>
-  <text x="335" y="224" font-size="14" font-style="italic" fill="#333">X</text>
-  <text x="45" y="25" font-size="14" font-style="italic" fill="#333">Y</text>
+<!-- Axes -->
+<line x1="60" y1="220" x2="330" y2="220" stroke="#444" stroke-width="1.5" marker-end="url(#arrow-axis)"/>
+<line x1="60" y1="220" x2="60" y2="20" stroke="#444" stroke-width="1.5" marker-end="url(#arrow-axis)"/>
+<text x="335" y="224" font-size="14" font-style="italic" fill="#333">X</text>
+<text x="45" y="25" font-size="14" font-style="italic" fill="#333">Y</text>
 
-  <!-- Vector A1 (from (60,220) to (210,175)) -->
-  <line x1="60" y1="220" x2="210" y2="175" stroke="#0066cc" stroke-width="2" marker-end="url(#arrow-blue)"/>
-  <text x="140" y="212" font-size="14" font-style="italic" fill="#0066cc">A₁</text>
+<!-- Vector A1 (from (60,220) to (210,175)) -->
+<line x1="60" y1="220" x2="210" y2="175" stroke="#0066cc" stroke-width="2" marker-end="url(#arrow-blue)"/>
+<text x="140" y="212" font-size="14" font-style="italic" fill="#0066cc">A₁</text>
 
-  <!-- Vector A2 (from (60,220) to (115,90)) -->
-  <line x1="60" y1="220" x2="115" y2="90" stroke="#0066cc" stroke-width="2" marker-end="url(#arrow-blue)"/>
-  <text x="72" y="145" font-size="14" font-style="italic" fill="#0066cc">A₂</text>
+<!-- Vector A2 (from (60,220) to (115,90)) -->
+<line x1="60" y1="220" x2="115" y2="90" stroke="#0066cc" stroke-width="2" marker-end="url(#arrow-blue)"/>
+<text x="72" y="145" font-size="14" font-style="italic" fill="#0066cc">A₂</text>
 
-  <!-- Parallelogram completion -->
-  <line x1="210" y1="175" x2="265" y2="45" stroke="#111" stroke-width="1.5" marker-end="url(#arrow-black)"/>
-  <line x1="115" y1="90" x2="265" y2="45" stroke="#111" stroke-width="1.5" marker-end="url(#arrow-black)"/>
+<!-- Parallelogram completion -->
+<line x1="210" y1="175" x2="265" y2="45" stroke="#111" stroke-width="1.5" marker-end="url(#arrow-black)"/>
+<line x1="115" y1="90" x2="265" y2="45" stroke="#111" stroke-width="1.5" marker-end="url(#arrow-black)"/>
 
-  <!-- Horizontal dashed line at tip of A1 -->
-  <line x1="210" y1="175" x2="280" y2="175" stroke="#666" stroke-width="1.2" stroke-dasharray="4,3"/>
+<!-- Horizontal dashed line at tip of A1 -->
+<line x1="210" y1="175" x2="280" y2="175" stroke="#666" stroke-width="1.2" stroke-dasharray="4,3"/>
 
-  <!-- Resultant Vector AR (from (60,220) to (265,45)) -->
-  <line x1="60" y1="220" x2="265" y2="45" stroke="#0066cc" stroke-width="2.4" marker-end="url(#arrow-blue)"/>
-  <text x="172" y="112" font-size="15" font-weight="bold" font-style="italic" fill="#0066cc">A<tspan dy="3" font-size="11">R</tspan></text>
+<!-- Resultant Vector AR (from (60,220) to (265,45)) -->
+<line x1="60" y1="220" x2="265" y2="45" stroke="#0066cc" stroke-width="2.4" marker-end="url(#arrow-blue)"/>
+<text x="172" y="112" font-size="15" font-weight="bold" font-style="italic" fill="#0066cc">A<tspan dy="3" font-size="11">R</tspan></text>
 
-  <!-- Angle arcs at origin -->
-  <!-- phi_1 arc -->
-  <path d="M 105 220 A 45 45 0 0 0 103 207" fill="none" stroke="#333" stroke-width="1.2"/>
-  <text x="108" y="216" font-size="12" font-style="italic" fill="#222">φ₁</text>
+<!-- Angle arcs at origin -->
+<!-- phi_1 arc -->
+<path d="M 105 220 A 45 45 0 0 0 103 207" fill="none" stroke="#333" stroke-width="1.2"/>
+<text x="108" y="216" font-size="12" font-style="italic" fill="#222">φ₁</text>
 
-  <!-- phi_R arc -->
-  <path d="M 128 220 A 68 68 0 0 0 112 176" fill="none" stroke="#333" stroke-width="1.2"/>
-  <text x="128" y="192" font-size="12" font-style="italic" fill="#222">φ<tspan dy="2" font-size="9">R</tspan></text>
+<!-- phi_R arc -->
+<path d="M 128 220 A 68 68 0 0 0 112 176" fill="none" stroke="#333" stroke-width="1.2"/>
+<text x="128" y="192" font-size="12" font-style="italic" fill="#222">φ<tspan dy="2" font-size="9">R</tspan></text>
 
-  <!-- phi_2 arc -->
-  <path d="M 88 220 A 28 28 0 0 0 71 194" fill="none" stroke="#333" stroke-width="1.2"/>
-  <text x="78" y="182" font-size="12" font-style="italic" fill="#222">φ₂</text>
+<!-- phi_2 arc -->
+<path d="M 88 220 A 28 28 0 0 0 71 194" fill="none" stroke="#333" stroke-width="1.2"/>
+<text x="78" y="182" font-size="12" font-style="italic" fill="#222">φ₂</text>
 
-  <!-- phi_2 arc at tip of A1 -->
-  <path d="M 236 175 A 26 26 0 0 0 220 151" fill="none" stroke="#333" stroke-width="1.2"/>
-  <text x="238" y="160" font-size="12" font-style="italic" fill="#222">φ₂</text>
+<!-- phi_2 arc at tip of A1 -->
+<path d="M 236 175 A 26 26 0 0 0 220 151" fill="none" stroke="#333" stroke-width="1.2"/>
+<text x="238" y="160" font-size="12" font-style="italic" fill="#222">φ₂</text>
 </svg>
 </div>
-
 <p>
 Resolving \(\vec{A}_R = \vec{A}_1 + \vec{A}_2\) into perpendicular components along the \(X\)-axis and \(Y\)-axis:
 </p>
@@ -202,8 +199,7 @@ A_R \cos\phi_R = A_1 \cos\phi_1 + A_2 \cos\phi_2 \qquad \dots \text{(i)}
 A_R \sin\phi_R = A_1 \sin\phi_1 + A_2 \sin\phi_2 \qquad \dots \text{(ii)}
 \]
 </div>
-
-<h3>2. Resultant Amplitude (\(A_R\)) and Phase (\(\phi_R\))</h3>
+<h3>Resultant Amplitude (\(A_R\)) and Phase (\(\phi_R\))</h3>
 <p>
 Squaring equations (i) and (ii) and adding them together:
 </p>
@@ -244,10 +240,12 @@ Similarly, dividing equation (ii) by equation (i) gives the phase angle \(\phi_R
 \tan\phi_R = \frac{A_1 \sin\phi_1 + A_2 \sin\phi_2}{A_1 \cos\phi_1 + A_2 \cos\phi_2}
 \]
 </div>
-
-<h3>3. Resultant Intensity (\(I_R\))</h3>
+<h3>Resultant Intensity (\(I_R\))</h3>
 <p>
-Since the intensity of a wave is directly proportional to the square of its amplitude (\(I = c A^2\), where \(c\) is a constant of the medium), we have \(I_1 = c A_1^2\), \(I_2 = c A_2^2\), and \(I_R = c A_R^2\). Multiplying the amplitude equation by \(c\):
+Since the intensity (average) of a wave is directly proportional to the square of its amplitude (\(I = c A^2\), where \(c\) is a constant of the medium), we have \(I_1 = c A_1^2\), \(I_2 = c A_2^2\), and \(I_R = c A_R^2\).
+</p>
+<p>
+Multiplying the amplitude equation by \(c\):
 </p>
 <div class="math-block">
 \[
@@ -255,45 +253,107 @@ I_R = I_1 + I_2 + 2\sqrt{I_1 I_2}\cos\Delta\phi
 \]
 </div>
 <div class="concept-box">
-<strong>The Interference Equation:</strong><br>
+<strong>The Interference Equation:</strong>
 \[
 I_R = I_1 + I_2 + 2\sqrt{I_1 I_2}\cos\Delta\phi \qquad \text{where } \Delta\phi = \frac{2\pi}{\lambda}\Delta x
 \]
-The extra term \(2\sqrt{I_1 I_2}\cos\Delta\phi\) is called the <strong>interference term</strong>. Because \(\Delta\phi\) depends on the path difference \(\Delta x = x_2 - x_1\), the resultant intensity \(I_R\) varies with the position of point \(P\).
+The extra term \(2\sqrt{I_1 I_2}\cos\Delta\phi\) is called the <strong>interference term</strong>.<br>
+Because \(\Delta\phi\) depends on the path difference \(\Delta x = x_2 - x_1\), the resultant intensity \(I_R\) varies with the position of point \(P\).
 </div>
 </section>
 <section>
-<h2>Conditions for Constructive and Destructive Interference</h2>
+<h2>Constructive and Destructive Interference</h2>
 <p>
-Let two coherent waves of amplitudes \( a_1 \) and \( a_2 \), and constant phase difference \( \phi \) superimpose. The resultant amplitude \( A \) is given by:
-\[ A^2 = a_1^2 + a_2^2 + 2a_1 a_2 \cos \phi \]
-Since intensity \( I \) is proportional to the square of amplitude (\( I \propto A^2 \)):
-\[ I = I_1 + I_2 + 2\sqrt{I_1 I_2} \cos \phi \]
-The term \( 2\sqrt{I_1 I_2} \cos \phi \) is the <em>interference term</em>.
+Interference is the phenomenon in which the resultant time-averaged intensity at a point \(P\) (at distances \(x_1\) from \(S_1\) and \(x_2\) from \(S_2\)) is given by:
 </p>
-<h3>Constructive Interference</h3>
+<div class="math-block">
+\[
+I_R = I_1 + I_2 + 2\sqrt{I_1 I_2}\cos\Delta\phi \qquad \text{where } \Delta\phi = \frac{2\pi}{\lambda}\Delta x
+\]
+</div>
 <p>
-Occurs when the intensity is maximum. This happens when \( \cos \phi = +1 \), which implies the waves are in phase.
+where \(I_1\) and \(I_2\) are the individual average intensities at point \(P\) due to \(S_1\) and \(S_2\) acting alone, and \(\Delta x = |x_2 - x_1|\) is the geometrical path difference.
 </p>
-<ul>
-<li><strong>Phase Difference:</strong> \( \phi = 2n\pi \quad (n = 0, 1, 2, \dots) \)</li>
-<li><strong>Path Difference:</strong> \( \Delta x = n\lambda \) (where \( \Delta x = \frac{\lambda}{2\pi} \phi \))</li>
-<li><strong>Maximum Intensity:</strong> \( I_{\text{max}} = (\sqrt{I_1} + \sqrt{I_2})^2 \)</li>
+<p>
+Since \(-1 \le \cos\Delta\phi \le +1\) for all real values of \(\Delta\phi\), the resultant intensity \(I_R\) varies between a maximum value \(I_{R,\max}\) and a minimum value \(I_{R,\min}\) depending on the location of point \(P\) (i.e., the values of \(x_1\) and \(x_2\)).
+</p>
+<h3>Constructive Interference (Maxima)</h3>
+<p>
+The resultant intensity at point \(P\) is <strong>maximum</strong> when \(\cos\Delta\phi\) attains its maximum value of \(+1\):
+</p>
+<div class="math-block">
+\[
+\cos\Delta\phi = +1 \implies \Delta\phi = 2n\pi \qquad (n = 0, 1, 2, 3, \dots)
+\]
+</div>
+<p>
+Using the relation \(\Delta\phi = \frac{2\pi}{\lambda}\Delta x\), the corresponding condition for the <strong>path difference</strong> \(\Delta x\) is:
+</p>
+<div class="math-block">
+\[
+\frac{2\pi}{\lambda}\Delta x = 2n\pi \implies \Delta x = n\lambda \qquad (n = 0, 1, 2, 3, \dots)
+\]
+</div>
+<p>
+Substituting \(\cos\Delta\phi = +1\) into the intensity equation gives the maximum resultant intensity:
+</p>
+<div class="math-block">
+\[
+I_{R,\max} = I_1 + I_2 + 2\sqrt{I_1 I_2} = \left(\sqrt{I_1} + \sqrt{I_2}\right)^2
+\]
+</div>
+<p>
+In terms of amplitudes, \(A_{R,\max} = A_1 + A_2\).
+</p>
+<h3>Destructive Interference (Minima)</h3>
+<p>
+The resultant intensity at point \(P\) is <strong>minimum</strong> when \(\cos\Delta\phi\) attains its minimum value of \(-1\):
+</p>
+<div class="math-block">
+\[
+\cos\Delta\phi = -1 \implies \Delta\phi = (2n - 1)\pi \qquad (n = 1, 2, 3, \dots)
+\]
+</div>
+<p>
+Using \(\Delta\phi = \frac{2\pi}{\lambda}\Delta x\), the corresponding condition for the <strong>path difference</strong> \(\Delta x\) is:
+</p>
+<div class="math-block">
+\[
+\frac{2\pi}{\lambda}\Delta x = (2n - 1)\pi \implies \Delta x = (2n - 1)\frac{\lambda}{2} \qquad (n = 1, 2, 3, \dots)
+\]
+</div>
+<p>
+Substituting \(\cos\Delta\phi = -1\) into the intensity equation gives the minimum resultant intensity:
+</p>
+<div class="math-block">
+\[
+I_{R,\min} = I_1 + I_2 - 2\sqrt{I_1 I_2} = \left(\sqrt{I_1} - \sqrt{I_2}\right)^2
+\]
+</div>
+<p>
+In terms of amplitudes, \(A_{R,\min} = |A_1 - A_2|\).
+</p>
+<h3>Special Case: Equal Intensities (\(I_1 = I_2 = I_0\))</h3>
+<p>
+If the two coherent sources produce equal individual intensities \(I_1 = I_2 = I_0\) at point \(P\), the general intensity equation simplifies to:
+</p>
+<div class="math-block">
+\[
+I_R = I_0 + I_0 + 2 I_0 \cos\Delta\phi = 2 I_0 (1 + \cos\Delta\phi) = 4 I_0 \cos^2\left(\frac{\Delta\phi}{2}\right)
+\]
+</div>
+<ul class="model-box">
+<li><strong>At Maxima (\(\Delta\phi = 2n\pi\)):</strong> \(I_{R,\max} = 4 I_0\) (four times the intensity of a single source, not twice).</li>
+<li><strong>At Minima (\(\Delta\phi = (2n - 1)\pi\)):</strong> \(I_{R,\min} = 0\) (complete darkness).</li>
 </ul>
-<h3>Destructive Interference</h3>
-<p>
-Occurs when the intensity is minimum. This happens when \( \cos \phi = -1 \), which implies the waves are exactly out of phase.
-</p>
-<ul>
-<li><strong>Phase Difference:</strong> \( \phi = (2n - 1)\pi \quad (n = 1, 2, 3, \dots) \)</li>
-<li><strong>Path Difference:</strong> \( \Delta x = (2n - 1)\frac{\lambda}{2} \)</li>
-<li><strong>Minimum Intensity:</strong> \( I_{\text{min}} = (\sqrt{I_1} - \sqrt{I_2})^2 \)</li>
-</ul>
-</section>
-<section>
-<h2>Sub-Topics</h2>
-<div class="chapter-list">
-<a href="./02a-youngs-double-slit.html">1. Young's Double Slit Experiment (YDSE)</a>
+<div class="insightbox">
+<strong>Does Interference Violate Conservation of Energy?</strong><br>
+No. At destructive minima, intensity drops to zero, while at constructive maxima, intensity rises to \(4 I_0\) (double the incoherent sum \(2 I_0\)).<br>
+Over a complete fringe cycle, the spatial average of \(\cos^2\left(\frac{\Delta\phi}{2}\right)\) is \(\frac{1}{2}\), so the average intensity across the screen is:
+\[
+\langle I_R \rangle = 4 I_0 \left(\frac{1}{2}\right) = 2 I_0 = I_1 + I_2
+\]
+Energy is neither created nor destroyed &mdash; it is simply <strong>redistributed</strong> from the regions of destructive interference to the regions of constructive interference.
 </div>
 </section>
 <footer>

@@ -16,61 +16,128 @@
 </nav>
 <h1>Cavity COM</h1>
 <p class="subtitle">
-COM of cavity bodies.
+Centre of mass of bodies with cavities.
 </p>
 <section>
-<h2>What is Muzzle Velocity?</h2>
+<h2>Concept</h2>
 <p>
-<strong>Muzzle velocity</strong> is the speed of a bullet relative to the muzzle (or gun) as it leaves the barrel.
+The cavity method is an important technique that uses the idea of superposition to find the centre of mass of an incomplete body (a body from which a portion has been removed).
 </p>
 <p>
-It is a specification of the gun and represents its firing capability. In other words, it is a convenient way of communicating the performance or capacity of the gun, independent of how the gun itself is moving.
+Suppose a complete symmetric body of total mass \(m_{\text{sys}}\) is made up of two parts:
 </p>
+<ul class="model-box">
+<li><strong>Part 1 (Remaining body):</strong> The actual body with the cavity, having mass \(m_1\) and centre of mass at \(x_1\).</li>
+<li><strong>Part 2 (Removed portion):</strong> The piece cut out to form the cavity, having mass \(m_2\) and centre of mass at \(x_2\).</li>
+</ul>
 <p>
-For example, if a gun has a muzzle velocity of \(100\,\text{m/s}\), it means that every bullet leaves the barrel with a speed of \(100\,\text{m/s}\) relative to the gun. If the gun is mounted on an aeroplane moving at \(300\,\text{m/s}\) in the same direction, the bullet speed in the ground frame becomes
+Using the COM replacement property, the centre of mass of the complete system \(x_{\text{COM}}\) is given by:
 </p>
 \[
-\vec{v}_{b} = \vec{v}_{b/g} + \vec{v}_{g}\]
+x_{\text{COM}} = \frac{m_1 x_1 + m_2 x_2}{m_1 + m_2}
+\]
 <p>
-where \(\vec{v}_{b/g}\) is the velocity of the bullet with respect to the gun. Hence, in this case, the bullet moves at \(400\,\text{m/s}\) with respect to the ground.
+Since the total mass of the complete body is \(m_{\text{sys}} = m_1 + m_2\), we have \(m_1 = m_{\text{sys}} - m_2\). Rearranging the equation to solve for \(x_1\) gives:
 </p>
+\[
+m_{\text{sys}} \, x_{\text{COM}} = m_1 x_1 + m_2 x_2 \implies x_1 = \frac{m_{\text{sys}} \, x_{\text{COM}} - m_2 x_2}{m_{\text{sys}} - m_2}
+\]
+<div class="insightbox">
+Notice what this formula means physically: finding the COM of a body with a cavity is mathematically identical to taking the complete body of mass \(+m_{\text{sys}}\) and superposing a "negative mass" \(-m_2\) at the location of the cavity.<br>
+This avoids messy integration over irregular boundaries and lets us use standard COM results directly.
+</div>
 </section>
 <section>
-<h2>Why is Muzzle Velocity Important?</h2>
+<h2>Continuous Bodies</h2>
 <p>
-Problems involving dynamics are solved using system of equations having <strong>independent origins</strong>.
+Cavity problems are often considered tough when combined with continuous bodies.
 </p>
 <p>
-Independent origins means that the equations arise from different physical principles, so each contributes independent information needed to determine the unknowns
+However, in almost all such questions, the body has a <strong>uniform density</strong>.
 </p>
 <p>
-One origin is a physical law, while the other origin is a kinematic constraint.
-</p>
-<p>
-The first is the relative-velocity equation,
+The huge advantage of uniform density is that the density term is constant, so it cancels out completely between the numerator and the denominator:
 </p>
 \[
-\boxed{\vec{v}_b = \vec{v}_{b/g} + \vec{v}_g }
+x_{\text{COM}} = \frac{\int x \, dm}{\int dm} = \frac{\int x \, \sigma \, dA}{\int \sigma \, dA} = \frac{\sigma \int x \, dA}{\sigma \int dA} = \frac{\int x \, dA}{\int dA}
 \]
 <p>
-This equation (which relates velocities measured in different reference frames) is purely kinematic. It specifies that the bullet leaves the gun with the given muzzle velocity relative to the gun. It is not obtained from momentum conservation.
+The exact same cancellation happens for 1D bodies with uniform linear density \(\lambda\) (replacing mass with length \(L\)) and 3D bodies with uniform volume density \(\rho\) (replacing mass with volume \(V\)).
 </p>
 <p>
-The second equation is the law of conservation of momentum:
+Because of this, for uniform continuous bodies with a cavity, our formula simplifies directly from masses to pure geometry—areas (for 2D plates), lengths (for 1D wires), or volumes (for 3D solids):
 </p>
 \[
-\boxed{\vec{p}_{i,g} = \vec{p}_{f,g} }
+x_1 = \frac{A_{\text{sys}} \, x_{\text{COM}} - A_2 x_2}{A_{\text{sys}} - A_2} \qquad \text{or} \qquad x_1 = \frac{V_{\text{sys}} \, x_{\text{COM}} - V_2 x_2}{V_{\text{sys}} - V_2}
 \]
-<p>
-Momentum conservation is applied in an inertial frame, usually the ground frame, so that no pseudo-force corrections are required.
-</p>
 <div class="insightbox">
-The key skill in dynamics problems is to use these two equations together while maintaining a consistent sign convention.<br>
-This is exactly analogous to Newton's Laws of Motion problems, where the equations of motion (\(\sum \vec{F}=m\vec{a}\)) are solved simultaneously with the appropriate constraint equations.<br>
-As a matter of fact, Dynamics is the study of how physical laws manifest under constraints.<br>
-The laws of physics are universal and immutable. The immense variety of dynamical behaviour observed in nature and engineered systems arises from the constraints under which these laws operate.<br>
-Physics gives us the laws. Engineering (or problem design) gives us the constraints.<br>
-As the laws are fixed and universal, the diversity of motion comes from changing the constraints.
+You do not even need to know the actual mass or density of the object—as long as the material is uniform, you can directly substitute the area \(A\) (for 2D bodies) or volume \(V\) (for 3D bodies) in place of mass \(m\).
+</div>
+</section>
+<section>
+<h2>Illustrations</h2>
+<div class="examplebox">
+<h3>Circular Disc with Circular Cavity</h3>
+<p>
+A circular disc of radius \(R\) is removed from a bigger uniform circular disc of radius \(2R\) from one edge, as shown in the figure. If the centre of mass of the remaining disc lies at a distance \(\alpha R\) from the centre of the bigger disc, find the value of \(\alpha\).
+</p>
+<svg viewBox="0 0 320 210" width="280" style="display:block; margin: 16px auto;" xmlns="http://www.w3.org/2000/svg">
+  <!-- Bigger disc (shaded remaining portion, center at cx=170, r=80 -> spans x=90 to x=250) -->
+  <circle cx="170" cy="95" r="80" fill="#d9e2ec" stroke="#1f2933" stroke-width="2"/>
+  <!-- Cavity (white removed disc touching left edge: center at 170 - 40 = 130, radius = 40) -->
+  <circle cx="130" cy="95" r="40" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
+  <!-- Horizontal axis line -->
+  <line x1="80" y1="95" x2="260" y2="95" stroke="#1f2933" stroke-width="1.2"/>
+  <!-- Points C1 (130), C (170), C2 (183.3) -->
+  <circle cx="130" cy="95" r="2.8" fill="#1f2933"/>
+  <circle cx="170" cy="95" r="2.8" fill="#1f2933"/>
+  <circle cx="183.3" cy="95" r="2.8" fill="#1f2933"/>
+  <!-- Labels for C1, C, C2 -->
+  <text x="130" y="112" font-size="13" font-family="sans-serif" text-anchor="middle" fill="#1f2933">C<tspan dy="3" font-size="10">1</tspan></text>
+  <text x="168" y="112" font-size="13" font-family="sans-serif" text-anchor="middle" fill="#1f2933">C</text>
+  <text x="188" y="112" font-size="13" font-family="sans-serif" text-anchor="middle" fill="#1f2933">C<tspan dy="3" font-size="10">2</tspan></text>
+  <!-- Dimension markers -->
+  <!-- alpha R between C (170) and C2 (183.3) -->
+  <line x1="170" y1="130" x2="183.3" y2="130" stroke="#1f2933" stroke-width="1.2"/>
+  <text x="177" y="145" font-size="12" font-family="sans-serif" text-anchor="middle" fill="#1f2933">&#945;R</text>
+  <!-- R between C1 (130) and C (170) -->
+  <line x1="130" y1="155" x2="170" y2="155" stroke="#1f2933" stroke-width="1.2"/>
+  <text x="150" y="170" font-size="12" font-family="sans-serif" text-anchor="middle" fill="#1f2933">R</text>
+  <!-- 2R between left edge (90) and C (170) -->
+  <line x1="90" y1="180" x2="170" y2="180" stroke="#1f2933" stroke-width="1.2"/>
+  <text x="130" y="195" font-size="12" font-family="sans-serif" text-anchor="middle" fill="#1f2933">2R</text>
+</svg>
+<h3>Solution:</h3>
+<p>
+Since nothing is mentioned about masses or mass density, we assume uniform density and uniform thickness.
+</p>
+<p>
+Since the distance of the COM of the remaining structure is asked from the centre of the bigger disc, we choose the centre \(C\) of the bigger disc as our origin \((0, 0)\).
+</p>
+<p>
+We further make use of symmetry and choose the \(X\)-axis along the horizontal line joining the centres. By symmetry, the \(y\)-coordinate of the COM is \(0\).
+</p>
+<ul>
+<li><strong>Complete bigger disc:</strong> Radius \(= 2R\), so its area is \(A_{\text{sys}} = \pi (2R)^2 = 4\pi R^2\), and its centre of mass lies at \(x_{\text{COM}} = 0\).</li>
+<li><strong>Removed disc (cavity):</strong> Radius \(= R\), so its area is \(A_2 = \pi R^2\). Because it touches the left edge of the bigger disc, its centre \(C_1\) lies at a distance \(2R - R = R\) to the <strong>left</strong> of \(C\), so its coordinate is negative: \(x_2 = -R\).</li>
+</ul>
+<p>
+Using the cavity formula for the remaining part:
+</p>
+\[
+x_1 = \frac{A_{\text{sys}} \, x_{\text{COM}} - A_2 x_2}{A_{\text{sys}} - A_2} = \frac{(4\pi R^2)(0) - (\pi R^2)(-R)}{4\pi R^2 - \pi R^2} = \frac{+\pi R^3}{3\pi R^2} = +\frac{R}{3}
+\]
+<div class="insightbox">
+Pay close attention to the <strong>two minus signs</strong> in the numerator: \(- (\pi R^2)(-R)\).<br>
+The first minus sign comes from the cavity subtraction formula, and the second minus sign comes from the negative coordinate of the cavity's centre (\(x_2 = -R\)).<br>
+Together, they give a positive result (\(+\frac{R}{3}\)), confirming physically that removing mass from the left shifts the new centre of mass \(C_2\) to the <strong>right</strong> of \(C\).
+</div>
+<p>
+Comparing this distance with \(\alpha R\), we get:
+</p>
+\[
+\alpha = \frac{1}{3}
+\]
 </div>
 </section>
 <footer>
