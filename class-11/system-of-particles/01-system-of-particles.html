@@ -16,144 +16,216 @@
 </nav>
 <h1>System Approach</h1>
 <p class="subtitle">
-What defines a system and why the distinction between internal and external forces matters.
+Definition of a system and the distinction between internal and external forces.
 </p>
 <section>
-<h2>What is a System of Particles?</h2>
+<h2>Concept</h2>
 <p>
-A <strong>system of particles</strong> is any collection of two or more particles that we choose to analyse together. A single particle may itself be regarded as a trivial system containing only one particle.
+A <strong>system of particles</strong> is any collection of two or more particles that we choose to analyse together.
+</p>
+<p>
+A single particle may itself be regarded as the simplest limiting case—a trivial system containing just one particle.
 </p>
 <div class="insightbox">
-The natural question here is: <strong>What exactly is a particle?</strong><br>
-It is the same idealized object that we have been studying throughout Newtonian mechanics so far.<br>
-For this reason, the Newton's Laws of Motion chapter may also be viewed as <strong>particle dynamics</strong>.<br>
-The present chapter extends the discussion from the dynamics of a single particle to the dynamics of a <strong>system of particles</strong>.<br>
-The next major step is <strong>rigid body dynamics</strong>, where the particles are constrained to maintain fixed distances from one another.
+When we move to a <strong>system of particles</strong>, do we need to redefine what a particle is?<br>
+No—a particle remains the exact same idealized object (a point mass) that we have studied so far.<br>
+In fact, the Laws of Motion chapter is often titled <strong>particle dynamics</strong> in standard reference books.<br>
+This chapter extends the analysis from the dynamics of a single particle to the dynamics of a <strong>system of particles</strong>.<br>
+The next major step is <strong>rigid body dynamics</strong>, where the constituent particles are constrained to maintain fixed distances from one another.<br>
+Thus, we do not redefine the particle itself; instead, we reclassify interactions by categorising forces as internal or external.
 </div>
 <p>
-The system is defined by the physicist — that is, by the agent studying the physical situation.
-</p>
-<p>
-To define a system, the physicist draws an imaginary boundary around the chosen collection of particles. Everything enclosed by this boundary constitutes the <strong>system</strong>, while everything outside it constitutes the <strong>surroundings</strong>.
-</p>
-<p>
-Since every force is an interaction between two bodies, every force acting on a particle within the system falls into one of two categories:
-</p>
-<ul class="model-box">
-<li><strong>Internal forces:</strong> Forces between particles that both lie within the system (e.g., tension in a rope connecting two blocks, gravitational attraction between two masses belonging to the system).</li>
-<li><strong>External forces:</strong> Forces exerted on particles of the system by objects lying outside the system boundary (e.g., gravity due to the Earth, an applied push, or friction from the ground).</li>
-</ul>
-<p>
-This method of analysing physical situations by first defining a system and then classifying interactions as internal and external is called the <strong>system approach</strong>.
+A system is not fixed by nature—there is no actual physical wall separating it from the rest of the universe. Rather, it is a logical construct defined by the physicist analysing the situation.
 </p>
 <div class="insightbox">
-The classification of a force as internal or external depends entirely on how the system is defined.<br>
-A force that is external for one choice of system may become internal if the system boundary is expanded to include its source.
+Come to think of it, if a grouping were uniquely fixed by nature, we would not need to call it a "system" at all.<br>
+For instance, we might view a mountain as an ecosystem of wild animals—the mountain exists naturally, yet we decide how to frame and perceive it depending on what we want to study (since the same mountain also contains trees, rocks, and streams).
+</div>
+<p>
+To define a system, we draw an imaginary closed boundary around the chosen collection of particles.
+</p>
+<p>
+Everything enclosed within this boundary constitutes the <strong>system</strong>, while everything outside it constitutes the <strong>surroundings</strong>.
+</p>
+<p>
+Because every force is an interaction between two bodies, every force acting on a particle inside the system falls into one of two categories:
+</p>
+<ul class="model-box">
+<li><strong>Internal forces:</strong> Forces exerted between two particles that both lie inside the system boundary (e.g., tension in a string connecting two blocks in the system, or mutual gravitational attraction between two bodies belonging to the system).</li>
+<li><strong>External forces:</strong> Forces exerted on particles of the system by agents lying outside the system boundary (e.g., Earth's gravity, an external push, or friction from the ground).</li>
+</ul>
+<p>
+This method of analysing physical problems by first defining a boundary and then classifying interactions as internal or external is called the <strong>system approach</strong>.
+</p>
+<div class="insightbox">
+Whether a force is internal or external is not an intrinsic property of the force—it depends entirely on how the system boundary is drawn.<br>
+A force that acts externally for one choice of system becomes internal the moment the system boundary is expanded to include its source.<br>
+Although we casually define a system as a collection of objects, dynamics is fundamentally about <strong>interactions</strong>—which can create confusion when a single body exerts multiple forces.<br>
+For example, the Earth exerts both a gravitational force and a normal contact force (via the ground) on a block: including the Earth in the system makes <em>both</em> interactions internal, whereas excluding it makes both external—a subtlety often missed when gravity is absorbed into potential energy while the ground's normal reaction is still treated as external.
 </div>
 </section>
 <section>
-<h2>Why This Distinction Matters</h2>
+<h2>Why Categorise Forces?</h2>
 <p>
-The distinction between internal and external forces is fundamental because internal forces do not influence the overall motion of the system.
+The distinction between internal and external forces is fundamental because internal forces do not affect the overall translational motion of the system.
 </p>
 <p>
-By Newton's third law, every internal force occurs as part of an equal and opposite pair acting on two different particles of the system. Consequently, when all internal forces are summed vectorially over the entire system, they cancel exactly:
+The primary motivation for categorising forces in this manner comes from one of the most powerful consequences of Newton's third law: action–reaction pairs are equal in magnitude and opposite in direction.
+</p>
+<p>
+Every internal force occurs as part of an equal and opposite action–reaction pair acting between two constituent particles within the system. Consequently, when all internal forces are summed vectorially over the entire system, they cancel out completely:
 </p>
 \[
 \sum \vec{F}_{\text{internal}} = 0
 \]
 <p>
-Therefore, the net force acting on the system is simply the vector sum of all external forces:
+Therefore, the net force acting on the system reduces simply to the vector sum of all external forces:
 </p>
 \[
-\vec{F}_{\text{net on system}} = \sum \vec{F}_{\text{external}}
+\vec{F}_{\text{net (on system)}} = \sum \vec{F}_{\text{external}}
 \]
 <p>
-This is one of the most powerful ideas in dynamics. It tells us that the overall motion of a system is determined solely by the external forces acting on it.
+This is one of the central ideas in mechanics: the overall motion of a system is governed solely by the external forces acting upon it.
 </p>
 <div class="insightbox">
-The <strong>system approach</strong> is primarily a method for solving dynamics problems.<br>
-By choosing an appropriate system, many complicated interaction forces become internal and need not be calculated.<br>
-The <strong>system approach</strong> is about <strong>virtually grouping</strong> bodies, whereas a <strong>free-body diagram</strong> is about <strong>virtually isolating</strong> a body.
+The <strong>system approach</strong> is the primary strategy for solving dynamics problems involving multi-body interactions.<br>
+By choosing an appropriate system boundary, complicated interaction forces become internal and drop out of the net-force equation.<br>
+In essence, the <strong>system approach</strong> is about <strong>virtually grouping</strong> bodies, whereas a <strong>free-body diagram (FBD)</strong> is about <strong>virtually isolating</strong> a single body.
 </div>
 <p>
-The internal forces may be extremely large and complicated, but they do not affect the motion of the system as a whole.
+Internal forces may be arbitrarily large and complex, yet they cannot alter the motion of the system as a whole. As a result, the motion of the centre of mass can be determined without any knowledge of the internal interactions.
 </p>
-<p>
-Consequently, the motion of the centre of mass can be analysed without any knowledge of the internal forces.
-</p>
-</section>
-<section>
-<h2>Examples of Systems</h2>
-<p>
-The usefulness of the system approach becomes evident in many standard dynamics problems. By choosing an appropriate system, complicated interaction forces become internal and need not be considered explicitly.
-</p>
+<h3>Common Examples</h3>
 <ul class="model-box">
-<li><strong>Two blocks in contact:</strong> If both blocks are chosen as the system, the normal force at the point of contact is internal, while gravity, the normal reaction and friction from the ground are external.</li>
-<li><strong>Two blocks connected by a spring or string:</strong> If both blocks together with the spring (or string) are chosen as the system, the spring force (or the tension in the string) is internal, while gravity, the normal reaction and friction from the ground are external.</li>
-<li><strong>A gun and a bullet:</strong> If the gun and bullet together constitute the system, the explosion forces are internal, while gravity is external. Since the firing process lasts for a very short time, the external impulse due to gravity is negligible, and the total momentum of the system remains conserved.</li>
-<li><strong>Projectile fired from a moving cannon:</strong> If the cannon and projectile together constitute the system, the explosion forces are internal. During the short firing interval, the external impulse is negligible, so the total momentum of the system remains conserved.</li>
-<li><strong>Fragments of an exploding bomb:</strong> If all fragments are included in the system, the explosion forces are internal. Consequently, the centre of mass continues to follow the same trajectory that it would have followed had the explosion not occurred.</li>
-<li><strong>Two colliding balls:</strong> If both balls are treated as a single system, the contact forces during the collision are internal. Since the collision time is very short, the external impulse is usually negligible, and the total momentum of the system remains conserved.</li>
+<li><strong>Two blocks in contact:</strong> If both blocks are chosen as the system, the normal contact force between them is internal, while gravity, the normal reaction from the ground, and ground friction are external.</li>
+<li><strong>Two blocks connected by a spring or string:</strong> If both blocks together with the spring (or string) are chosen as the system, the spring force (or string tension) is internal, while gravity, the normal reaction from the ground, and ground friction are external.</li>
+<li><strong>A gun and a bullet:</strong> If the gun and bullet together constitute the system, the firing forces are internal, while gravity is external. Because the firing process lasts for a very short interval, the external impulse due to gravity is negligible, and the total momentum of the system remains conserved.</li>
+<li><strong>Projectile fired from a moving cannon:</strong> If the cannon and projectile together constitute the system, the explosion forces are internal. During the brief firing interval, the external impulse is negligible, so the total momentum of the system remains conserved.</li>
+<li><strong>Fragments of an exploding bomb:</strong> If all fragments are included in the system, the explosion forces are internal. Consequently, the centre of mass continues to follow the exact trajectory it would have followed had the explosion not occurred.</li>
+<li><strong>Two colliding balls:</strong> If both balls are treated as a single system, the contact forces during the collision are internal. Because the collision duration is very short, the external impulse is typically negligible, and the total momentum of the system remains conserved.</li>
 </ul>
 </section>
 <section>
-<h2>Rigid Bodies as Systems</h2>
+<h2>Cumulative Concepts</h2>
 <p>
-A <strong>rigid body</strong> is a special type of system in which the distance between every pair of particles remains constant.
+We already encountered the system approach briefly in Newton's Laws of Motion (NLM), where multiple blocks were constrained to move with identical velocities and accelerations and could therefore be treated as a single combined mass.
 </p>
 <p>
-This condition is called the <strong>rigid body constraint</strong>. It is a <strong>kinematic constraint</strong> because it restricts the possible motions of the system without referring to the forces producing the motion.
+In this chapter, however, we study general systems of particles—where constituent particles can move with different velocities and accelerations—by introducing <strong>cumulative concepts</strong> such as <strong>centre of mass</strong> and <strong>reduced mass</strong>.
 </p>
 <p>
-The rigid body constraint gives the motion of a rigid body a definite structure. The motion of every rigid body can always be described as a combination of two fundamental modes:
+In classical mechanics, the study of dynamics is structured in three progressive layers:
 </p>
 <ul class="model-box">
-<li><strong>Translation:</strong> All points of the body have the same velocity and the same acceleration at any instant.</li>
-<li><strong>Rotation:</strong> Once the translational motion of any chosen point on the body is accounted for, the remaining motion of the body is a rotation about that point, characterized by a single angular velocity.</li>
+<li><strong>Particle Body Dynamics:</strong> Dynamics of individual point masses.</li>
+<li><strong>Particle System Dynamics:</strong> Dynamics of general multi-particle systems with arbitrary internal interactions.</li>
+<li><strong>Rigid Body Dynamics:</strong> Dynamics of extended bodies with fixed inter-particle distances, to which all general system-of-particles principles remain fully applicable.</li>
 </ul>
 <p>
-This decomposition is purely kinematic and holds irrespective of the forces acting on the body.
+Because a rigid body is simply a special case of a system of particles, every cumulative concept developed in this chapter carries over directly into rigid body dynamics.
+</p>
+
+<h3>Motion Types</h3>
+<p>
+Another system-level idea is classifying the types of motion a system of particles can undergo.
 </p>
 <p>
-The choice of reference point is entirely arbitrary—no point on a rigid body is fundamentally special. Regardless of the chosen point, the same angular velocity describes the rotational aspect of the body's motion.
+If every constituent particle of a system has the exact same velocity and acceleration at all instants—differing only in spatial position—then the entire system is said to be undergoing <strong>pure translational motion</strong>.
+</p>
+<ul class="model-box">
+<li><strong>Two blocks connected by a taut, inextensible string</strong> moving together along a straight horizontal track: both blocks share the same instantaneous velocity and acceleration at every moment, so the two-block system moves in pure translation.</li>
+<li><strong>A block sliding without tilting down a fixed inclined plane:</strong> every point inside the block traces a parallel straight-line path with identical velocity and acceleration, meaning the block performs pure translational motion.</li>
+<li><strong>A box moving along a curved path without rotating</strong> (such as a gondola hanging vertically on a Ferris wheel): although the path of each point is curved, the displacement, velocity, and acceleration vectors of every particle in the box are identical at any instant—so this too is pure translational motion.</li>
+</ul>
+<p>
+The other fundamental type of motion—<strong>rotational motion</strong>—is studied in detail in the next chapter.
+</p>
+</section>
+<section>
+<h2>Rigid Bodies</h2>
+<p>
+A <strong>rigid body</strong> is a special type of particle system in which the distance between every pair of constituent particles remains constant at all times.
 </p>
 <p>
-Thus, the system-of-particles framework naturally extends to rigid bodies and forms the foundation of both translational dynamics (this chapter) and rotational dynamics (the rotational motion chapter).
+This condition is known as the <strong>rigid body constraint</strong>. It is a purely <strong>kinematic constraint</strong> because it restricts the geometrically allowed motions of the system without making any reference to the forces producing that motion.
 </p>
 <p>
-<strong>Rigid Body is a system of particles with extra geometric constraint.</strong>
+The rigid body constraint imposes a definite structure on how the body can move. Specifically, the general motion of any rigid body can always be decomposed into two fundamental modes:
+</p>
+<ul class="model-box">
+<li><strong>Translation:</strong> Every point of the body shares the exact same instantaneous velocity and acceleration as a chosen reference point.</li>
+<li><strong>Rotation:</strong> Once the translational motion of that chosen reference point is subtracted out, the remaining motion of the body is a pure rotation about that point, governed by a single common angular velocity vector.</li>
+</ul>
+<p>
+This kinematic decomposition holds universally—regardless of what external or internal forces act on the body.
+</p>
+<p>
+Moreover, the choice of reference point is completely arbitrary; no geometric point on a rigid body is kinematically privileged. Regardless of which point is selected as the reference, the exact same angular velocity describes the rotational part of the body's motion.
+</p>
+<p>
+Thus, the system-of-particles framework carries over seamlessly to rigid bodies, forming the direct foundation for both translational dynamics (developed in this chapter) and rotational dynamics (developed in the next chapter).
+</p>
+<p>
+In short, <strong>a rigid body is simply a system of particles subject to an additional geometric constraint.</strong>
 </p>
 <div class="insightbox">
-The rigid body constraint is a statement about the <strong>allowed motion</strong> of the system, not about the forces acting on it.<br>
-It guarantees that the motion of every rigid body can always be decomposed into translation and rotation, and this decomposition may be constructed using any point on the body as the reference point.
+The rigid body constraint is a statement about the <strong>kinematically allowed motions</strong> of the system, not about the forces acting on it.<br>
+It guarantees that the motion of any rigid body can always be resolved into translation plus rotation, and that this resolution remains valid for any chosen reference point on the body.
 </div>
 </section>
 <section>
-<h2>Relation Between Kinematics and Dynamics</h2>
+<h2>Kinematics–Dynamics Relation</h2>
 <p>
-The relationship between kinematics and dynamics can be understood by comparing the physical quantities studied in each.
+The transition from kinematics to dynamics can be understood directly by comparing the physical quantities studied in each domain.
 </p>
 <p>
-<strong>Kinematics</strong> describes motion using quantities such as position, velocity and acceleration.
-</p>
-<p>
-<strong>Dynamics</strong> introduces mass and studies the corresponding quantities associated with motion, namely mass moment, momentum and force.
+<strong>Kinematics</strong> describes motion purely geometrically using position, velocity, and acceleration. <strong>Dynamics</strong> introduces mass \(m\) and constructs the corresponding dynamical quantities—namely mass moment, momentum, and force:
 </p>
 <div class="math-block">
-Mass Moment = Mass \(\times\) Position<br>
-Momentum = Mass \(\times\) Velocity<br>
-Force = Mass \(\times\) Acceleration
+Mass Moment = Mass \(\times\) Position (\(m\vec{r}\))<br>
+Momentum = Mass \(\times\) Velocity (\(m\vec{v}\))<br>
+Force = Mass \(\times\) Acceleration (\(m\vec{a}\))
 </div>
 <p>
-Thus, the fundamental quantities of dynamics are obtained by combining mass with the corresponding kinematic quantities.
+In essence, the fundamental vector quantities of dynamics are generated by multiplying the corresponding kinematic quantities by mass:
 </p>
 <div class="math-block">
 Dynamics = Mass \(\times\) Kinematics
 </div>
 <p>
-This relationship is particularly relevant in this chapter because, although Newton's Laws of Motion primarily focused on force, the study of systems of particles also relies heavily on mass moment and momentum.
+So far, in our study of single-particle mechanics, we first learned <strong>particle kinematics</strong> through the definitions \(\vec{v} = \frac{d\vec{r}}{dt}\) and \(\vec{a} = \frac{d\vec{v}}{dt}\), analysing simple cases—such as motion under gravity—purely kinematically before introducing their dynamical causes. When moving to <strong>particle dynamics</strong>, we weighted those kinematic quantities by mass \(m\) to build vector-based force dynamics (\(\vec{p} = m\vec{v}\), \(\vec{F}_{\text{net}} = m\vec{a}\)) alongside scalar-based energy dynamics (\(\text{KE} = \frac{1}{2}mv^2\)).
 </p>
+<p>
+The same pedagogical progression applies to <strong>particle system mechanics</strong>.
+</p>
+<p>
+First, we study the <strong>motion of the centre of mass</strong>, which is analogous to <strong>particle system kinematics</strong> built on a cumulative concept. We start by defining the centre of mass as the mass-weighted average <strong>position</strong> (the total mass moment divided by total mass) and differentiate it to obtain the velocity and acceleration of the centre of mass (\(\vec{v}_{\text{COM}} = \frac{d\vec{r}_{\text{COM}}}{dt}\) and \(\vec{a}_{\text{COM}} = \frac{d\vec{v}_{\text{COM}}}{dt}\)). Thus, the emphasis there is primarily on the <strong>kinematics of a system of particles</strong>.
+</p>
+<p>
+To move from system kinematics to <strong>system dynamics</strong>, we apply the same mass-weighting principle by first defining the total mass of the system as
+</p>
+\[
+M_{\text{sys}} = m_1 + m_2 + \cdots
+\]
+<p>
+Multiplying the centre-of-mass kinematic quantities by \(M_{\text{sys}}\) yields the system's momentum \(\vec{P}_{\text{sys}} = M_{\text{sys}}\vec{v}_{\text{COM}}\) and leads directly to the dynamical law
+</p>
+\[
+\sum \vec{F}_{\text{ext}} = M_{\text{sys}}\vec{a}_{\text{COM}}
+\]
+<p>
+From this relation emerges a defining feature of multi-particle systems: a system can undergo a change in its state of motion without changing its total momentum. Exploiting this gives us the <strong>principle of conservation of momentum</strong> to solve a wide class of system-dynamics problems.
+</p>
+<p>
+Next, just as scalar energy dynamics complemented vector force dynamics for single particles, we examine the kinetic energy of a system (\(\text{KE}_{\text{sys}}\)), identify why relying solely on \(\vec{v}_{\text{COM}}\) fails to capture total kinetic energy, and see how that difference can be exploited.
+</p>
+<p>
+Together, momentum and energy conservation serve as the principal tools for analysing system dynamics (as distinct from single-particle dynamics)—allowing us to bypass the explicit calculation of complex internal forces simply by choosing an appropriate system.
+</p>
+<div class="insightbox">
+The most important skill in system dynamics is choosing an appropriate system so that the conservation principles of momentum and energy become applicable.<br>
+Once the system is identified, the governing physical laws are combined with the relevant constraints to determine the motion.
+</div>
 </section>
 <footer>
 <hr>

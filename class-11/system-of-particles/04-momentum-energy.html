@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Momentum and Energy of Systems | System of Particles</title>
+<link rel="stylesheet" href="./assets/css/style.css">
+<script src="./assets/js/math.js"></script>
+</head>
+<body>
+<div class="container">
+<nav class="top-nav">
+<a href="./index.html" class="back-btn">
+<span>&larr;</span> Back to System of Particles
+</a>
+</nav>
+<h1>Momentum and Energy of Systems</h1>
+<p class="subtitle">
+Momentum and energy are the two primary tools for analysing the dynamics of systems of particles.
+</p>
+<section>
+<h2>Concept</h2>
+<p>
+So far, we have studied force dynamics (vector-based) and energy dynamics (scalar-based) for individual particles as tools for analysing <strong>particle dynamics</strong>.
+</p>
+<p>
+Before studying particle dynamics, we learned <strong>particle kinematics</strong>, where motion was described using the kinematic definitions \(\vec{v} = \frac{d\vec{r}}{dt}\) and \(\vec{a} = \frac{d\vec{v}}{dt}\). Simple cases of dynamics—such as motion under gravity—were first analysed purely kinematically before their dynamical causes were introduced.
+</p>
+<p>
+The same pedagogical progression applies to a <strong>system of particles</strong>.
+</p>
+<p>
+In the previous topic, when we studied the <strong>motion of the centre of mass</strong>, we started from its definition and differentiated it to obtain its velocity and acceleration (\(\vec{v}_{\text{COM}} = \frac{d\vec{r}_{\text{COM}}}{dt}\) and \(\vec{a}_{\text{COM}} = \frac{d\vec{v}_{\text{COM}}}{dt}\)). Thus, the emphasis there was primarily on the <strong>kinematics of a system of particles</strong>.
+</p>
+<p>
+When moving from particle kinematics to particle dynamics, we multiplied kinematic quantities by mass \(m\) to construct dynamical quantities: momentum (\(\vec{p} = m\vec{v}\)), force (\(\vec{F}_{\text{net}} = m\vec{a}\)), and kinetic energy (\(\text{KE} = \frac{1}{2}mv^2\)).
+</p>
+<p>
+We follow an analogous approach for the dynamics of a system of particles by first defining the total mass of the system as
+</p>
+\[
+M_{\text{sys}} = m_1 + m_2 + \cdots
+\]
+<p>
+We then express the momentum of the system \(\vec{P}_{\text{sys}}\) in terms of \(M_{\text{sys}}\) and \(\vec{v}_{\text{COM}}\), which leads to the dynamical relation
+</p>
+\[
+\sum \vec{F}_{\text{ext}} = M_{\text{sys}}\vec{a}_{\text{COM}}
+\]
+<p>
+From this, we discover a crucial feature of multi-particle systems: a system can undergo a change in its state of motion without changing its total momentum. Exploiting this gives us the <strong>principle of conservation of momentum</strong> to solve a wide class of system-dynamics problems.
+</p>
+<p>
+Next, we examine the kinetic energy of a system (\(\text{KE}_{\text{sys}}\)), identify the limitation of relying solely on the centre-of-mass velocity to express kinetic energy, and see how this difference can be exploited.
+</p>
+<p>
+Together, momentum and energy conservation are the principal tools for analysing system dynamics (as distinct from single-particle dynamics)—allowing us to bypass the explicit calculation of complex internal forces simply by choosing an appropriate system.
+</p>
+<div class="insightbox">
+The most important skill in system dynamics is choosing an appropriate system so that the conservation principles of momentum and energy become applicable.<br>
+Once the system is identified, the governing physical laws are combined with the relevant constraints to determine the motion.
+</div>
+</section>
+<section>
+<h2>Momentum Conservation</h2>
+<p>
+We first define the momentum of a system as the vector sum of the momenta of its constituent particles:
+</p>
+\[
+\vec{P}_{\text{sys}} = \vec{p}_1 + \vec{p}_2 + \cdots = m_1\vec{v}_1 + m_2\vec{v}_2 + \cdots = M_{\text{sys}}\vec{v}_{\text{COM}}
+\]
+<p>
+Next, we define <strong>external forces</strong> as forces exerted on the system by agents outside it; all internal forces cancel pairwise by Newton's third law. Differentiating \(\vec{P}_{\text{sys}}\) with respect to time gives
+</p>
+\[
+\sum \vec{F}_{\text{ext}} = \frac{d\vec{P}_{\text{sys}}}{dt} = M_{\text{sys}}\frac{d\vec{v}_{\text{COM}}}{dt} = M_{\text{sys}}\vec{a}_{\text{COM}}
+\]
+<p>
+This is the same equation obtained earlier, though its perspective is now dynamical rather than kinematic. Here, it serves as Newton's second law for a system of particles and establishes the condition under which the total momentum of the system remains constant:
+</p>
+\[
+\text{If} \quad \sum \vec{F}_{\text{ext}} = 0 \text{, then} \quad \frac{d\vec{P}_{\text{sys}}}{dt} = 0
+\]
+<p>
+Thus, when \(\sum \vec{F}_{\text{ext}} = 0\) on a system, momentum conservation can be applied directly even while the system changes its state of motion.
+</p>
+<p>
+At first glance, this may appear contradictory because a single point particle can change its state of motion only when a net force acts on it.
+</p>
+<p>
+However, a <strong>system</strong> behaves differently. Even when the resultant <strong>external</strong> force on the system is zero, its constituent particles can still exert internal forces on one another and alter their individual states of motion.
+</p>
+<p>
+Since the state of motion of a system is determined by the states of motion of all its constituent particles, a change in the motion of any constituent particle means the system itself has undergone a change in its state of motion.
+</p>
+<p>
+A system can therefore change its internal configuration and state of motion while its total momentum remains unchanged. This is precisely when momentum conservation becomes a powerful analytical tool.
+</p>
+<p>
+On the other hand, if \(\sum \vec{F}_{\text{ext}} \neq 0\), the total vector momentum is not conserved. Nevertheless, momentum conservation still holds along directions perpendicular to the resultant external force, provided that the direction of this external force remains fixed throughout the process.
+</p>
+<p>
+This follows directly from the fact that force and momentum are vectors, making their conservation direction-dependent.
+</p>
+<h3>Momentum as a Vector</h3>
+<p>
+Newton's second law for a system,
+</p>
+\[
+\sum \vec{F}_{\text{ext}} = \frac{d\vec{P}_{\text{sys}}}{dt}
+\]
+<p>
+is a vector equation and may therefore be resolved independently along three mutually perpendicular axes:
+</p>
+\[
+\sum F_{\text{ext},x} = \frac{dP_x}{dt}
+\]
+\[
+\sum F_{\text{ext},y} = \frac{dP_y}{dt}
+\]
+\[
+\sum F_{\text{ext},z} = \frac{dP_z}{dt}
+\]
+<div class="insightbox">
+A 3D vector equation is really a compact way of writing three independent scalar equations simultaneously.<br>
+In the same way, the equation of a line in 3D cannot be written as a single scalar equation as it is in 2D.
+</div>
+<p>
+Hence, whenever the net external force has zero component along a given axis, the corresponding component of the system's momentum remains conserved.
+</p>
+<p>
+For example, during the mid-air explosion of a projectile, gravity acts purely vertically. Consequently, the horizontal component of the system's momentum remains conserved, whereas the vertical component does not.
+</p>
+</section>
+<section>
+<h2>Kinetic Energy</h2>
+<p>
+For a single particle, kinetic energy and momentum are related by
+</p>
+\[
+\text{KE} = \frac{p^2}{2m}
+\]
+<p>
+However, for a system of particles, can we write
+</p>
+\[
+\text{KE}_{\text{sys}} = \frac{P_{\text{sys}}^2}{2M_{\text{sys}}}
+\]
+<p>
+The answer is <strong>no</strong>. Writing it this way is completely wrong because, although internal forces always cancel each other in pairs, they can still do net work. For the exact same reason, the relation
+</p>
+\[
+\text{KE}_{\text{sys}} = \frac{1}{2}M_{\text{sys}}v_{\text{COM}}^2
+\]
+<p>
+is also incorrect.
+</p>
+<p>
+There is, however, a specific way to use the centre of mass when calculating kinetic energy—which we will discuss shortly—but we cannot treat it the way we do for momentum or force dynamics, where the entire mass of the system is imagined to be concentrated at a single point (the COM).
+</p>
+<h3>KE Derivation</h3>
+<p>
+We make use of a specific result involving the kinetic energy of the system in the COM frame. Before deriving it, we should be comfortable expressing kinetic energy directly in terms of the velocity vector:
+</p>
+\[
+\text{KE} = \frac{1}{2}m\vec{v}^2 = \frac{1}{2}m(\vec{v} \cdot \vec{v})
+\]
+<p>
+Notice how the square of the speed is written as the square of the velocity vector, obtained via the dot product. We will use this vector notation to relate the total kinetic energy to relative velocities.
+</p>
+<p>
+In the ground frame, the total kinetic energy of the system is the sum of the kinetic energies of its constituent particles:
+</p>
+\[
+\text{KE}_{\text{sys}} = \frac{1}{2}m_1\vec{v}_1^2 + \frac{1}{2}m_2\vec{v}_2^2 + \cdots = \sum \frac{1}{2}m_i\vec{v}_i^2
+\]
+<p>
+Similarly, we write the kinetic energy of the system as measured in the COM frame using the velocity of each particle relative to the centre of mass (\(\vec{v}_{i/\text{COM}} = \vec{v}_i - \vec{v}_{\text{COM}}\)):
+</p>
+\[
+\text{KE}_{\text{sys/COM}} = \frac{1}{2}m_1(\vec{v}_1 - \vec{v}_{\text{COM}})^2 + \frac{1}{2}m_2(\vec{v}_2 - \vec{v}_{\text{COM}})^2 + \cdots = \sum \frac{1}{2}m_i\vec{v}_{i/\text{COM}}^2
+\]
+<p>
+Now, express the ground-frame velocity of the \(i^{\text{th}}\) particle in terms of its velocity relative to the centre of mass:
+</p>
+\[
+\vec{v}_i = \vec{v}_{i/\text{COM}} + \vec{v}_{\text{COM}}
+\]
+<p>
+Substituting this into the expression for \(\text{KE}_{\text{sys}}\) and expanding the vector square via the dot product gives:
+</p>
+\[
+\begin{aligned}
+\text{KE}_{\text{sys}} &= \sum \frac{1}{2}m_i (\vec{v}_{i/\text{COM}} + \vec{v}_{\text{COM}}) \cdot (\vec{v}_{i/\text{COM}} + \vec{v}_{\text{COM}}) \\
+&= \sum \frac{1}{2}m_i \left[ \vec{v}_{i/\text{COM}}^2 + \vec{v}_{\text{COM}}^2 + 2(\vec{v}_{i/\text{COM}} \cdot \vec{v}_{\text{COM}}) \right]
+\end{aligned}
+\]
+<p>
+Distributing the summation across the three terms and factoring out the common vector \(\vec{v}_{\text{COM}}\) from the last two terms, we obtain:
+</p>
+\[
+\text{KE}_{\text{sys}} = \sum \frac{1}{2}m_i\vec{v}_{i/\text{COM}}^2 + \frac{1}{2}\left(\sum m_i\right)\vec{v}_{\text{COM}}^2 + \left(\sum m_i\vec{v}_{i/\text{COM}}\right) \cdot \vec{v}_{\text{COM}}
+\]
+<p>
+Examine the third term carefully. By definition of the centre of mass, the total momentum of a system measured in its own COM frame is always zero:
+</p>
+\[
+\sum m_i\vec{v}_{i/\text{COM}} = \vec{P}_{\text{sys/COM}} = 0
+\]
+<p>
+Consequently, the cross term vanishes completely. Identifying the first term as \(\text{KE}_{\text{sys/COM}}\) and \(\sum m_i = M_{\text{sys}}\) in the second term, we arrive at:
+</p>
+\[
+\text{KE}_{\text{sys}} = \text{KE}_{\text{sys/COM}} + \frac{1}{2}M_{\text{sys}}v_{\text{COM}}^2
+\]
+<p>
+The total kinetic energy of a system splits cleanly into two parts: the kinetic energy of the particles <strong>relative to the COM</strong> (\(\text{KE}_{\text{sys/COM}}\)) plus the kinetic energy of the <strong>COM itself</strong> (\(\text{KE}_{\text{COM}} = \frac{1}{2}M_{\text{sys}}v_{\text{COM}}^2\)).
+</p>
+<p>
+Because \(\text{KE}_{\text{sys/COM}} \ge 0\), \(\frac{1}{2}M_{\text{sys}}v_{\text{COM}}^2\) represents the <strong>minimum possible kinetic energy</strong> a system can have for a given total momentum \(\vec{P}_{\text{sys}}\). Thus, we get:
+</p>
+\[
+\text{KE}_{\text{sys}} \ge \frac{P_{\text{sys}}^2}{2M_{\text{sys}}} \quad \text{where} \quad \text{KE}_{\text{COM}} = \frac{P_{\text{sys}}^2}{2M_{\text{sys}}}
+\]
+<p>
+Internal forces cannot alter \(\text{KE}_{\text{COM}}\) (since they cannot change \(\vec{v}_{\text{COM}}\)), so any net work done by internal forces goes exclusively into changing \(\text{KE}_{\text{sys/COM}}\).
+</p>
+<div class="insightbox">
+<strong>In the centre-of-mass frame, the translational motion of the entire system disappears.</strong><br>
+The only remaining motion is the motion of the constituent particles relative to one another.<br>
+Consequently, the kinetic energy measured in this frame is precisely the <strong>relative kinetic energy</strong> of the system.<br>
+This principle is also applied in rotational mechanics to analyse the energy dynamics of combined rotational and translational motion (CRTM).
+</div>
+<h3>Two-Particle System</h3>
+<p>
+Just as \(\text{KE}_{\text{COM}}\) takes the simple single-body form \(\frac{1}{2}M_{\text{sys}}v_{\text{COM}}^2\), we can reduce \(\text{KE}_{\text{sys/COM}}\) to an equally compact expression for a two-particle system.
+</p>
+<p>
+Consider two particles of masses \(m_1\) and \(m_2\) moving with velocities \(\vec{v}_1\) and \(\vec{v}_2\). The velocity of the centre of mass is
+</p>
+\[
+\vec{v}_{\text{COM}} = \frac{m_1\vec{v}_1 + m_2\vec{v}_2}{m_1 + m_2}
+\]
+<p>
+The velocities of the two particles in the centre-of-mass frame are
+</p>
+\[
+\vec{v}_{1/\text{COM}} = \vec{v}_1 - \vec{v}_{\text{COM}} = \vec{v}_1 - \frac{m_1\vec{v}_1 + m_2\vec{v}_2}{m_1 + m_2} = \frac{m_2(\vec{v}_1 - \vec{v}_2)}{m_1 + m_2}
+\]
+\[
+\vec{v}_{2/\text{COM}} = \vec{v}_2 - \vec{v}_{\text{COM}} = \vec{v}_2 - \frac{m_1\vec{v}_1 + m_2\vec{v}_2}{m_1 + m_2} = \frac{m_1(\vec{v}_2 - \vec{v}_1)}{m_1 + m_2}
+\]
+<p>
+The kinetic energy of the system measured in the centre-of-mass frame (\(\text{KE}_{\text{sys/COM}}\)) is also called the <strong>relative kinetic energy</strong> (\(\text{KE}_{\text{rel}}\)):
+</p>
+\[
+\text{KE}_{\text{rel}} = \frac{1}{2}m_1v_{1/\text{COM}}^2 + \frac{1}{2}m_2v_{2/\text{COM}}^2
+\]
+<p>
+Substituting the expressions for \(\vec{v}_{1/\text{COM}}\) and \(\vec{v}_{2/\text{COM}}\) and simplifying yields
+</p>
+\[
+\text{KE}_{\text{rel}} = \frac{1}{2}\left(\frac{m_1m_2}{m_1 + m_2}\right)(\vec{v}_1 - \vec{v}_2)^2 = \frac{1}{2}\mu v_{\text{rel}}^2
+\]
+<p>
+where \(\mu = \frac{m_1m_2}{m_1 + m_2}\) is the <strong>reduced mass</strong> of the two-particle system and \(\vec{v}_{\text{rel}} = \vec{v}_1 - \vec{v}_2\) is the relative velocity between the two particles.
+</p>
+<p>
+Thus, the total kinetic energy of a two-particle system can be written as
+</p>
+\[
+\boxed{\text{KE}_{\text{sys}} = \frac{1}{2}M_{\text{sys}}v_{\text{COM}}^2 + \text{KE}_{\text{rel}}}
+\]
+<p>
+where the first term represents the kinetic energy associated with the translational motion of the centre of mass, while the second term represents the kinetic energy associated with the relative motion of its constituent particles.
+</p>
+<div class="insightbox">
+This decomposition also explains why a perfectly inelastic collision does not necessarily lose all of its kinetic energy.<br>
+The kinetic energy associated with the motion of the centre of mass is preserved whenever momentum is conserved.<br>
+Only the <strong>relative kinetic energy</strong> (\(\text{KE}_{\text{rel}}\)) is available for conversion into heat, deformation, or potential energy during the interaction.
+</div>
+</section>
+<footer>
+<hr>
+<p>By Hitendra K K</p>
+</footer>
+</div>
+</body>
+</html>
