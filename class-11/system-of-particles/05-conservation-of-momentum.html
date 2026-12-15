@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>System of Particles | Conservation of Momentum</title>
+<title>Momentum Conservation | System of Particles</title>
 <link rel="stylesheet" href="./assets/css/style.css">
 <script src="./assets/js/math.js"></script>
 </head>
@@ -14,85 +14,125 @@
 <span>&larr;</span> Back to System of Particles
 </a>
 </nav>
-<h1>Conservation of Linear Momentum</h1>
+<h1>Linear Momentum Conservation</h1>
 <p class="subtitle">
-If no net external force acts on a system, its total momentum remains constant — in magnitude and direction.
+Linear momentum exchange through internal interactions.
 </p>
 <section>
-<h2>Statement</h2>
+<h2>Concept</h2>
 <p>
-If the net external force on a system of particles is zero, the total linear momentum of the system is conserved:
+This is often the first place where a student truly grasps the <strong>system approach</strong> and its practical power.
+</p>
+<p>
+Defining systems is a common practice across the sciences — whether in physics, chemistry or biology.
+</p>
+<p>
+In general, the dynamics of a system studies how that system changes (evolves) through its interactions with the surroundings. However, the greatest advantage of defining a system boundary is that we can separate interactions into two distinct categories: <strong>internal</strong> and <strong>external</strong>.
+</p>
+<p>
+In particle-system mechanics, we classify force interactions into <strong>internal forces</strong> (acting between particles inside the system) and <strong>external forces</strong> (acting on the system from outside).
+</p>
+<p>
+When the net external force acting on a system of particles is zero, the total linear momentum of the system remains conserved:
 </p>
 \[
-\vec{F}_{\text{ext}} = 0 \implies \vec{P} = \text{constant}
+\sum \vec{F}_{\text{ext}} = 0 \implies \vec{P}_{\text{sys}} = \text{constant}
 \]
 \[
 \sum m_i \vec{v}_{i,\text{initial}} = \sum m_i \vec{v}_{i,\text{final}}
 \]
 <p>
-This is a direct consequence of Newton's second law applied to the system: \(\vec{F}_{\text{ext}} = \frac{d\vec{P}}{dt}\). If \(\vec{F}_{\text{ext}} = 0\), then \(\frac{d\vec{P}}{dt} = 0\), so \(\vec{P}\) does not change.
+Here, \(\vec{v}_{i,\text{initial}}\) represents the velocity (state of motion) of the \(i^{\text{th}}\) particle initially—before the internal interactions occur—and \(\vec{v}_{i,\text{final}}\) represents the velocity of that same \(i^{\text{th}}\) particle finally—after the internal interactions have taken place.
 </p>
 <div class="insightbox">
-The conservation of momentum is more fundamental than any individual Newton's law. It holds even in domains where Newton's laws fail — in relativistic mechanics and in quantum mechanics. It is ultimately a consequence of the translational symmetry of empty space.
+We specifically call this <strong>linear momentum</strong> because mechanics distinguishes between different types of momentum.<br>
+In our syllabus, there are two types: <strong>linear momentum</strong> and <strong>angular momentum</strong>.<br>
+We study linear momentum extensively here, and we will study angular momentum in upcoming chapters.
 </div>
 </section>
 <section>
-<h2>Direction-Wise Conservation</h2>
-<p>
-Momentum is a vector, so conservation applies independently in each direction:
-</p>
-<ul>
-<li>If \(F_{\text{ext},x} = 0\), then \(P_x = \text{const}\) — even if \(P_y\) and \(P_z\) change.</li>
-<li>This selective conservation is the key tool in problems involving projectile explosions, collisions on inclined planes, and interactions in the presence of gravity.</li>
-</ul>
-</section>
-<section>
 <h2>Applications</h2>
-<h3>1. Recoil of a Gun</h3>
 <p>
-A gun of mass \(M\) fires a bullet of mass \(m\) at speed \(v\). Before firing, total momentum is zero. After firing:
+This entire topic is dedicated to applying the principle of linear momentum conservation. The central skill is recognising <strong>when</strong> it is applicable—and how to define the system so that the condition \(\sum \vec{F}_{\text{ext}} = 0\) is satisfied.
+</p>
+<p>
+So far, we have analysed the dynamics of <strong>single-particle systems (SPS)</strong>. For example, consider a block attached to a spring whose other end is anchored to a fixed wall. Because the wall is immovable, we treat only the block as our system; the spring force transmitted from the wall acts as an external force, and standard single-particle tools from Newton's Laws of Motion (NLM) suffice.
+</p>
+<p>
+In this chapter, we move to <strong>multi-particle systems (MPS)</strong>. Suppose the other end of that same spring is instead attached to a second movable block on a smooth horizontal surface. Now, both blocks accelerate simultaneously under varying forces, so single-particle NLM methods are no longer directly convenient. However, by grouping both blocks and the spring into a single system, the spring force becomes purely <strong>internal</strong>, the net external force vanishes, and <strong>linear momentum conservation</strong> becomes our primary analytical tool.
+</p>
+<p>
+Another classic application is a <strong>binary star system</strong>. In our basic solar-system model, we treat the Earth as revolving around a stationary Sun. This approximation works at a simplified level only because the Sun's mass is vastly greater than the Earth's, placing their combined centre of mass virtually at the centre of the Sun.
+</p>
+<p>
+In a binary star system, however, the two stars have comparable masses, so neither star remains fixed — both revolve around their common centre of mass. Treating the two stars together as an isolated system with no external force acting on it, the centre of mass does not change its state of motion (remaining at rest or moving with constant velocity), while the individual stars orbit continuously under their mutual gravitational attraction — an <strong>internal force</strong>.
+</p>
+<p>
+Another classic application is <strong>gun or cannon recoil</strong>. In earlier single-particle problems, we assumed the gun or cannon remained rigidly fixed after firing. Now, however, the gun or cannon is free to move, so firing becomes a two-body interaction where both the projectile and the barrel recoil under equal and opposite internal explosion forces.
+</p>
+<p>
+This scenario also introduces the concept of <strong>muzzle velocity</strong>—the velocity of the bullet or shell <em>relative to the gun or cannon</em>. In physics, the firing capacity of a device is inherently specified in its own frame of reference rather than the ground frame.
+</p>
+<p>
+For example, saying that Usain Bolt can run at \(10\text{ m/s}\) describes his running capacity measured relative to the track (ground). If he runs at that same effort inside an airplane cruising at \(500\text{ m/s}\), his speed relative to the airplane remains \(10\text{ m/s}\), whereas his speed relative to the ground is no longer \(10\text{ m/s}\) (it becomes \(510\text{ m/s}\) if he runs forward). Similarly, when a gun recoils backward during firing, the bullet's ground-frame velocity is the vector sum of the muzzle velocity and the recoil velocity of the gun:
 </p>
 \[
-0 = mv + MV \implies V = -\frac{m}{M}v
+\vec{v}_{\text{bullet/ground}} = \vec{v}_{\text{bullet/gun}} + \vec{v}_{\text{gun/ground}}
 \]
 <p>
-The gun recoils backward with speed \(\frac{m}{M}v\). The heavier the gun, the smaller the recoil speed.
+Another classic application is the <strong>explosion of a bomb</strong> into multiple fragments. Suppose the bomb is initially at rest, so both its initial momentum and initial kinetic energy are zero. Immediately after the explosion, the constituent fragments fly apart with non-zero speeds and therefore possess positive kinetic energy—a gain produced by the positive work done by internal explosive forces (converting the stored chemical energy of the explosive into mechanical kinetic energy).
 </p>
-<h3>2. Explosion of a Stationary Object</h3>
 <p>
-A bomb at rest explodes into fragments. Total initial momentum is zero, so:
+Because the explosion is driven purely by internal forces over a negligible time interval, the net external impulse is zero and total linear momentum remains conserved. Since the bomb was initially stationary (\(\vec{P}_{\text{initial}} = 0\)), the final momenta of all fragments must sum vectorially to zero:
 </p>
 \[
 \sum m_i \vec{v}_i = 0
 \]
 <p>
-If it splits into two fragments, they move in opposite directions with momenta of equal magnitude. If into three or more, the vector sum of all fragment momenta must be zero.
+Consequently, if the bomb splits into <strong>two fragments</strong>, they must move in strictly opposite directions with momenta of equal magnitude (\(m_1\vec{v}_1 = -m_2\vec{v}_2\)). If it splits into <strong>three or more fragments</strong>, the vector sum of all fragment momenta must vanish—meaning that for three fragments, their velocity vectors must lie in a single plane and form a closed vector triangle.
 </p>
-<h3>3. Man on a Boat</h3>
 <p>
-A man of mass \(m\) walks a distance \(d\) on a boat of mass \(M\) on frictionless water. The boat moves in the opposite direction by:
+Another classic application is <strong>man–boat problems</strong>. Suppose a man of mass \(m\) walks a distance \(d\) <em>relative to a boat</em> of mass \(M\) resting on still, frictionless water. Because no net horizontal external force acts on the man–boat system, its centre of mass remains stationary throughout—forcing the boat to recoil in the opposite direction by a distance
 </p>
 \[
-\Delta x_{\text{boat}} = \frac{m \cdot d}{m + M}
+\Delta x_{\text{boat}} = \frac{m\,d}{m + M}
 \]
 <p>
-The COM of the man–boat system remains stationary throughout (no external horizontal force).
+Here too, the system starts from rest and gains kinetic energy while the man walks — produced by the internal static friction between the man's feet and the boat deck, drawing upon the man's internal muscular (chemical) energy. The exact same principle governs <strong>man–trolley problems</strong>, in which a person walks along or jumps off a movable trolley on a frictionless track, exchanging horizontal momentum internally while the total horizontal momentum of the person–trolley system remains conserved.
 </p>
+<p>
+Another classic application is a <strong>block sliding on a movable wedge</strong> placed on a smooth horizontal floor. In earlier NLM problems, the wedge was fixed to the ground, so only the block moved. When the wedge is free to move, grouping the <strong>block and wedge together as a single system</strong> turns the normal contact force between them into an <strong>internal force</strong>—the very interaction that pushes the wedge backward as the block slides down.
+</p>
+<p>
+Because the external forces acting on the block–wedge system—gravity and the normal reaction from the floor—act purely vertically, there is no net external force along the horizontal direction (\(\sum F_{\text{ext},x} = 0\)). Meanwhile, vertically, the downward acceleration of the block means gravity exceeds the floor's upward normal reaction (\(\sum F_{\text{ext},y} \neq 0\)). Consequently, we conserve linear momentum <strong>only along the horizontal direction</strong>, while gravity does positive work that increases the kinetic energy of <strong>both</strong> the block and the recoiling wedge.
+</p>
+<p>
+Another classic application is an <strong>Atwood machine carrying a multi-body system</strong>. Suppose one end of a light, inextensible rope passing over a smooth pulley holds a ladder of mass \(M\) with a man of mass \(m\) standing on it, while the other end carries a counterweight of mass \((M + m)\) so that the entire arrangement is initially balanced at rest.
+</p>
+<p>
+When the man climbs up (or down) the ladder by a distance \(L\) relative to the ladder, internal muscular forces between the man and the ladder set all three bodies—the man, the ladder, and the counterweight—into motion simultaneously. Viewed along the unwrapped line of the rope, the external gravitational forces on the two sides balance out completely (\((M + m)g - Mg - mg = 0\)), while the rope tension acts purely as an <strong>internal force</strong>. Consequently, linear momentum along the rope remains conserved (zero throughout): as the man climbs upward, both the ladder and the counterweight adjust their positions so that the net mass-weighted displacement along the rope remains zero, while the man's internal muscular forces do positive work to supply kinetic energy to the entire system.
+</p>
+<div class="insightbox">
+Other applications like collision and variable mass systems are presented as separate topics.
+</div>
 </section>
 <section>
-<h2>Approximate Conservation During Collisions</h2>
+<h2>Take Special Care</h2>
 <p>
-In a collision, external forces (like gravity) are still present, but they are negligible compared to the impulsive internal forces during the very short collision duration \(\Delta t\). The impulse from gravity is \(mg\Delta t \approx 0\) when \(\Delta t\) is tiny, while the impulse from the collision force \(F_{\text{collision}} \cdot \Delta t\) is finite.
+When applying the principle of linear momentum conservation, keep two critical precautions in mind:
 </p>
+<h3>Direction-Wise Conservation</h3>
 <p>
-Therefore, we can treat the system as isolated during the collision and apply momentum conservation:
+Because linear momentum is a vector quantity, its conservation applies independently along each mutually perpendicular direction:
 </p>
-\[
-\vec{P}_{\text{just before}} = \vec{P}_{\text{just after}}
-\]
-<div class="insightbox">
-This "impulse approximation" is valid only during the collision interval. Before and after the collision, the particles follow ordinary dynamics under external forces. The conservation law bridges the two regimes.
-</div>
+<ul class="model-box">
+<li>If \(\sum F_{\text{ext},x} = 0\), then \(P_x = \text{constant}\)—even if \(P_y\) and \(P_z\) change simultaneously due to external forces along those axes.</li>
+<li>This selective, component-wise conservation is the key tool in problems involving mid-air projectile explosions, collisions on inclined planes, blocks sliding on movable wedges, and interactions occurring in the presence of gravity.</li>
+</ul>
+<h3>Inertial (Ground) Frame</h3>
+<p>
+Always apply linear momentum and energy conservation in an <strong>inertial frame</strong> (such as the ground frame). In an accelerating (non-inertial) reference frame, fictitious <strong>pseudo forces</strong> act on every particle of the system as additional external forces—meaning \(\sum \vec{F}_{\text{ext}}\) is no longer zero, and the work done by these pseudo forces alters the system's mechanical energy unless explicit correction terms are included.
+</p>
 </section>
 <section>
 <h2>Sub-topics</h2>
