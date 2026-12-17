@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Theorem vs Laws | Work, Power & Energy</title>
+<title>Theorem vs Laws | Work, Power &amp; Energy</title>
 <link rel="stylesheet" href="./assets/css/style.css">
 <script src="./assets/js/math.js"></script>
 </head>
@@ -16,146 +16,153 @@
 </nav>
 <h1>Theorem vs Laws</h1>
 <p class="subtitle">
-Relating Mathematical terms in Physics.
+Relating mathematical terms in physics.
 </p>
 <section>
 <h2>Concept</h2>
 <p>
-In Mathematics, a theorem is a statement that can be derived (or proved) from a set of axioms, definitions and previously established results using logical reasoning.
+In mathematics, a theorem is a statement that can be derived (or proved) from a set of axioms, definitions, and previously established results using logical reasoning.
 </p>
 <p>
-For example, the Pythagoras Theorem and Binomial Theorem are derived from more fundamental mathematical principles.
+For example, the Pythagoras Theorem and the Binomial Theorem are derived from more fundamental mathematical principles.
 </p>
 <p>
-As Physics adopts mathematics as a medium to express itself, it follows a similar hierarchy.
+As physics adopts mathematics as a medium to express itself, it follows a similar hierarchy.
 </p>
 <p>
-However, in Physics, the starting points for deriving results are not limited to mathematical axioms. They include physical laws and principles, definitions of physical quantities, and assumptions of the physical model being used.
+However, in physics, the starting points for deriving results are not limited to mathematical axioms—they include physical laws and principles, definitions of physical quantities, and assumptions of the physical model being used.
 </p>
 <p>
-Physical laws and principles are formulated on the basis of experiments and observations and are tested against them.
+Physical laws and principles are formulated on the basis of experiments and observations and are tested against them, so they behave like axioms.
 </p>
 <p>
-By applying these laws, principles and definitions through mathematical reasoning, we can derive many useful results called theorems.
+By applying these laws, principles, and definitions through mathematical reasoning, we can derive many useful results called <strong>theorems</strong>.
 </p>
 <p>
-Examples of theorems in Physics include:
+Examples of theorems in physics include:
 </p>
 <ul class="model-box">
-<li>Impulse-Momentum Theorem</li>
-<li>Work-Energy Theorem</li>
+<li>Impulse–Momentum Theorem</li>
+<li>Work–Energy Theorem</li>
 <li>Parallel Axis Theorem</li>
 <li>Perpendicular Axis Theorem</li>
 <li>Shell Theorem</li>
 </ul>
 <p>
-In this chapter, we study the Work-Energy Theorem. Its source law is the same as that of the Impulse-Momentum Theorem. Both are mathematical consequences of Newton's Second Law.
+In this chapter, we study the Work–Energy Theorem. Its source law is the same as that of the Impulse–Momentum Theorem: both are mathematical consequences of <strong>Newton's Second Law</strong>.
 </p>
 </section>
 <section>
 <h2>Two New Physical Quantities</h2>
 <p>
-Till last chapter, we learned about new physical quantities like Force, inertia, impulse and momentum.
+Up to the last chapter, we learned about physical quantities like force, inertia, and momentum.
 </p>
 <p>
-We studied the impulse-momentum theorem as derived from Newton's Second Law of Motion:
+The difficulty is that force and acceleration are instantaneous quantities. When we write \(F = ma\) in an inertial frame, the equation holds at every instant in time and at every location in space.
 </p>
 <p>
-The Impulse-Momentum Theorem allowed us to relate impulse on a body (\(\int_{t_i}^{t_f} \vec{F} \, dt\)) with the change in its momentum (\(\Delta \,\vec{p}\)).
+Often, tracking instantaneous quantities throughout a motion is unnecessarily complex when we are only interested in the initial and final states.
 </p>
 <p>
-This chapter introduces two important physical quantities:
+For example, if we ask how long the drive is from Mumbai to Delhi, we think at a higher level—around 1,400 km. In reality, the exact path depends on all the micro-routes and turns taken during the actual drive.
+</p>
+<p>
+In the same way, we often want a <strong>cumulative picture</strong> of an interaction.
+</p>
+<p>
+This chapter introduces two central physical quantities for building that picture:
 </p>
 <ul class="model-box">
 <li>Work</li>
 <li>Energy</li>
 </ul>
 <p>
-Although this chapter also introduces a third quantity called <strong>Power</strong>, our primary focus will be on Work and Energy.
+These two quantities allow us to write mathematical relations that describe the overall, cumulative change between two states.
 </p>
-<p>
-This is because Work and Energy play a role <strong>mathematically analogous</strong> to Impulse and Momentum from Newton's Laws of Motion:
-</p>
-<ul class="model-box">
-<li>Work &harr; Impulse</li>
-<li>Energy &harr; Momentum</li>
-</ul>
-<p>
-The Work-Energy Theorem relates the net work done on a body (\(\int_{x_i}^{x_f} F_x \, dx\)) to the change in its kinetic energy (\(\Delta \,\text{KE}\)).
-</p>
+<div class="insightbox">
+<strong>Law vs. Theorem in This Chapter:</strong><br>
+Newton's Second Law (\(\vec{F}_{\text{net}} = m\vec{a}\)) is the <strong>law</strong> grounded in observation.<br>
+The Work–Energy Theorem (\(W_{\text{net}} = \Delta K\)) is a <strong>theorem</strong> derived by integrating that law over a displacement.
+</div>
 </section>
 <section>
 <h2>Newton's Second Law</h2>
 <p>
-Newton's Second Law relates force to the rate of change of momentum:
+Newton's Second Law relates the net force on a particle to the rate of change of its linear momentum:
 </p>
 \[
-\vec F = \frac{d\vec p}{dt}
+\vec{F}_{\text{net}} = \frac{d\vec{p}}{dt}
 \]
 <p>
-For a particle of constant mass, this becomes \(\vec F = m\vec a\) .
+For a particle of constant mass, this becomes \(\vec{F}_{\text{net}} = m\vec{a}\).
 </p>
 <p>
-From Kinematics, acceleration can be expressed in two equivalent forms:
+From kinematics (considering one-dimensional motion along the \(x\)-axis for simplicity), acceleration can be expressed in two equivalent forms:
 </p>
 \[
-a = \frac{dv}{dt} \qquad a = v\frac{dv}{dx}
+a = \frac{dv}{dt} \qquad \text{and} \qquad a = v\frac{dv}{dx}
 \]
 <p>
 Substituting these into Newton's Second Law gives:
 </p>
 \[
-F = m\frac{dv}{dt} \qquad F = mv\frac{dv}{dx}
+F_{\text{net}} = m\frac{dv}{dt} \qquad \text{and} \qquad F_{\text{net}} = mv\frac{dv}{dx}
 \]
 <p>
-Integrating the same law with different variables produces different theorems.
+Integrating the exact same law with respect to different independent variables produces two different theorems.
 </p>
-<h3>Impulse-Momentum Theorem</h3>
+<h3>Impulse–Momentum Theorem (IMT)</h3>
 \[
-F = m\frac{dv}{dt}
+F_{\text{net}} = m\frac{dv}{dt}
 \]
 \[
-\int F\,dt = m\int dv
+\int_{t_i}^{t_f} F_{\text{net}}\,dt = m\int_{v_i}^{v_f} dv
 \]
 \[
-\int F\,dt = m(v_f-v_i) = \Delta p
+\int_{t_i}^{t_f} F_{\text{net}}\,dt = m(v_f - v_i) = \Delta p
 \]
 <p>
-The impulse delivered by a force equals the change in momentum.
+The net impulse delivered to a particle equals the change in its linear momentum.
 </p>
-<h3>Work-Energy Theorem</h3>
+<h3>Work–Energy Theorem (WET)</h3>
 \[
-F = mv\frac{dv}{dx}
+F_{\text{net}} = mv\frac{dv}{dx}
 \]
 \[
-\int F\,dx = m\int v\,dv
+\int_{x_i}^{x_f} F_{\text{net}}\,dx = m\int_{v_i}^{v_f} v\,dv
 \]
 \[
-\int F\,dx = \frac12 m(v_f^2-v_i^2) = \Delta \text{KE}
+\int_{x_i}^{x_f} F_{\text{net}}\,dx = \frac{1}{2}m\left(v_f^2 - v_i^2\right) = \Delta K
 \]
 <p>
-The work done by a force equals the change in kinetic energy.
-</p>
-<p>
-Notice that both theorems originate from the same physical law. The difference arises only from the quantity chosen for integration.
+The net work done on a particle equals the change in its kinetic energy.
 </p>
 <p>
-Integrating with respect to time produces the Impulse-Momentum Theorem, while integrating with respect to displacement produces the Work-Energy Theorem.
+Notice that both theorems originate from the same physical law—the difference arises solely from the variable chosen for integration.
+</p>
+<p>
+Integrating with respect to <strong>time</strong> produces the Impulse–Momentum Theorem, whereas integrating with respect to <strong>displacement</strong> produces the Work–Energy Theorem.
+</p>
+<p>
+In general three-dimensional motion, WET takes the dot product of force with displacement (\(\int \vec{F}_{\text{net}}\cdot d\vec{r}\)) to yield a <strong>scalar framework</strong>. By contrast, IMT remains a <strong>vector framework</strong> (\(\int \vec{F}_{\text{net}}\,dt\)) because time is a scalar quantity.
+</p>
+<p>
+However, both WET and IMT are <strong>cumulative frameworks</strong> that connect initial and final states directly.
 </p>
 </section>
 <section>
 <h2>Impact of Sign</h2>
 <p>
-Although Work-Energy and Impulse-Momentum are closely related, there is an important difference in how signs appear in the two frameworks.
+Although Work–Energy and Impulse–Momentum are closely related, there is an important difference in how signs appear in the two frameworks.
 </p>
 <p>
 In one dimension, impulse is given by:
 </p>
 \[
-J = \int F\,dt
+J = \int_{t_i}^{t_f} F\,dt
 \]
 <p>
-Time always moves forward, so \(dt \ge 0\).
+Time always moves forward, so \(dt \gt 0\) (i.e., \(t_f \gt t_i\)).
 </p>
 <p>
 As a result, the sign of an infinitesimal impulse \(dJ = F\,dt\) is determined entirely by the sign of the force—it simply tells us the <strong>direction</strong> of the impulse.
@@ -164,10 +171,10 @@ As a result, the sign of an infinitesimal impulse \(dJ = F\,dt\) is determined e
 Work is given by:
 </p>
 \[
-W = \int F\,dx
+W = \int_{x_i}^{x_f} F\,dx
 \]
 <p>
-Unlike time, displacement can take place in either direction, so \(dx \le 0\) and \(dx \ge 0\) are both possible.
+Unlike time, displacement can take place in either direction, so both \(dx \gt 0\) and \(dx \lt 0\) are possible.
 </p>
 <p>
 Therefore, the sign of an infinitesimal work \(dW = F\,dx\) depends on both the force and the displacement.
@@ -183,8 +190,21 @@ When the net force and displacement are in the same direction, net work is posit
 When the net force and displacement are in opposite directions, net work is negative and kinetic energy decreases.
 </p>
 <p>
-This dependence on the direction of displacement—and the resulting shift from tracking vector direction to tracking energy gain or loss—is one of the key differences between Impulse-Momentum and Work-Energy.
+This dependence on the direction of displacement—and the resulting shift from tracking vector direction to tracking energy gain or loss—is one of the key differences between Impulse–Momentum and Work–Energy.
 </p>
+<p>
+Its immediate impact is directly observed in the <strong>area under the curve</strong>.
+</p>
+<p>
+Both quantities are integrals and are therefore represented by the signed area under their respective graphs.
+</p>
+<p>
+However, because \(dt \gt 0\) always, on an \(F\text{–}t\) graph the area above the time axis is always positive impulse and the area below is always negative impulse. On an \(F\text{–}x\) graph, since \(dx\) can be positive or negative, the sign depends on the direction of integration:
+</p>
+<ul class="model-box">
+<li><strong>Moving from left to right (\(x_f \gt x_i\), \(dx \gt 0\)):</strong> Area above the \(x\)-axis is <strong>positive</strong> work; area below is <strong>negative</strong> work.</li>
+<li><strong>Moving from right to left (\(x_f \lt x_i\), \(dx \lt 0\)):</strong> The signs reverse—area above the \(x\)-axis is <strong>negative</strong> work; area below is <strong>positive</strong> work.</li>
+</ul>
 </section>
 <footer>
 <hr>

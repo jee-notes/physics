@@ -383,6 +383,104 @@ This equals the decrease in the spring's potential energy, which is the defining
 <li>When the displacement is in the same direction as the axis and the force is one-dimensional, the vector integral reduces to the scalar integral shown above.</li>
 </ul>
 </section>
+<section>
+<h2>Variable Force</h2>
+<p>
+For a variable force \(\vec{F}(\vec{r})\), we divide the path \(C\) from \(A\) to \(B\) into successive infinitesimal directed displacements \(d\vec{s}\). The infinitesimal work done by the force over each segment is:
+</p>
+\[
+\delta W = \vec{F}(\vec{r})\cdot d\vec{s}
+\]
+<p>
+The infinitesimal work (\(\delta W\)) can be positive, negative, or zero depending on the angle between the force (\(\vec{F}\)) and the infinitesimal displacement (\(d\vec{s} = d\vec{r}\)).
+</p>
+<div class="insightbox">
+We write infinitesimal work (\(\delta W\)) as:
+\[
+\delta W = \vec{F}(\vec{r})\cdot d\vec{s} \quad \text{and not} \quad \delta W = \vec{F}(\vec{r})\cdot d\vec{r}
+\]
+This highlights that work is a path-based quantity rather than a position-based one.<br>
+Even if the origin of the coordinate system is shifted and the position coordinates \(\vec{r}\) change, the path (or the trajectory) remains exactly same as a physical entity and its own geometric segments \(d\vec{s}\) .
+</div>
+<p>
+The direction of the infinitesimal displacement is determined by the direction of the instantaneous velocity at that position, since:
+</p>
+\[
+d\vec{s} = d\vec{r} = \vec{v}\,dt
+\]
+<p>
+The total work done by the force as the object moves from position \(A(\vec{r}_i)\) to position \(B(\vec{r}_f)\) along a specified path \(C\) is obtained by accumulating these infinitesimal contributions:
+</p>
+<div class="math-block">
+\[
+W_{A \to B,C} = \int_C \vec{F}(\vec{r})\cdot d\vec{s}
+\]
+</div>
+<p>
+We specify the path \(C\), and not merely the initial and final positions. This is because, unlike displacement, work done by a general force can depend on the path followed.
+</p>
+<p>
+For displacement between two positions in space, the path taken does not matter:
+</p>
+\[
+\Delta\vec{r} = \int_C d\vec{r} = \vec{r}_f - \vec{r}_i
+\]
+<p>
+This result is the same for every possible path connecting \(\vec{r}_i\) and \(\vec{r}_f\).
+</p>
+<p>
+However, this need not be true for work. Consider two different paths \(C_1\) and \(C_2\), both starting at \(\vec{r}_i\) and ending at \(\vec{r}_f\).
+</p>
+<p>
+Let \(W_{C_1}\) be the work done by the force along path \(C_1\), and \(W_{C_2}\) be the work done by the same force along path \(C_2\):
+</p>
+\[
+W_{C_1} = \int_{C_1}\vec{F}\cdot d\vec{s} \qquad W_{C_2} = \int_{C_2}\vec{F}\cdot d\vec{s}
+\]
+<p>
+In general, it is possible that:
+</p>
+\[
+W_{C_1} \neq W_{C_2}
+\]
+<p>
+Consider the work done by kinetic friction in two cases. In the first case, an object moves directly from \(A\) to \(B\) along a straight path. In the second case, it moves from \(A\) to \(C\) and then returns from \(C\) to \(B\), following a longer path.
+</p>
+<p>
+Assuming constant kinetic friction, the work done by friction is negative in both cases because friction opposes the direction of motion. However, the longer path involves greater frictional work in magnitude. Thus, the work done in the two cases is different, even though the initial and final positions are identical.
+</p>
+<p>
+In this sense, work and displacement represent different kinds of accumulated physical quantities. However, they share an important property:
+</p>
+<p>
+Neither displacement nor work is a quantity that an object possesses at a single point (or instant). Both are <strong>accumulated quantities</strong> associated with a change during motion:
+</p>
+\[
+\Delta\vec{r} = \int_C d\vec{r} \qquad W_C = \int_C \delta W
+\]
+<p>
+An accumulated quantity may be either path-independent or path-dependent. This distinction determines whether its accumulated value can be represented as a change in a state function:
+</p>
+<ul class="model-box">
+<li><strong>Position (\(\vec{r}\))</strong> is a state variable. Its change is determined by the accumulated infinitesimal displacements:
+\[
+\Delta\vec{r} = \int_C d\vec{r} = \vec{r}_f - \vec{r}_i
+\]
+The result depends only on the initial and final positions, irrespective of the path followed.
+</li>
+<li><strong>Kinetic Energy (\(\text{KE}\))</strong> is a state variable. Its change is determined by the accumulated net work, as established by the Work-Energy Theorem:
+\[
+\Delta\text{KE} = \int_C \delta W_{\text{net}}
+\]
+</li>
+</ul>
+<p>
+For a general force, the accumulated work up to an intermediate position may depend on the path followed to reach that position. Therefore, work is generally described as a <strong>path function</strong> rather than a state function. For a conservative force, however, work is path-independent and can be expressed as a change in potential energy (with the appropriate sign).
+</p>
+<p>
+We study work because the <strong>Work-Energy Theorem</strong> directly connects the net work done on a body to the change in its kinetic energy, giving us a powerful way to analyze motion without always tracking acceleration over time.
+</p>
+</section>
 <footer>
 <hr>
 <p>By Hitendra K K</p>

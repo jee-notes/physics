@@ -237,6 +237,51 @@ For example, normal reaction and tension are non-conservative forces, yet they f
 In such cases, these forces do not change the mechanical energy of the system, and the Principle of Mechanical Energy Conservation remains applicable.
 </div>
 </section>
+<section>
+<h2>Work Done by Multiple Forces</h2>
+<p>
+When several forces act simultaneously on a particle, the work done by each force is computed separately using:
+</p>
+\[
+W_{i,C} = \int_C \vec{F}_{i}\cdot d\vec{r}
+\]
+<p>
+At any instant, all forces act on the same particle at its instantaneous position \(\vec{r}(t)\). Consequently, all forces share the same infinitesimal displacement \(d\vec{r}\) and the same trajectory \(C\).
+</p>
+<p>
+Using this, we calculate the work done by the individual forces along path \(C\):
+</p>
+\[
+W_{1,C} = \int_C \vec{F}_{1}\cdot d\vec{r} \qquad W_{2,C} = \int_C \vec{F}_{2}\cdot d\vec{r}\qquad \cdots
+\]
+<p>
+The total (net) work done on the particle is the algebraic sum of the works done by all individual forces:
+</p>
+\[
+W_{\text{net},C} = W_{1,C} + W_{2,C} + \cdots + W_{n,C}
+\]
+<p>
+Alternatively, because forces obey superposition (\(\vec{F}_{\text{net}} = \sum_i \vec{F}_i\)) and integration is linear, we may first find the net force at each position and then compute its work:
+</p>
+\[
+\begin{aligned}
+W_{\text{net},C}
+&= \sum_i W_{i,C}\\
+&= \sum_i \int_C \vec{F}_i\cdot d\vec{r}\\
+&= \int_C \left(\sum_i\vec{F}_i\right)\cdot d\vec{r}\\
+&= \int_C \vec{F}_{\text{net}}\cdot d\vec{r}
+\end{aligned}
+\]
+<div class="insightbox">
+Both approaches are equivalent when the object is modeled as a particle, or when an extended rigid body undergoes pure translational motion.<br>
+For a general extended body, different points of application may undergo different displacements.<br>
+In that case, each force must be evaluated using the displacement of its respective point of application:
+\[
+W_{\text{net}}=\sum_i\int\vec{F}_i\cdot d\vec{r}_i
+\]
+The simple expression using net force and a common displacement is generally not applicable.
+</div>
+</section>
 <footer>
 <hr>
 <p>By Hitendra K K</p>

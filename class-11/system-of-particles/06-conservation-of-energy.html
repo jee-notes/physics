@@ -16,86 +16,210 @@
 </nav>
 <h1>Conservation of Energy</h1>
 <p class="subtitle">
-Energy Dynamics for system of particles.
+Energy dynamics for a system of particles.
 </p>
 <section>
-<h2>Energy Dynamics</h2>
+<h2>Concept</h2>
 <p>
-Conservation of linear momentum and conservation of mechanical energy are the two principal tools for solving dynamics problems involving systems of particles.
+Energy conservation is commonly the hardest principle to master in the dynamics of particle systems due to a misconception about potential energy (\(\text{PE}\)) carried over from previous chapters.
 </p>
 <p>
-Although both are derived from Newton's laws and are therefore applicable only in inertial frames, they differ fundamentally in how forces are treated.
+<strong>Potential energy is never a property of a single isolated particle—it is inherently defined for a system of interacting bodies.</strong> In the Work, Power and Energy (WPE) chapter, however, this distinction was not made explicit.
+</p>
+<p>
+In fact, just as there are two forms of Newton's second law (\(\vec{F}_{\text{net}} = m\vec{a}\) for a single particle and \(\sum \vec{F}_{\text{ext}} = M_{\text{sys}}\vec{a}_{\text{COM}}\) for a system of particles), there are two distinct forms of the Work–Energy Theorem: <strong>Particle WET</strong> and <strong>System WET</strong>.
+</p>
+<p>
+Whenever we use the Work–Energy Theorem (WET) to derive <strong>Mechanical Energy Conservation (MEC)</strong>, we are already applying <strong>System WET</strong>—even if earlier chapters made it look like a single-particle equation.
+</p>
+<p>
+In this chapter, we must clearly distinguish between these two forms of the Work–Energy Theorem to eliminate any ambiguity that could lead to erroneous applications.
 </p>
 <ul class="model-box">
-<li><strong>Momentum conservation:</strong> Internal forces cancel because they occur in equal and opposite pairs. Consequently, only the net external impulse changes the total momentum of the system.</li>
-<li><strong>Energy conservation:</strong> No such cancellation occurs. Every force capable of doing work must be included because both internal and external forces can transfer energy between different forms.</li>
-</ul>
-</section>
-<section>
-<h2>Solved Example</h2>
-<p>
-The following example clearly illustrates the difference between the two approaches. While applying conservation of momentum, we deliberately exclude internal forces. In contrast, while applying the work-energy principle, we begin by identifying <strong>every force</strong> acting on the system. These forces are then classified as conservative or non-conservative to determine whether total mechanical energy is conserved.
-</p>
-<p>
-By definition, gravitational, electrostatic and spring forces are conservative. Unless explicitly stated otherwise, all other forces should be treated as non-conservative.
-</p>
-<p>
-Consider a block attached to a vertical spring fixed to the ceiling. The block is released from the unstretched position. Using conservation of mechanical energy, it can be shown that the block descends through a distance
+<li><strong>1. Particle Work–Energy Theorem (Single Particle):</strong> A single point mass has no internal structure, so there is no internal-versus-external force split. Every force simply does work on the particle to change its kinetic energy:
 \[
-\frac{2mg}{k}
+W_{\text{net}} = \Delta \text{KE}
 \]
-Notice that this analysis never uses the concepts of internal and external forces. Instead, every force acting on the system is considered.
-</p>
-<p>
-Choose the system as <strong>spring + block</strong>. The forces acting are:
-</p>
-<ul class="model-box">
-<li>On the block: gravitational force and spring force.</li>
-<li>On the spring: spring force and the force exerted by the ceiling clamp.</li>
+Because potential energy requires an interaction between two or more bodies, <strong>there is no \(\text{PE}\) and no concept of Mechanical Energy Conservation (MEC) in Particle WET.</strong>
+</li>
+<li><strong>2. System Work–Energy Theorem (System of Particles):</strong> Once we define a system boundary, interactions divide into <strong>external forces</strong> (crossing the boundary) and <strong>internal forces</strong> (acting between constituent particles inside the boundary):
+\[
+W_{\text{ext}} + W_{\text{int}} = \Delta \text{KE}_{\text{sys}}
+\]
+Next, we classify <strong>only</strong> the internal interactions into conservative (\(c\)) and non-conservative (\(nc\)) forces:
+\[
+W_{\text{ext}} + W_{\text{int},c} + W_{\text{int},nc} = \Delta \text{KE}_{\text{sys}}
+\]
+Defining the change in system potential energy strictly through the work done by internal conservative forces, \(\Delta \text{PE}_{\text{sys}} = -W_{\text{int},c}\), yields the general form of <strong>System WET</strong>:
+\[
+W_{\text{ext}} + W_{\text{int},nc} = \Delta \text{KE}_{\text{sys}} + \Delta \text{PE}_{\text{sys}}
+\]
+</li>
 </ul>
 <p>
-Since the spring is assumed massless, its weight is neglected and its kinetic energy remains zero. Applying the work-energy principle to the complete system gives
-</p>
-<p>
-Work (on block by gravity)
-+ Work (on block by spring force)
-+ Work (on spring by spring force)
-+ Work (on spring by ceiling clamp)
-=
-\(\Delta\)KE (block)
-+ \(\Delta\)KE (spring)
-</p>
-<p>
-Now simplify each term.
-</p>
-<ul class="model-box">
-<li>\(\Delta\)KE of the spring is zero because the spring is massless.</li>
-<li>Work done by the ceiling clamp is zero because its point of application undergoes no displacement.</li>
-<li>The work done by the two spring forces combines to give the change in elastic potential energy of the spring.</li>
-<li>The work done by gravity gives the change in the gravitational potential energy of the block.</li>
-</ul>
-<p>
-Hence,
+<strong>Mechanical Energy Conservation (MEC)</strong> now emerges cleanly as a special case of System WET when no external forces do work on the system (\(W_{\text{ext}} = 0\)) and no internal non-conservative forces dissipate or generate mechanical energy (\(W_{\text{int},nc} = 0\)):
 </p>
 \[
-\Delta U_{\text{gravity}} + \Delta U_{\text{spring}} = \Delta K_{\text{block}}
+\Delta \text{KE}_{\text{sys}} + \Delta \text{PE}_{\text{sys}} = 0 \implies \text{KE}_{\text{sys}} + \text{PE}_{\text{sys}} = \text{constant}
 \]
-<p>
-Thus, the total mechanical energy of the system is conserved because no non-conservative force performs work.
-</p>
 <div class="insightbox">
-Do not classify forces as internal or external while applying conservation of energy.<br>
-That classification belongs to momentum conservation.<br>
-For energy methods, begin by identifying <strong>every force</strong> acting on the system. Then classify each force as conservative or non-conservative, because every force capable of doing work contributes to the energy balance.
+<strong>Why earlier chapters hid the system boundary:</strong><br>
+When we wrote \(\Delta \text{KE} + \Delta \text{PE} = 0\) for a falling stone or a block attached to a wall-mounted spring, we silently expanded our system to include the <strong>Earth</strong> or the <strong>wall</strong>—converting gravity or spring force into an <strong>internal conservative force</strong> (\(W_{\text{int},c} = -\Delta \text{PE}_{\text{sys}}\)).<br>
+Because the Earth is vastly more massive than the stone (\(\Delta \text{KE}_{\text{Earth}} \approx 0\)) and the wall is rigidly fixed (\(\Delta \text{KE}_{\text{wall}} = 0\)), the total change \(\Delta \text{KE}_{\text{sys}}\) collapsed to \(\Delta \text{KE}\) of the single moving body alone.<br>
+In multi-particle mechanics (as well as in Gravitation and Electrostatics, which we will study later)—<strong>both interacting partners can move</strong>.<br>
+Whenever you include a \(\Delta \text{PE}_{\text{sys}}\) term for an interaction, <strong>both interacting bodies lie inside your system boundary</strong>, and the kinetic energy changes of <strong>all</strong> movable bodies in that system must be included in \(\Delta \text{KE}_{\text{sys}}\).
 </div>
 </section>
 <section>
-<h2>Work Done by Internal Forces</h2>
+<h2>Application</h2>
 <p>
-Unlike momentum conservation, internal forces generally <strong>cannot</strong> be ignored while applying the work-energy principle because they are capable of transferring energy between different forms within the system.
+Having established the theoretical framework in preceding topics, this topic is primarily application-driven.
 </p>
 <p>
-However, three important internal forces require special attention:
+We begin directly with worked illustrations to demonstrate how to choose system boundaries cleanly and eliminate common misconceptions.
+</p>
+<p>
+The core algorithm for applying <strong>System WET</strong> is straightforward: if we wish to replace the work of a conservative force with a change in potential energy (\(W_c = -\Delta \text{PE}\)), that force <em>must</em> be an <strong>internal force</strong> within the chosen system — because potential energy is strictly a system-level property.
+</p>
+<p>
+There is no purpose in classifying an external force as conservative or non-conservative, since potential energy cannot be defined across a system boundary.
+</p>
+<p>
+We classify <em>only</em> internal interactions as conservative or non-conservative, and draw our system boundary so that:
+</p>
+\[
+W_{\text{ext}} + W_{\text{int},nc} = \Delta \text{KE}_{\text{sys}} + \Delta \text{PE}_{\text{sys}}
+\]
+<p>
+The following illustrations demonstrate this principle in action.
+</p>
+<div class="examplebox">
+<h3>Illustration</h3>
+<p>
+Consider two cases on a smooth horizontal surface:
+</p>
+<ul>
+<li><strong>Case 1:</strong> A block of mass \(m_1\) is connected to one end of a light spring of spring constant \(k\), while the other end of the spring is attached to a fixed rigid wall.</li>
+<li><strong>Case 2:</strong> A block of mass \(m_1\) is connected to one end of the same spring (spring constant \(k\)), while the other end is attached to a second movable block of mass \(m_2\).</li>
+</ul>
+<p>
+In both cases, the spring is initially compressed by \(x_0\) and held in place by a taut string. At \(t = 0\), the string is cut. Find the speeds of the blocks in both cases at the instant the spring reaches its natural length.
+</p>
+<h3>Solution</h3>
+<p>
+<strong>Case 1 — Method 1: System WET (System = Block + Spring)</strong><br>
+To represent the spring interaction as potential energy, we include both the block and the spring inside our system boundary (so the elastic restoring forces between the spring coils become internal conservative forces).
+</p>
+<ul>
+<li><strong>External forces:</strong> Gravity and the normal reaction from the smooth floor act vertically, while the block moves horizontally. The clamp force exerted by the fixed wall on the left end of the spring acts at a point undergoing zero displacement. Thus, \(W_{\text{ext}} = 0\).</li>
+<li><strong>Internal non-conservative forces:</strong> None (\(W_{\text{int,nc}} = 0\)).</li>
+<li><strong>System WET:</strong>
+\[
+W_{\text{ext}} + W_{\text{int,nc}} = \Delta \text{KE}_{\text{sys}} + \Delta \text{PE}_{\text{sys}}
+\]
+Since the spring is light (\(m_{\text{spring}} = 0 \implies \Delta \text{KE}_{\text{spring}} = 0\)), we have \(\Delta \text{KE}_{\text{sys}} = \frac{1}{2}m_1 v_1^2 - 0\), while \(\Delta \text{PE}_{\text{sys}} = 0 - \frac{1}{2}kx_0^2\):
+\[
+0 = \frac{1}{2}m_1 v_1^2 - \frac{1}{2}kx_0^2 \implies v_1 = \sqrt{\frac{k}{m_1}}\,x_0
+\]
+</li>
+</ul>
+<p>
+Notice that with this system boundary, gravity is an <strong>external force</strong>—so whether it is conservative or non-conservative does not even enter the calculation; all that matters is that \(W_{\text{gravity}} = 0\).
+</p>
+<p>
+<strong>Case 1 — Method 2: Particle WET (Particle = Single Movable Block)</strong><br>
+We can also solve Case 1 using <strong>Particle WET</strong> by taking only the block \(m_1\) as a single particle. There is no concept of potential energy (\(\text{PE}\)) or internal versus external classification here—we simply compute the work done by every force acting directly on the block:
+</p>
+<ul>
+<li><strong>Gravity:</strong> Work done by gravity is zero because the block moves horizontally while gravity acts vertically (displacement is perpendicular to the force).</li>
+<li><strong>Normal reaction:</strong> Work done by the normal reaction from the floor is zero because the block moves horizontally while the normal force acts vertically.</li>
+<li><strong>Spring force:</strong> Work done by the spring force on the block is \(W_{\text{spring}} = \frac{1}{2}k(x_i^2 - x_f^2)\), where \(x\) is the deformation from natural length. Here, \(x_i = x_0\) and \(x_f = 0\), so \(W_{\text{spring}} = +\frac{1}{2}kx_0^2\).</li>
+<li><strong>Particle WET:</strong>
+\[
+W_{\text{net}} = \Delta \text{KE}
+\]
+\[
+W_{\text{gravity}} + W_{\text{normal}} + W_{\text{spring}} = \frac{1}{2}m_1 v_1^2 - 0
+\]
+\[
+0 + 0 + \frac{1}{2}kx_0^2 = \frac{1}{2}m_1 v_1^2 \implies v_1 = \sqrt{\frac{k}{m_1}}\,x_0
+\]
+</li>
+</ul>
+<p>
+<strong>Case 2 — System WET (System = Block \(m_1\) + Block \(m_2\) + Spring)</strong><br>
+In Case 2, both ends of the spring move simultaneously, so evaluating individual spring works on each block separately via Particle WET is cumbersome. Instead, we define our system as \(\{m_1 + m_2 + \text{spring}\}\) so that the spring force becomes an <strong>internal conservative interaction</strong>:
+</p>
+<ul>
+<li><strong>External forces:</strong> Vertical gravity and normal reactions on both blocks do zero work during horizontal motion (\(W_{\text{ext}} = 0\)).</li>
+<li><strong>Internal non-conservative forces:</strong> None (\(W_{\text{int,nc}} = 0\)).</li>
+<li><strong>System WET:</strong> Since both \(m_1\) and \(m_2\) are inside the system boundary, \(\Delta \text{KE}_{\text{sys}}\) must include <em>both</em> blocks:
+\[
+0 = \Delta \text{KE}_{\text{sys}} + \Delta \text{PE}_{\text{sys}} = \left(\frac{1}{2}m_1 v_1^2 + \frac{1}{2}m_2 v_2^2\right) + \left(0 - \frac{1}{2}kx_0^2\right)
+\]
+\[
+m_1 v_1^2 + m_2 v_2^2 = kx_0^2 \quad \text{--- (1)}
+\]
+</li>
+<li><strong>Linear Momentum Conservation:</strong> Because \(\sum F_{\text{ext},x} = 0\) for the \(\{m_1 + m_2 + \text{spring}\}\) system and it starts from rest, the two blocks move in opposite directions with momenta of equal magnitude:
+\[
+0 = m_1 v_1 - m_2 v_2 \implies v_2 = \frac{m_1}{m_2}v_1 \quad \text{--- (2)}
+\]
+</li>
+<li><strong>Combining (1) and (2):</strong>
+\[
+m_1 v_1^2 + m_2\left(\frac{m_1}{m_2}v_1\right)^2 = kx_0^2 \implies m_1\left(1 + \frac{m_1}{m_2}\right)v_1^2 = kx_0^2
+\]
+\[
+v_1 = \sqrt{\frac{m_2}{m_1(m_1 + m_2)}k}\,x_0, \qquad v_2 = \sqrt{\frac{m_1}{m_2(m_1 + m_2)}k}\,x_0
+\]
+</li>
+</ul>
+<p>
+<strong>Why can't we apply Particle WET directly to each block in Case 2 (excluding the spring)?</strong>
+</p>
+<p>
+Suppose block \(m_1\) moves a distance \(x_1\) to the left and block \(m_2\) moves a distance \(x_2\) to the right as the spring relaxes to its natural length, so that the total initial compression is \(x_0 = x_1 + x_2\). A common mistake is to treat each block separately using Particle WET and assume the work done by the spring on block \(m_1\) is \(\frac{1}{2}kx_1^2\) (and \(\frac{1}{2}kx_2^2\) on block \(m_2\)).
+</p>
+<p>
+<strong>That assumption is false.</strong> Here is why:
+</p>
+<ul>
+<li>
+<strong>In Case 1 (fixed wall):</strong> Because the wall does not move, when the block is at a distance \(x\) from its natural-length position, the compression of the spring is equal to \(x\). Hence, the instantaneous spring force on the block is \(F = kx\), and integrating over the block's displacement gives \(W_1 = \int_0^{x_0} kx\,dx = \frac{1}{2}kx_0^2\).
+</li>
+<li>
+<strong>In Case 2 (both ends moving):</strong> At any instant during relaxation, if the remaining displacements of the two blocks from their final positions are \(y_1\) and \(y_2\), the instantaneous compression of the spring is \((y_1 + y_2)\)—<em>not</em> \(y_1\) alone! Therefore, the spring force acting on block \(m_1\) is \(F = k(y_1 + y_2)\), which depends on the motion of block \(m_2\) as well. Consequently, the individual work done by the spring on each block cannot be written as \(\frac{1}{2}kx_1^2\) or \(\frac{1}{2}kx_2^2\):
+\[
+W_1 = \int k(y_1 + y_2)\,dy_1 \neq \frac{1}{2}kx_1^2, \qquad W_2 = \int k(y_1 + y_2)\,dy_2 \neq \frac{1}{2}kx_2^2
+\]
+</li>
+<li>
+<strong>Why System WET resolves this effortlessly:</strong> When we group \(\{m_1 + m_2 + \text{spring}\}\) into a single system, we add the elemental works done by the spring on both blocks together:
+\[
+dW_{\text{int},c} = dW_1 + dW_2 = k(y_1 + y_2)\,dy_1 + k(y_1 + y_2)\,dy_2 = k(y_1 + y_2)\,d(y_1 + y_2) = ky\,dy
+\]
+where \(y = y_1 + y_2\) is the net instantaneous compression of the spring. Integrating from \(y = x_0\) to \(y = 0\) gives the combined internal conservative work:
+\[
+W_{\text{int},c} = \frac{1}{2}kx_0^2 = -\Delta \text{PE}_{\text{sys}}
+\]
+</li>
+</ul>
+<p>
+Thus, while the spring's work on each <em>individual</em> block depends on the coupled motion of the other block, the <strong>sum</strong> of its works on both blocks depends strictly on the change in length of the spring—which is precisely why enclosing both blocks and the spring inside the system boundary makes the problem immediately solvable via System WET.
+</p>
+</div>
+</section>
+<section>
+<h2>Work Done by Non-Conservative Internal Forces</h2>
+<p>
+In System WET, we write (\(W_{\text{int,c}} = - \Delta \text{PE}_{\text{sys}}\)). We are looking for some simplification for (\(W_{\text{int,nc}}\)) as well.
+</p>
+<p>
+Internal forces generally <strong>cannot</strong> be ignored while applying WET because they are capable of transferring energy between different forms within the system.
+</p>
+<p>
+However, three important internal forces that are non-conservative require special attention:
 </p>
 <ul class="model-box">
 <li>Internal normal force.</li>
@@ -109,6 +233,215 @@ For ideal constraints, the net work done by these internal forces on the system 
 Do not memorise that "internal forces do no work." That statement is incorrect.<br>
 Only the <strong>net work</strong> done by internal normal forces, internal tensions and internal static friction is zero for ideal constraints.<br>
 Internal conservative forces such as spring, electrostatic and gravitational forces generally perform non-zero work and therefore contribute through potential energy.
+</div>
+</section>
+<section>
+<div class="examplebox">
+<h3>Illustration 2</h3>
+<p>
+A small block of mass \(m_B\) is released from rest at the top of a smooth movable wedge of mass \(m_W\) resting on a smooth horizontal floor. In both cases below, the vertical height of the wedge is \(R\):
+</p>
+<ul>
+<li><strong>Case 1:</strong> The wedge has a flat inclined surface making an angle \(\theta\) with the horizontal.</li>
+<li><strong>Case 2:</strong> The wedge has a smooth curved track in the shape of a quarter-circle of radius \(R\) (vertical at the top and horizontal at the bottom).</li>
+</ul>
+<p>
+Find the ground-frame speeds of the block (\(v_B\)) and the wedge (\(v_W\)) at the instant the block reaches the bottom of the wedge in each case.
+</p>
+
+<h3>Solution</h3>
+<p>
+<strong>Step 1: System Boundary and System WET (Common to Both Cases)</strong><br>
+To represent Earth's gravitational pull on the block as a change in potential energy (\(\Delta \text{PE}_{\text{sys}} = -m_B g R\)), we define our system as \(\{\text{block } m_B + \text{wedge } m_W + \text{Earth}\}\).
+</p>
+<ul>
+<li><strong>External forces:</strong> The normal reaction from the smooth horizontal floor acts vertically on the wedge, whose bottom face undergoes zero vertical displacement. Hence, \(W_{\text{ext}} = 0\).</li>
+<li><strong>Internal conservative forces:</strong> Gravity between the block and the Earth does work \(W_{\text{int},c} = -\Delta \text{PE}_{\text{sys}} = +m_B g R\).</li>
+<li><strong>Internal non-conservative / constraint forces:</strong> The normal contact force between the smooth block and smooth wedge is perpendicular to their relative displacement at every instant. Although this normal force does <em>negative</em> work on the block and <em>positive</em> work on the recoiling wedge, the sum of its works on the pair is zero (\(W_{\text{int},nc} = 0\)).</li>
+<li><strong>System WET:</strong> Since the Earth remains stationary (\(\Delta \text{KE}_{\text{Earth}} \approx 0\)) and both \(m_B\) and \(m_W\) are inside the system boundary:
+\[
+0 = \Delta \text{KE}_{\text{sys}} + \Delta \text{PE}_{\text{sys}} = \left(\frac{1}{2}m_B v_B^2 + \frac{1}{2}m_W v_W^2\right) - m_B g R
+\]
+\[
+\frac{1}{2}m_B v_B^2 + \frac{1}{2}m_W v_W^2 = m_B g R \quad \text{--- (1)}
+\]
+</li>
+</ul>
+
+<p>
+<strong>Step 2: Horizontal Momentum Conservation (Common to Both Cases)</strong><br>
+For the \(\{m_B + m_W\}\) subsystem, all external forces (gravity and floor normal reaction) act purely vertically, so \(\sum F_{\text{ext},x} = 0\). Since the system starts from rest, the wedge recoils to the left with speed \(v_W\) while the block moves to the right with horizontal ground velocity component \(v_{B,x}\):
+</p>
+\[
+0 = m_B v_{B,x} - m_W v_W \implies v_{B,x} = \frac{m_W}{m_B} v_W \quad \text{--- (2)}
+\]
+<p>
+The crucial distinction between Case 1 and Case 2 lies in the <strong>direction of the block's velocity</strong> at the bottom—which determines how its total ground speed \(v_B = \sqrt{v_{B,x}^2 + v_{B,y}^2}\) relates to \(v_{B,x}\).
+</p>
+
+<p>
+<strong>Case 1: Flat Inclined Wedge (Angle \(\theta\))</strong><br>
+As long as the block remains on the incline, its velocity <em>relative to the wedge</em> (\(\vec{v}_{B/W}\)) is directed along the slope at angle \(\theta\) below the horizontal. In the ground frame:
+</p>
+\[
+\vec{v}_B = \vec{v}_{B/W} + \vec{v}_W = (v_{\text{rel}}\cos\theta - v_W)\,\hat{i} - (v_{\text{rel}}\sin\theta)\,\hat{j}
+\]
+<p>
+<em>(Note: Because the wedge moves backward, the block's ground-frame trajectory is steeper than \(\theta\).)</em><br>
+Comparing the horizontal component \(v_{B,x} = v_{\text{rel}}\cos\theta - v_W\) with equation (2):
+</p>
+\[
+v_{\text{rel}}\cos\theta - v_W = \frac{m_W}{m_B} v_W \implies v_{\text{rel}}\cos\theta = \left(\frac{m_B + m_W}{m_B}\right) v_W
+\]
+<p>
+Thus, the vertical velocity component of the block at the bottom is \(v_{B,y} = v_{\text{rel}}\sin\theta = \left(\frac{m_B + m_W}{m_B}\right) v_W \tan\theta\), giving total ground speed squared:
+</p>
+\[
+v_B^2 = v_{B,x}^2 + v_{B,y}^2 = v_W^2 \left[\frac{m_W^2}{m_B^2} + \left(\frac{m_B + m_W}{m_B}\right)^2 \tan^2\theta\right] \quad \text{--- (3)}
+\]
+<p>
+Substituting (3) into the System WET equation (1):
+</p>
+\[
+\frac{1}{2}m_B v_W^2 \left[\frac{m_W^2}{m_B^2} + \left(\frac{m_B + m_W}{m_B}\right)^2 \tan^2\theta\right] + \frac{1}{2}m_W v_W^2 = m_B g R
+\]
+\[
+v_W^2 (m_B + m_W)\left[m_W + (m_B + m_W)\tan^2\theta\right] = 2m_B^2 g R
+\]
+<p>
+Multiplying numerator and denominator by \(\cos^2\theta\) (and using \(m_W\cos^2\theta + (m_B + m_W)\sin^2\theta = m_W + m_B\sin^2\theta\)):
+</p>
+\[
+v_W = m_B \cos\theta \sqrt{\frac{2gR}{(m_B + m_W)(m_W + m_B\sin^2\theta)}}
+\]
+<p>
+Substituting \(v_W\) back into (3) yields the block's ground-frame speed at the bottom:
+</p>
+\[
+v_B = \sqrt{\frac{2gR\left[m_W^2 + m_B(m_B + 2m_W)\sin^2\theta\right]}{(m_B + m_W)(m_W + m_B\sin^2\theta)}}
+\]
+
+<p>
+<strong>Case 2: Quarter-Circle Wedge (Horizontal at Bottom)</strong><br>
+At the bottom of the quarter-circle track, the surface tangent is <strong>horizontal</strong>. Therefore, the block exits purely horizontally relative to the wedge (\(\vec{v}_{B/W} = v_{\text{rel}}\,\hat{i}\)), meaning its vertical velocity component vanishes (\(v_{B,y} = 0\)) and its total ground speed equals its horizontal ground speed:
+</p>
+\[
+v_B = v_{B,x} = \frac{m_W}{m_B} v_W
+\]
+<p>
+Substituting this directly into the System WET equation (1):
+</p>
+\[
+\frac{1}{2}m_B \left(\frac{m_W}{m_B}v_W\right)^2 + \frac{1}{2}m_W v_W^2 = m_B g R \implies \frac{1}{2}m_W \left(\frac{m_B + m_W}{m_B}\right) v_W^2 = m_B g R
+\]
+\[
+v_W = m_B \sqrt{\frac{2gR}{m_W(m_B + m_W)}}, \qquad v_B = \sqrt{\frac{2 m_W g R}{m_B + m_W}}
+\]
+
+<p>
+<strong>Key Takeaways &amp; Consistency Checks:</strong>
+</p>
+<ul>
+<li><strong>Geometric limit:</strong> Setting \(\theta = 0\) in the Case 1 expressions immediately reduces them to the Case 2 results—confirming that only the <em>exit tangent angle</em> controls how released gravitational potential energy splits between horizontal and vertical kinetic energy.</li>
+<li><strong>Why speeds are higher in Case 2:</strong> In Case 1, part of \(m_B g R\) remains locked in the block's downward vertical kinetic energy (\(\frac{1}{2}m_B v_{B,y}^2\)) at the bottom edge. In Case 2, the curved track smoothly turns the block's motion completely horizontal (\(v_{B,y} = 0\)), transferring the entire \(m_B g R\) into horizontal kinetic energy of the block and wedge.</li>
+<li><strong>Fixed-wedge limit (\(m_W \to \infty\)):</strong> In both cases, taking \(m_W \to \infty\) gives \(v_W \to 0\) and \(v_B \to \sqrt{2gR}\), recovering the familiar single-body result.</li>
+</ul>
+</div>
+<div class="examplebox">
+<h3>Illustration 3</h3>
+<p>
+Now consider the reverse process of Illustration 2. A small block of mass \(m_B\) is projected from the bottom along the smooth surface of a stationary movable wedge of mass \(m_W\) (resting on a smooth horizontal floor) with an initial ground-frame speed \(v_0\) directed <strong>tangentially</strong> to the wedge surface at the entry point:
+</p>
+<ul>
+<li><strong>Case 1:</strong> The wedge is a flat inclined plane of angle \(\theta\) (sufficiently long so the block does not fly off the top edge).</li>
+<li><strong>Case 2:</strong> The wedge has a smooth quarter-circular track of radius \(R\), horizontal at the bottom and vertical at the top.</li>
+</ul>
+<p>
+Analyse how the block rises in both cases—contrasting its constrained motion with unconstrained projectile motion—and determine the maximum height \(h_{\max}\) attained by the block on the wedge (as well as its exit velocities if \(v_0\) is large enough to reach the top of the quarter-circle in Case 2).
+</p>
+<h3>Solution</h3>
+<p>
+<strong>Role of the Wedge Constraint (Free Projectile vs. Constrained Motion):</strong><br>
+If the wedge were absent, the block in Case 1 would simply follow an unconstrained <strong>parabolic projectile path</strong> reaching a vertical height \(h_{\text{free}} = \frac{v_0^2\sin^2\theta}{2g}\), while in Case 2 (projected horizontally) it would not rise at all (\(h_{\text{free}} = 0\)).<br>
+Introducing the movable wedge imposes a <strong>geometric surface constraint</strong> mediated by the normal contact force \(\vec{N}\):
+</p>
+<ul>
+<li>As the block pushes against the wedge, the horizontal component of \(\vec{N}\) accelerates the wedge forward (in the direction of the block's initial horizontal motion), transferring horizontal momentum from the block to the wedge.</li>
+<li>Simultaneously, \(\vec{N}\) deflects the block upward along the moving surface—allowing even horizontal kinetic energy to be converted into gravitational potential energy.</li>
+<li>Because the wedge itself moves forward, the block's actual trajectory in the ground frame is <em>steeper</em> than the wedge profile, and at the instant the block reaches its maximum height on the wedge, it does <strong>not</strong> come to rest in the ground frame—rather, its velocity relative to the wedge vanishes (\(\vec{v}_{B/W} = 0\)), meaning both the block and the wedge move together horizontally with a common velocity \(v_c\).</li>
+</ul>
+<p>
+<strong>Common Conservation Equations (System = Block \(m_B\) + Wedge \(m_W\) + Earth):</strong><br>
+As established in Illustration 2, \(W_{\text{ext}} = 0\) and \(W_{\text{int},nc} = 0\) (the internal normal force between smooth surfaces does zero net work on the pair).
+</p>
+<ul>
+<li><strong>Horizontal Momentum Conservation (\(\sum F_{\text{ext},x} = 0\)):</strong> At the instant the block reaches its maximum height \(h_{\max}\) on the wedge, both bodies share the same horizontal speed \(v_c\):
+\[
+m_B v_{B,x,0} = (m_B + m_W) v_c \implies v_c = \frac{m_B v_{B,x,0}}{m_B + m_W} \quad \text{--- (1)}
+\]
+</li>
+<li><strong>System WET (\(\Delta \text{KE}_{\text{sys}} + \Delta \text{PE}_{\text{sys}} = 0\)):</strong> At \(h_{\max}\), the block's vertical velocity is zero (\(v_{B,y} = 0\)), so both bodies have kinetic energy purely from \(v_c\):
+\[
+\frac{1}{2}m_B v_0^2 = \frac{1}{2}(m_B + m_W) v_c^2 + m_B g h_{\max} \quad \text{--- (2)}
+\]
+</li>
+</ul>
+<p>
+<strong>Case 1: Flat Inclined Wedge (Angle \(\theta\))</strong><br>
+Since the wedge is initially at rest, projecting the block tangentially to the incline at \(t = 0\) means its initial horizontal velocity component is \(v_{B,x,0} = v_0\cos\theta\).<br>
+From equation (1), the common horizontal speed at the highest point is:
+</p>
+\[
+v_c = \frac{m_B v_0 \cos\theta}{m_B + m_W}
+\]
+<p>
+Substituting \(v_c\) into the System WET equation (2):
+</p>
+\[
+m_B g h_{\max} = \frac{1}{2}m_B v_0^2 - \frac{1}{2}(m_B + m_W)\left(\frac{m_B v_0 \cos\theta}{m_B + m_W}\right)^2 = \frac{1}{2}m_B v_0^2 \left(1 - \frac{m_B \cos^2\theta}{m_B + m_W}\right)
+\]
+\[
+h_{\max} = \frac{v_0^2 (m_W + m_B\sin^2\theta)}{2g(m_B + m_W)}
+\]
+<p>
+<strong>Comparison with Free Projectile Motion:</strong> Notice that \(h_{\max} > \frac{v_0^2\sin^2\theta}{2g}\) for any finite wedge mass \(m_W > 0\). Because the wedge redirects part of the block's horizontal motion upward, the block climbs higher than a free projectile launched at the same angle \(\theta\). In the fixed-wedge limit (\(m_W \to \infty\)), \(v_c \to 0\) and \(h_{\max} \to \frac{v_0^2}{2g}\), as the entire initial kinetic energy converts into gravitational potential energy.
+</p>
+<p>
+<strong>Case 2: Quarter-Circle Wedge (Radius \(R\), Horizontal at Bottom, Vertical at Top)</strong><br>
+Here, the block enters tangentially at the horizontal bottom, so \(v_{B,x,0} = v_0\) and \(v_{B,y,0} = 0\). Two distinct regimes arise depending on the magnitude of \(v_0\):
+</p>
+<ul>
+<li>
+<strong>Subcase 2A — Block stops before reaching the top edge (\(h_{\max} \le R\)):</strong><br>
+At the highest point on the circular arc, \(v_c = \frac{m_B v_0}{m_B + m_W}\). Substituting into equation (2) gives:
+\[
+m_B g h_{\max} = \frac{1}{2}m_B v_0^2 - \frac{1}{2}\frac{m_B^2 v_0^2}{m_B + m_W} = \frac{m_B m_W v_0^2}{2(m_B + m_W)}
+\]
+\[
+h_{\max} = \frac{m_W v_0^2}{2g(m_B + m_W)}
+\]
+Setting \(h_{\max} = R\) gives the threshold launch speed required for the block to reach the top edge of the quarter-circle:
+\[
+v_{\text{min}} = \sqrt{\frac{2gR(m_B + m_W)}{m_W}}
+\]
+</li>
+<li>
+<strong>Subcase 2B — Block reaches and leaves the vertical top edge (\(v_0 > v_{\text{min}}\)):</strong><br>
+At the top edge (height \(R\)), the track tangent is <strong>vertical</strong>. Because the block is still constrained to the vertical wall of the track at the instant of exit, its horizontal velocity component must equal the wedge's horizontal speed (\(v_{B,x} = v_W\)). By horizontal momentum conservation:
+\[
+v_{B,x} = v_W = \frac{m_B v_0}{m_B + m_W}
+\]
+Applying System WET at height \(R\) gives the block's upward vertical exit speed \(v_{B,y}\):
+\[
+\frac{1}{2}m_B v_0^2 = \frac{1}{2}m_B\left(v_{B,x}^2 + v_{B,y}^2\right) + \frac{1}{2}m_W v_W^2 + m_B g R
+\]
+Since \(\frac{1}{2}(m_B + m_W)v_W^2 = \frac{m_B^2 v_0^2}{2(m_B + m_W)}\), we obtain:
+\[
+\frac{1}{2}m_B v_{B,y}^2 = \frac{m_W v_0^2}{2(m_B + m_W)} - m_B g R \implies v_{B,y} = \sqrt{\frac{m_W v_0^2}{m_B + m_W} - 2gR}
+\]
+<em>(Note: Once the block exits vertically into the air, both the block and the wedge continue moving horizontally at the exact same constant speed \(v_W\). Consequently, the block rises to an additional free-flight height \(\frac{v_{B,y}^2}{2g}\) above the wedge and lands right back onto the top edge of the moving wedge!)</em>
+</li>
+</ul>
 </div>
 </section>
 <footer>

@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>3D Work | Work</title>
+<link rel="stylesheet" href="./assets/css/style.css">
+<script src="./assets/js/math.js"></script>
+</head>
+<body>
+<div class="container">
+<nav class="top-nav">
+<a href="./02-work.html" class="back-btn">
+<span>&larr;</span> Back to Work
+</a>
+</nav>
+<h1>3D Work</h1>
+<p class="subtitle">
+Integrating the dot product of 2D and 3D vectors.
+</p>
+<section>
+<h2>Concept</h2>
+<p>
+In grade 9, we only dealt with 1D motion to calculate work — as force and displacement always acted along the same straight line.
+</p>
+<p>
+That is simply the geometric form of the dot product, \(\vec{A} \cdot \vec{B} = |\vec{A}||\vec{B}|\cos\theta\), which can also be used for constant forces in 2D.
+</p>
+<p>
+For constant forces in 2D, the geometric form of the dot product is often convenient. However, in 3D, finding the angle between force and displacement can be cumbersome. We therefore generally prefer the component form of the dot product for such calculations.
+</p>
+<p>
+For variable forces, we extend this approach to the general work integral by expressing force and infinitesimal displacement in Cartesian components.
+</p>
+<p>
+In this sub-topic, we learn how to use Cartesian unit vectors (\(\hat{i}, \hat{j}, \hat{k}\)) to express both force and displacement in component form and compute the work done.
+</p>
+</section>
+<section>
+<h2>Dot Product</h2>
+<p>
+Before jumping directly into the component form of work, let us first clarify the dot product in component form.
+</p>
+<p>
+Consider two vectors expressed in Cartesian components:
+</p>
+\[
+\vec{A} = A_x\hat{i} + A_y\hat{j} + A_z\hat{k} \qquad \text{and} \qquad \vec{B} = B_x\hat{i} + B_y\hat{j} + B_z\hat{k}
+\]
+<p>
+Because \(\hat{i}, \hat{j}, \hat{k}\) are mutually perpendicular unit vectors:
+</p>
+<ul class="model-box">
+<li>\(\hat{i}\cdot\hat{i} = \hat{j}\cdot\hat{j} = \hat{k}\cdot\hat{k} = 1\) (same direction, \(\theta = 0^\circ\))</li>
+<li>\(\hat{i}\cdot\hat{j} = \hat{j}\cdot\hat{k} = \hat{k}\cdot\hat{i} = 0\) (perpendicular, \(\theta = 90^\circ\))</li>
+</ul>
+<p>
+When we multiply out \(\vec{A}\cdot\vec{B}\), all six cross terms vanish, leaving only the products of matching components:
+</p>
+<div class="math-block">
+\[
+\vec{A}\cdot\vec{B} = A_x B_x + A_y B_y + A_z B_z
+\]
+</div>
+<p>
+Notice that this sum has 3 non-zero terms <strong>only if</strong> both vectors have non-zero components along all three axes.
+</p>
+<p>
+If either vector is missing a component along any axis (for example, \(A_z = 0\)), the corresponding product drops out (\(A_z B_z = 0\)) even if the other vector has a non-zero component along that axis.
+</p>
+<p>
+This is important in work calculations. Suppose a variable force \(\vec{F} = (2\hat{i} + x\hat{j})\,\text{N}\) acts on a particle that moves in a straight line along the \(x\)-axis with displacement \(\vec{s} = 5\hat{i}\,\text{m}\) (so \(dy = 0\) throughout). Because the variable component \(x\hat{j}\) is always perpendicular to the motion, it does zero work:
+</p>
+\[
+W = \vec{F}\cdot\vec{s} = (2)(5) + (x)(0) = 10\,\text{J}
+\]
+<p>
+Even though the force itself is variable, for this motion it can be treated as a constant force—since only the constant \(x\)-component contributes to the work done.
+</p>
+<div class="insightbox">
+<strong>Crucial Distinction:</strong><br>
+In the example above, what guarantees zero work by \(x\hat{j}\) is that <strong>\(dy = 0\) throughout the path</strong>—not merely that the <strong>net</strong> displacement in \(y\) is zero (\(\Delta y = 0\)).<br>
+If the particle took a curved detour where it went up in \(y\) (at one value of \(x\)) and came back down (at a different value of \(x\)), \(\Delta y\) would still be \(0\), yet \(\int x\,dy\) would generally be <strong>non-zero</strong> because the force magnitude \(x\) changed along the way.
+</div>
+</section>
+<section>
+<h2>\(d\vec{s}\) vs. \(d\vec{r}\)</h2>
+<p>
+Another notation detail worth clarifying is: what exactly is \(d\vec{s}\)?
+</p>
+<p>
+For all practical calculations, \(d\vec{s} = d\vec{r} = dx\,\hat{i} + dy\,\hat{j} + dz\,\hat{k}\).
+</p>
+<p>
+Even though they are mathematically identical, we often prefer writing infinitesimal work (\(\delta W\)) as:
+</p>
+\[
+\delta W = \vec{F}(\vec{r})\cdot d\vec{s} \quad \text{rather than} \quad \delta W = \vec{F}(\vec{r})\cdot d\vec{r}
+\]
+<p>
+This highlights that work is a <strong>path-based quantity</strong> rather than a position-based one.
+</p>
+<p>
+Even if the origin of the coordinate system is shifted and the position vectors \(\vec{r}\) change, the path (trajectory) itself remains the exact same physical curve, with its own geometric line elements \(d\vec{s}\).
+</p>
+<p>
+We specify the path \(C\)—not merely the initial and final positions—and \(d\vec{s}\) represents the infinitesimal line elements along that path.
+</p>
+<p>
+This choice of notation serves as a reminder that, unlike displacement, the work done by a general force can depend on the path followed.
+</p>
+<p>
+For displacement between two positions in space, the path taken does not matter:
+</p>
+\[
+\Delta\vec{r} = \int_C d\vec{r} = \vec{r}_f - \vec{r}_i
+\]
+<p>
+This result is the same for every possible path connecting \(\vec{r}_i\) and \(\vec{r}_f\).
+</p>
+<p>
+However, this need not be true for work. Consider two different paths \(C_1\) and \(C_2\), both starting at \(\vec{r}_i\) and ending at \(\vec{r}_f\).
+</p>
+<p>
+Let \(W_{C_1}\) be the work done by the force along path \(C_1\), and \(W_{C_2}\) be the work done by the same force along path \(C_2\):
+</p>
+\[
+W_{C_1} = \int_{C_1}\vec{F}\cdot d\vec{s} \qquad \text{and} \qquad W_{C_2} = \int_{C_2}\vec{F}\cdot d\vec{s}
+\]
+<p>
+In general, it is possible that:
+</p>
+\[
+W_{C_1} \neq W_{C_2}
+\]
+<p>
+For example, consider the work done by kinetic friction on a block moving across a rough horizontal floor in two cases. In the first case, it moves directly from \(A\) to \(B\) along a straight line. In the second case, it moves from \(A\) to a point \(P\) and then from \(P\) to \(B\), following a longer path.
+</p>
+<p>
+Assuming constant magnitude of kinetic friction, the work done by friction is negative in both cases because friction always opposes the instantaneous direction of motion. However, the longer path involves a greater magnitude of frictional work. Thus, the work done in the two cases is different, even though the initial and final positions are identical.
+</p>
+<p>
+In this sense, work and displacement represent different kinds of accumulated physical quantities. An accumulated quantity may be either path-independent or path-dependent, which determines whether it can be represented as a change in a <strong>state function</strong>:
+</p>
+<ul class="model-box">
+<li><strong>Position (\(\vec{r}\))</strong> is a state variable. Its change is determined by accumulating infinitesimal displacements:
+\[
+\Delta\vec{r} = \int_C d\vec{r} = \vec{r}_f - \vec{r}_i
+\]
+The result depends only on the initial and final positions, irrespective of the path followed.
+</li>
+<li><strong>Kinetic Energy (\(K\))</strong> is a state variable (it depends only on the particle's current speed, not on how that speed was reached). Its change equals the accumulated net work along the path, as established by the Work–Energy Theorem:
+\[
+\Delta K = \int_C \delta W_{\text{net}}
+\]
+</li>
+</ul>
+<p>
+For a general force, the accumulated work depends on the path followed to reach the final position. Therefore, work is generally described as a <strong>path function</strong> rather than a state function.
+</p>
+<p>
+For a conservative force, however, work is path-independent and can be expressed as the negative of the change in potential energy (\(\Delta U = -W_c\)).
+</p>
+<div class="insightbox">
+The difference between \(d\vec{s}\) and \(d\vec{r}\) is purely notational.<br>
+It is simply a reminder that it is the <strong>path</strong> that must be divided into infinitesimal line elements—not the net displacement.<br>
+We already saw an example of why this matters in the previous section.
+</div>
+</section>
+<section>
+<h2>Component Form of Work</h2>
+<p>
+In 3D Cartesian coordinates, any force vector \(\vec{F}\) and infinitesimal displacement vector \(d\vec{s}\) (often written \(d\vec{r}\)) can be expressed as:
+</p>
+\[
+\vec{F} = F_x\hat{i} + F_y\hat{j} + F_z\hat{k}
+\]
+\[
+d\vec{s} = dx\,\hat{i} + dy\,\hat{j} + dz\,\hat{k}
+\]
+<p>
+Taking the dot product, the infinitesimal work done is:
+</p>
+<div class="math-block">
+\[
+\delta W = \vec{F}\cdot d\vec{s} = F_x\,dx + F_y\,dy + F_z\,dz
+\]
+</div>
+<p>
+Integrating from initial position \(A(x_1, y_1, z_1)\) to final position \(B(x_2, y_2, z_2)\) along a specified path \(C\) splits the 3D line integral into three 1D scalar integrals:
+</p>
+<div class="math-block">
+\[
+W_{A \to B,\,C} = \int_C \vec{F}\cdot d\vec{s} = \int_C F_x\,dx + \int_C F_y\,dy + \int_C F_z\,dz
+\]
+</div>
+<p>
+This is the most general definition of work done. It is called the <strong>component form</strong> and is applicable to all cases.
+</p>
+<div class="insightbox">
+<strong>Key Advantage of Component Form:</strong><br>
+Each component of force does work <strong>only</strong> along its own axis:<br>
+\(F_x\) works along \(dx\), \(F_y\) works along \(dy\), and \(F_z\) works along \(dz\).<br>
+There are no cross terms like \(F_x\,dy\) because \(\hat{i} \perp \hat{j}\).
+</div>
+</section>
+<section>
+<h2>Special Case: Constant Force in 3D</h2>
+<p>
+If \(\vec{F} = F_x\hat{i} + F_y\hat{j} + F_z\hat{k}\) is constant (so \(F_x, F_y, F_z\) do not change with position), each component can be pulled out of its integral:
+</p>
+\[
+W_{A \to B} = F_x \int_{x_1}^{x_2} dx + F_y \int_{y_1}^{y_2} dy + F_z \int_{z_1}^{z_2} dz
+\]
+\[
+W_{A \to B} = F_x(x_2 - x_1) + F_y(y_2 - y_1) + F_z(z_2 - z_1) = \vec{F}\cdot \vec{s}
+\]
+<p>
+where \(\vec{s} = \vec{r}_B - \vec{r}_A = \Delta x\,\hat{i} + \Delta y\,\hat{j} + \Delta z\,\hat{k}\) is the net displacement vector. For a 2D problem, simply drop the \(z\)-component (set \(F_z = 0\) and \(dz = 0\)).
+</p>
+<div class="insightbox">
+For a constant force, work done is independent of the path and depends only on the net displacement.<br>
+The net displacement is simply the vector joining the start point \(A\) and the end point \(B\): \(\vec{s} = \overrightarrow{AB}\).<br>
+We do not need any information about the path taken to reach \(B\) from \(A\).
+</div>
+<p>
+Consider the same previous example. Suppose a variable force \(\vec{F} = (2\hat{i} + x\hat{j})\,\text{N}\) acts on a particle moving along the \(x\)-axis from \(x = 0\) to \(x = 10\,\text{m}\), and then back from \(x = 10\,\text{m}\) to \(x = 5\,\text{m}\), so that the net displacement is \(\vec{s} = 5\hat{i}\,\text{m}\) (with \(dy = 0\) throughout).
+</p>
+<p>
+Because \(dy = 0\) everywhere along the motion, the variable \(y\)-component \(x\hat{j}\) does zero work on both legs. Only the constant \(x\)-component contributes:
+</p>
+\[
+W = \int_{0}^{10} 2\,dx + \int_{10}^{5} 2\,dx = 20\,\text{J} + (-10\,\text{J}) = 10\,\text{J}
+\]
+<p>
+Notice that the positive work from \(x = 5\,\text{m}\) to \(10\,\text{m}\) and the negative work on the return trip from \(10\,\text{m}\) to \(5\,\text{m}\) cancel out exactly—giving the same result as directly using the net displacement: \(W = (2\,\text{N})(5\,\text{m}) = 10\,\text{J}\).
+</p>
+</section>
+<section>
+<h2>Reducing Dimensions</h2>
+<p>
+In many problems, we can simplify the general 3D work integral by ignoring dimensions along which there is no motion.
+</p>
+<p>
+If a coordinate stays <strong>constant throughout the entire path</strong>, its infinitesimal change is zero.
+</p>
+<p>
+For example, if the trajectory lies along the \(x\)-axis—or along any straight line parallel to the \(x\)-axis (\(y = \text{constant},\, z = \text{constant}\))—then \(dy = 0\) and \(dz = 0\) everywhere along the path. The infinitesimal displacement reduces to:
+</p>
+\[
+d\vec{s} = dx\,\hat{i} + 0\,\hat{j} + 0\,\hat{k} = dx\,\hat{i}
+\]
+<p>
+Consequently, the \(F_y\) and \(F_z\) components do zero work and drop out of the integral completely, even if they are non-zero:
+</p>
+\[
+W = \int_C \vec{F}\cdot d\vec{s} = \int_{x_1}^{x_2} F_x\,dx
+\]
+<ul class="model-box">
+<li><strong>Motion along or parallel to an axis:</strong> Two coordinates stay constant (e.g., for motion parallel to the \(y\)-axis, \(dx = dz = 0\)), reducing the integral to a single term (\(\int F_y\,dy\)).</li>
+<li><strong>Motion in or parallel to a coordinate plane:</strong> One coordinate stays constant (e.g., for motion in the \(xy\)-plane or a plane \(z = c\), we have \(dz = 0\)), reducing the integral to two terms (\(\int_C F_x\,dx + \int_C F_y\,dy\)).</li>
+</ul>
+<div class="insightbox">
+<strong>Quick Reminder:</strong> You can drop a coordinate term like \(F_y\,dy\) only when \(y\) remains constant <strong>at every point</strong> of the path (\(dy = 0\) throughout)—not merely when the start and end points happen to share the same \(y\)-value (\(\Delta y = 0\)).
+</div>
+<p>
+The same symmetry applies to the <strong>force</strong>. If the force is purely 1D everywhere—for example, \(\vec{F} = F_y\hat{j}\) (so \(F_x = 0\) and \(F_z = 0\) throughout, even if \(F_y\) is not constant)—then the work integral reduces to:
+</p>
+\[
+W = \int_C \vec{F}\cdot d\vec{s} = \int_C F_y\,dy
+\]
+<p>
+Here, the \(F_x\,dx\) and \(F_z\,dz\) terms vanish directly, so perpendicular displacements do not contribute any separate work terms.
+</p>
+<p>
+However, perpendicular motion in XZ plane may have impact on work done by \(F_y\) depending on whether \(F_y\) depends on \(x\) and \(z\) co-ordinates or not.
+</p>
+<p>
+If \(F_y\) depends only on \(y\) , then perpendicular motion has zero effect on the work done — just like gravity near Earth's surface, \(\vec{F} = -mg\hat{j}\), where only the vertical change \(\Delta y\) matters.)
+</p>
+</section>
+<footer>
+<hr>
+<p>By Hitendra K K</p>
+</footer>
+</div>
+</body>
+</html>
